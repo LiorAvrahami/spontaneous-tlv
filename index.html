@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spontaneous St.: small live events in Gush Dan</title>
+<meta name="description" content="Jams, singing circles, markets, odd films and dances in Tel Aviv, Ramat Gan and Givatayim, with what they cost and who comes.">
+<meta property="og:title" content="Spontaneous St.">
+<meta property="og:description" content="Jams, singing circles, markets, odd films and dances in Gush Dan, with what they cost and who comes.">
+<meta property="og:image" content="https://lioravrahami.github.io/spontaneous-tlv/assets/img/share.png">
+<meta name="theme-color" content="#3A3F45">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="preload" href="assets/fonts/karantina-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/assistant-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/app.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the events</a>
+<header class="top">
+  <a class="sign" id="home" href="./" aria-label="Spontaneous Street, back to all events">
+    <span class="sign-he" lang="he" dir="rtl">רחוב ספונטני</span>
+    <span class="sign-ar" lang="ar" dir="rtl">شارع عفوي</span>
+    <span class="sign-en">Spontaneous St.</span>
+  </a>
+  <p class="lede">Small live things in Tel Aviv, Ramat Gan and Givatayim: jams, circles, markets, odd films. Each one was read at its source, with what it costs and who comes.</p>
+  <nav class="views" id="views" aria-label="Views"></nav>
+  <div class="tools" id="tools"></div>
+</header>
+<div class="dates" id="dates" role="group" aria-label="Choose a day"></div>
+<div class="layout" id="layout">
+  <aside class="filters" id="filters" aria-label="Filters"></aside>
+  <main id="main" tabindex="-1"><p class="empty">Loading the street.</p></main>
+</div>
+<footer class="foot" id="foot"></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="empty">This page needs JavaScript to list the events. The raw list is in <a href="data/events.json">data/events.json</a>.</p></noscript>
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
