@@ -55,7 +55,7 @@
   /* A page's crowd: everyone Instagram lists (about 100 at most) on the 10 most-liked of the last 30 posts.
      __F gets a random `cap` of them. "regulars" = share of these people who liked 2 or more of the 10 posts.
      "loyalty" = chance that someone who liked one of these posts also liked another, corrected for cut-off lists. */
-  IG.page = async ({ posts = 30, top = 10, cap = 270, ev = [], n = 260, skip = false } = {}) => { window.__F = null; window.__SEC = []; const F = []; let head = '', info = '';
+  IG.page = async ({ posts = 30, top = 10, cap = 240, ev = [], n = 260, skip = false } = {}) => { window.__F = null; window.__SEC = []; const F = []; let head = '', info = '';
     if (!skip) { window.__st = 'grid'; head = await IG.grid(posts); const G = window.__G.filter(x => !x.pin && x.l > 0).sort((a, b) => b.l - a.l).slice(0, top).sort((a, b) => a.y - b.y); const P = new Map(), cnt = new Map(), L = []; let fails = 0;
       for (const g of G) { window.__st = 'page ' + L.length; const r = await likers(g.c, 130); if (!r || !r.p.length) { fails++; continue; } r.N = Math.max(r.l ?? g.l, r.p.length); L.push(r); r.p.forEach(x => { if (!P.has(x[0])) P.set(x[0], x); cnt.set(x[0], (cnt.get(x[0]) || 0) + 1); }); }
       let a = 0, b = 0; for (const i of L) for (const j of L) if (i !== j) { const q = new Set(j.p.map(x => x[0])); a += i.p.filter(x => q.has(x[0])).length * (i.N / i.p.length) * (j.N / j.p.length); b += j.N; }
