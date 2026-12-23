@@ -33,4 +33,4 @@ Run it on your computer with `python3 -m http.server` in this folder. There is n
 
 ## Credits
 
-Icons: [Lucide](https://lucide.dev) (ISC). Fonts: Karantina, Assistant and Barlow Condensed (SIL Open Font License). Map: [Leaflet](https://leafletjs.com) (BSD), OpenStreetMap and CARTO.
+Icons: [Lucide](https://lucide.dev) (ISC). Fonts: Karantina, Assistant and Barlow Condensed (SIL Open Font License). Map: [Leaflet](https://leafletjs.com) (BSD) with OpenStreetMap tiles.
