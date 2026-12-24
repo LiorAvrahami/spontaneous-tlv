@@ -497,6 +497,23 @@ DESCRIPTION:Dark electronic night in the middle of town.\n\n70 NIS. Free b
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:givon-antiques-and-vintage-market-on-givon-square-202612250700@spontan
+ eous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T050000Z
+DTEND:20261225T130000Z
+SUMMARY:Antiques and vintage market on Givon Square
+LOCATION:Givon Square\, Givon Square\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=givon-antiques-and-v
+ intage-market-on-givon-square
+DESCRIPTION:Antiques and old things\, from seven in the morning.\n\nFree\n
+ \nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2026/12/25/antiques-
+ vintage-market-at-givon-square-7FPpNgQMv2LsJAKzbe6aCP\nIn the app: https:
+ //lioravrahami.github.io/spontaneous-tlv/?e=givon-antiques-and-vintage-ma
+ rket-on-givon-square
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sangha-morning-meditation-at-the-sangha-house-202612250730@spontaneous
  -tlv
 DTSTAMP:20261224T100000Z
@@ -1188,6 +1205,23 @@ DESCRIPTION:A comic Christmas tale from a village where Solokha the witch
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:faruk-live-music-in-the-flea-market-free-202612252000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T180000Z
+DTEND:20261225T210000Z
+SUMMARY:Live music in the flea market\, free
+LOCATION:Faruk BaShuk\, Nachman 6\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=faruk-live-music-in-
+ the-flea-market-free
+DESCRIPTION:Somebody plays while people eat and drink at Faruk BaShuk\, in
+  the middle of the Jaffa flea market.\n\nFree. You pay for what you eat\n
+ \nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2026/12/25/live-musi
+ c-docNnwayBgQ5bPBWt4qCdB\nIn the app: https://lioravrahami.github.io/spon
+ taneous-tlv/?e=faruk-live-music-in-the-flea-market-free
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:levontin7-666-bezik-and-billiard-last-show-of-the-year-202612252000@sp
  ontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -1203,6 +1237,22 @@ DESCRIPTION:Three bands play dirty punk rock and joke about it.\n\nPrice n
  91%D7%96%D7%99%D7%A7-%D7%95%D7%91%D7%99%D7%9C%D7%90%D7%A8/\nIn the app: h
  ttps://lioravrahami.github.io/spontaneous-tlv/?e=levontin7-666-bezik-and-
  billiard-last-show-of-the-year
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hayotzer-christmas-with-ben-dan-202612252100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T190000Z
+DTEND:20261225T210000Z
+SUMMARY:Christmas with Ben Dan
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-christmas-w
+ ith-ben-dan
+DESCRIPTION:A Christmas concert on a small stage at the port.\n\nPrice not
+  listed\n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2026/12/25/
+ ben-dan-presents-christmas-with-ben-dan-gaGgCQNwehnkwcwytJ579X\nIn the ap
+ p: https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-christmas-w
+ ith-ben-dan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1260,18 +1310,22 @@ DESCRIPTION:One room for the nineties\, one for the 2000s\, with glitter a
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bargiyora-standup-time-on-a-friday-night-202612252300@spontaneous-tlv
+UID:bargiyora-standup-time-late-friday-comedy-in-a-cellar-202612252230@spo
+ ntaneous-tlv
 DTSTAMP:20261224T100000Z
-DTSTART:20261225T210000Z
-DTEND:20261225T230000Z
-SUMMARY:Standup Time on a Friday night
+DTSTART:20261225T203000Z
+DTEND:20261225T223000Z
+SUMMARY:Standup Time: late Friday comedy in a cellar
 LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-standup-ti
- me-on-a-friday-night
+ me-late-friday-comedy-in-a-cellar
 DESCRIPTION:Several comedians in one late show under a bar.\n\nPrice not l
- isted\nDoors 22:30\n\nTickets: https://bar-giyora.co.il/product/standup-t
- ime-25-12-2026/\nIn the app: https://lioravrahami.github.io/spontaneous-t
- lv/?e=bargiyora-standup-time-on-a-friday-night
+ isted\n\nDoors open at 22:30\, the show starts at about 23:00\n\nTickets:
+  https://bar-giyora.co.il/product/standup-time-25-12-2026/\nSource: https
+ ://www.ogo.co.il/en/event/il/tel-aviv/2027/01/01/standup-time-qZ8eMeu42GD
+ ReYG2CgFtD3\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?
+ e=bargiyora-standup-time-late-friday-comedy-in-a-cellar
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=6
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2811,6 +2865,22 @@ DESCRIPTION:More than 150 board games\, people who teach you the rules\, a
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hayotzer-the-corridor-issue-24-comes-out-202612281930@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261228T173000Z
+DTEND:20261228T190000Z
+SUMMARY:"The Corridor"\, issue 24\, comes out
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-the-corrido
+ r-issue-24-comes-out
+DESCRIPTION:A literary journal celebrates its new issue with poetry\, pros
+ e and people who write.\n\nPrice not listed\n\nSource: https://www.ogo.co
+ .il/en/event/il/tel-aviv/2026/12/28/launch-issue-24-journal-corridor-ndYw
+ P6Nj7E15K4DvM7NgQV\nIn the app: https://lioravrahami.github.io/spontaneou
+ s-tlv/?e=hayotzer-the-corridor-issue-24-comes-out
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:swing-taster-202612281930@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261228T173000Z
@@ -3131,6 +3201,23 @@ DESCRIPTION:Twelve to fifteen dates of five minutes\, a glass of wine and
  snacks.\n\nPrice not listed\n\nTickets: https://www.eventbuzz.co.il/lp/ev
  ent/rg306\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=
  dizzy-new-speed-date
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bargiyora-the-biology-of-eating-with-liat-yakir-202612282100@spontaneo
+ us-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261228T190000Z
+DTEND:20261228T203000Z
+SUMMARY:The biology of eating\, with Liat Yakir
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-the-biolog
+ y-of-eating-with-liat-yakir
+DESCRIPTION:A lecture by biologist Liat Yakir\, in a bar.\n\nPrice not lis
+ ted\n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2026/12/28/lect
+ ure-by-liat-yakir-biology-eating-47rNgxHnnHMBUw3ZnaCqPw\nIn the app: http
+ s://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-the-biology-of-ea
+ ting-with-liat-yakir
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3677,6 +3764,23 @@ DESCRIPTION:West African dance from zero with Shahar Alush. The first clas
  /?e=hakvutza-african\n\nLikely M:F 26:74 ±9\nPage M:F 27:73 ±3 (@hakvut
  za_danceschool\, 24.12.26)
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:faruk-live-music-in-the-flea-market-free-202612292000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261229T180000Z
+DTEND:20261229T210000Z
+SUMMARY:Live music in the flea market\, free
+LOCATION:Faruk BaShuk\, Nachman 6\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=faruk-live-music-in-
+ the-flea-market-free
+DESCRIPTION:Somebody plays while people eat and drink at Faruk BaShuk\, in
+  the middle of the Jaffa flea market.\n\nFree. You pay for what you eat\n
+ \nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2026/12/25/live-musi
+ c-docNnwayBgQ5bPBWt4qCdB\nIn the app: https://lioravrahami.github.io/spon
+ taneous-tlv/?e=faruk-live-music-in-the-flea-market-free
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4787,6 +4891,22 @@ DESCRIPTION:A trombone-playing singer launches "Sari" with ten players\, f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hayotzer-oria-bartel-launches-the-ep-sari-202612302100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261230T190000Z
+DTEND:20261230T203000Z
+SUMMARY:Oria Bartel launches the EP "Sari"
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-oria-bartel
+ -launches-the-ep-sari
+DESCRIPTION:A songwriter's evening at the port.\n\nPrice not listed\n\nSou
+ rce: https://www.ogo.co.il/en/event/il/tel-aviv/2026/12/30/oria-bartel-la
+ unches-ep-sari-at-beit-hayotzer-9ni7m9CFDjAiu985cYo3FZ\nIn the app: https
+ ://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-oria-bartel-launche
+ s-the-ep-sari
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bargiyora-arik-einstein-songs-in-the-basement-202612302130@spontaneous
  -tlv
 DTSTAMP:20261224T100000Z
@@ -5661,6 +5781,23 @@ DESCRIPTION:Dedi Gal hosts a comedian and does not say who.\n\n50 NIS\n\nT
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bargiyora-sylvester-was-an-antisemite-new-year-s-stand-up-202612312230
+ @spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261231T203000Z
+DTEND:20261231T221500Z
+SUMMARY:"Sylvester was an antisemite": New Year's stand-up
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-sylvester-
+ was-an-antisemite-new-year-s-stand-up
+DESCRIPTION:Comedy in a cellar until the year changes.\n\nPrice not listed
+ \n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2026/12/31/silvest
+ er-was-antisemitic-new-years-eve-stand-up-comedy-night-gisnoB8n6oQm3RX5pR
+ RUn2\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=bargi
+ yora-sylvester-was-an-antisemite-new-year-s-stand-up
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:theplace-the-place-turns-two-on-new-year-s-eve-202612312330@spontaneou
  s-tlv
 DTSTAMP:20261224T100000Z
@@ -5759,6 +5896,24 @@ DESCRIPTION:Illustrators and makers with a gloomy sense of humour sell the
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:molet-build-something-from-old-pallets-in-three-hours-202701011000@spo
+ ntaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T080000Z
+DTEND:20270101T110000Z
+SUMMARY:Build something from old pallets in three hours
+LOCATION:MOLET\, the Design Terminal\, Ehud Kinamon 32\, Bat Yam
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=molet-build-somethin
+ g-from-old-pallets-in-three-hours
+DESCRIPTION:A stool\, a crate or a laptop stand\, from wood somebody threw
+  away. You learn the tools first.\n\n397 NIS. 509 for two people\n\nRuns 
+ when at least five people sign up\n\nSource: https://www.molet.org/he/wor
+ kshops/heb-3hours/\nIn the app: https://lioravrahami.github.io/spontaneou
+ s-tlv/?e=molet-build-something-from-old-pallets-in-three-hours
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sora-flash-day-202701011000@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270101T080000Z
@@ -5793,6 +5948,23 @@ DESCRIPTION:Friday noon on New Year's Day: breathing\, writing and reflect
  house/\nWebsite: https://radical.org.il/calendar/\nIn the app: https://li
  oravrahami.github.io/spontaneous-tlv/?e=radical-new-year-meditation\n\nLi
  kely M:F 36:64 ±11\nPage M:F 40:60 ±4 (@radical_idea_house\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bargiyora-output-a-friday-afternoon-marathon-of-small-bands-2027010113
+ 00@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T110000Z
+DTEND:20270101T150000Z
+SUMMARY:OUTPUT: a Friday afternoon marathon of small bands
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-output-a-f
+ riday-afternoon-marathon-of-small-bands
+DESCRIPTION:One ensemble after another from one in the afternoon.\n\nPrice
+  not listed\n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01
+ /01/output-ensemble-marathon-friday-11-6CocdFGhDzTSQNELLSPPj2\nIn the app
+ : https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-output-a-fr
+ iday-afternoon-marathon-of-small-bands
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6152,6 +6324,23 @@ DESCRIPTION:Nonsense comedy about the eighties\, big hair and winning the
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hayotzer-two-in-one-progressive-rock-for-the-new-year-202701022100@spo
+ ntaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T213000Z
+SUMMARY:Two in one: progressive rock for the new year
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-two-in-one-
+ progressive-rock-for-the-new-year
+DESCRIPTION:Two shows in one evening for people who like long songs.\n\nPr
+ ice not listed\n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027
+ /01/02/concert-two-in-one-new-years-prog-celebration-85ReTy8A2nphzvxzbv2U
+ P9\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=hayotze
+ r-two-in-one-progressive-rock-for-the-new-year
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:shevet-ecstatic-dance-and-workshop-with-dj-chief-202701022100@spontane
  ous-tlv
 DTSTAMP:20261224T100000Z
@@ -6462,6 +6651,21 @@ DESCRIPTION:Five comedians on their mothers\, their therapists and why no
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hayotzer-omer-berger-and-the-band-202701032100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270103T190000Z
+DTEND:20270103T203000Z
+SUMMARY:Omer Berger and the band
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-omer-berger
+ -and-the-band
+DESCRIPTION:A singer-songwriter with his band.\n\nPrice not listed\n\nSour
+ ce: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/03/omer-berger-ban
+ d-fDUpw6gbXgzTgpMbZgwZz4\nIn the app: https://lioravrahami.github.io/spon
+ taneous-tlv/?e=hayotzer-omer-berger-and-the-band
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:matmon-mulholland-drive-202701032100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270103T190000Z
@@ -6495,6 +6699,22 @@ DESCRIPTION:Local musicians play the sad country songs of Townes Van Zandt
  0%D7%96-%D7%95%D7%90%D7%9F-%D7%96%D7%90%D7%A0%D7%93%D7%98/\nIn the app: h
  ttps://lioravrahami.github.io/spontaneous-tlv/?e=levontin7-for-the-sake-o
  f-the-song-a-night-for-townes-van-za
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sexyfish-house-and-acid-in-a-tiny-club-on-a-sunday-202701032300@sponta
+ neous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270103T210000Z
+DTEND:20270104T040000Z
+SUMMARY:House and acid in a tiny club on a Sunday
+LOCATION:Sexy Fish\, Nahalat Binyamin 63\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=sexyfish-house-and-a
+ cid-in-a-tiny-club-on-a-sunday
+DESCRIPTION:Dassi\, Gila and Tsahik on a very small dance floor.\n\nPrice 
+ not listed\n\nSource: https://ra.co/events/2333087\nIn the app: https://l
+ ioravrahami.github.io/spontaneous-tlv/?e=sexyfish-house-and-acid-in-a-tin
+ y-club-on-a-sunday
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7109,6 +7329,22 @@ DESCRIPTION:Three decks and three people who choose records in a big dark
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hayotzer-roi-benthin-the-big-wide-world-202701062100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270106T190000Z
+DTEND:20270106T203000Z
+SUMMARY:Roi Benthin: The Big Wide World
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-roi-benthin
+ -the-big-wide-world
+DESCRIPTION:An album meets its first audience.\n\nPrice not listed\n\nSour
+ ce: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/06/roi-benthin-alb
+ um-launch-show-big-wide-world-8LvVNTEZoqsbkURKmTRkCu\nIn the app: https:/
+ /lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-roi-benthin-the-big-w
+ ide-world
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mikes-seinfeld-quiz-by-the-sea-202701062100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270106T190000Z
@@ -7549,14 +7785,15 @@ UID:tmuna-no-mad-album-release-202701072100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270107T190000Z
 DTEND:20270107T213000Z
-SUMMARY:No-mad: album release
+SUMMARY:No-mad: progressive metal\, album release
 LOCATION:Tmuna\, Soncino 8\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tmuna-no-mad-album-r
  elease
 DESCRIPTION:A young local band plays the first album that people abroad al
- ready praise.\n\nPrice not listed\n\nSource: https://allevents.in/tel-avi
- v/no-mad-album-release-show/200031156626947\nIn the app: https://lioravra
- hami.github.io/spontaneous-tlv/?e=tmuna-no-mad-album-release
+ ready praise.\n\n85 to 95 NIS\n\nWebsite: https://www.tmu-na.org.il/?Cate
+ goryID=102&ArticleID=6556\nSource: https://allevents.in/tel-aviv/no-mad-a
+ lbum-release-show/200031156626947\nIn the app: https://lioravrahami.githu
+ b.io/spontaneous-tlv/?e=tmuna-no-mad-album-release
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7574,22 +7811,6 @@ DESCRIPTION:His first show ever\, with guests.\n\n68 to 74 NIS\nDoors 20:3
  gram.com/hameretz2/\nWebsite: https://hameretz2.org/\nIn the app: https:/
  /lioravrahami.github.io/spontaneous-tlv/?e=hameretz2-yotam-reches-one-day
  \n\nLikely M:F 41:59 ±11\nPage M:F 45:55 ±4 (@hameretz2\, 24.12.26)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tmuna-no-mad-progressive-metal-album-release-202701072130@spontaneous-
- tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20270107T193000Z
-DTEND:20270107T204500Z
-SUMMARY:No-mad: progressive metal\, album release
-LOCATION:Tmuna\, Soncino 8\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tmuna-no-mad-progres
- sive-metal-album-release
-DESCRIPTION:Standing show after two years of good reviews.\n\n85 to 95 NIS
- \nDoors 21:00\n\nSource: https://www.tmu-na.org.il/?CategoryID=102&Articl
- eID=6556\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=t
- muna-no-mad-progressive-metal-album-release
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7838,6 +8059,22 @@ DESCRIPTION:A pianist sings raw songs about growing up and love on a Frida
  m/\nWebsite: https://amamajazzroom.com\nIn the app: https://lioravrahami.
  github.io/spontaneous-tlv/?e=amama-gali-messika-acoustic\n\nLikely M:F 50
  :50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hayotzer-lia-nahum-my-20th-birthday-202701081330@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T113000Z
+DTEND:20270108T130000Z
+SUMMARY:Lia Nahum: "My 20th Birthday"
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-lia-nahum-m
+ y-20th-birthday
+DESCRIPTION:A first album\, on a Friday afternoon by the sea.\n\nPrice not
+  listed\n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/08/
+ lia-nahum-debut-album-launch-my-20th-birthday-rNLnJP5LG7i73W2xnyD57Y\nIn 
+ the app: https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-lia-n
+ ahum-my-20th-birthday
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -8181,6 +8418,23 @@ DESCRIPTION:Musicians from Israel and Brazil sit in a circle with trombone
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ravnitski-milonga-negra-tango-on-the-second-saturday-202701092100@spon
+ taneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T190000Z
+DTEND:20270110T000000Z
+SUMMARY:Check first: Milonga Negra: tango on the second Saturday
+LOCATION:Ravnitski 7\, Ravnitski 7\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ravnitski-milonga-ne
+ gra-tango-on-the-second-saturday
+DESCRIPTION:A late tango night in a hall in south Tel Aviv.\n\n60 NIS\n\nC
+ heck first: They dance every second Saturday of the month\n\nSource: http
+ s://allevents.in/tel-aviv/milonga-negra/200030343110607\nIn the app: http
+ s://lioravrahami.github.io/spontaneous-tlv/?e=ravnitski-milonga-negra-tan
+ go-on-the-second-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:uganda-deep-state-at-uganda-202701092130@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270109T193000Z
@@ -8420,6 +8674,25 @@ DESCRIPTION:A play about the women behind the great men. First question: w
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chesshouse-time-for-myself-at-the-chess-house-202701111930@spontaneous
+ -tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270111T173000Z
+DTEND:20270111T190000Z
+SUMMARY:Time for Myself at the Chess House
+LOCATION:The Chess House\, Tagore 26\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=chesshouse-time-for-
+ myself-at-the-chess-house
+DESCRIPTION:One craft each month: burning pictures into wood\, scented can
+ dles\, a music looper\, plaster\, mandalas.\n\n120 NIS\n\nFor ages 30 and
+  up\, they write\n\nSign-up form: https://www.tel-aviv.gov.il/Pages/MainI
+ temPage.aspx?ItemID=41218&ListID=d7edbd99-5ed2-48be-b4cd-990641ad5f1e&Web
+ ID=3af57d92-807c-43c5-8d5f-6fd455eb2776\nIn the app: https://lioravrahami
+ .github.io/spontaneous-tlv/?e=chesshouse-time-for-myself-at-the-chess-hou
+ se
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tmuna-the-penguin-one-man-a-flat-and-a-penguin-202701111930@spontaneou
  s-tlv
 DTSTAMP:20261224T100000Z
@@ -8485,6 +8758,23 @@ DESCRIPTION:Warm jazz with soft electronics\, written by mail between Isra
  n the app: https://lioravrahami.github.io/spontaneous-tlv/?e=amama-oh5-ha
  msin\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.1
  2.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hayotzer-i-am-a-line-eli-fox-s-new-poems-with-music-202701112030@spont
+ aneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270111T183000Z
+DTEND:20270111T200000Z
+SUMMARY:"I am a line": Eli Fox's new poems\, with music
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-i-am-a-line
+ -eli-fox-s-new-poems-with-music
+DESCRIPTION:A book launch where the poems are also played.\n\nPrice not li
+ sted\n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/11/i-a
+ m-line-launch-eli-foxs-new-book-poems-kuwN673eTUcTNx6Kq9SDce\nIn the app:
+  https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-i-am-a-line-e
+ li-fox-s-new-poems-with-music
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -8680,6 +8970,21 @@ DESCRIPTION:Their fourth album\, "Surrender to It"\, with Daniela Turgeman
  %D7%95%D7%9D-%D7%A0%D7%9B%D7%A0%D7%A2-%D7%9C%D7%96%D7%94/\nIn the app: ht
  tps://lioravrahami.github.io/spontaneous-tlv/?e=levontin7-schwartzman-psy
  chedelic-folk-rock-launch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bargiyora-the-interesting-people-of-x-202701131830@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270113T163000Z
+DTEND:20270113T180000Z
+SUMMARY:The interesting people of X
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-the-intere
+ sting-people-of-x
+DESCRIPTION:An early evening lecture in a cellar bar.\n\nPrice not listed\
+ n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/13/lecture-
+ interesting-people-x-hyiDxi3FTuBMuqv6SBLRCH\nIn the app: https://lioravra
+ hami.github.io/spontaneous-tlv/?e=bargiyora-the-interesting-people-of-x
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -8932,6 +9237,23 @@ DESCRIPTION:Learn one Hebrew song in depth\, the story and the words\, the
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:horshot-sipping-archaeology-202701141900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T190000Z
+SUMMARY:Sipping Archaeology
+LOCATION:Beit HaBe'er in the grove\, HaHorshot Park\, Lavon 16\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=horshot-sipping-arch
+ aeology
+DESCRIPTION:The history of wine\, beer\, rum and cocktails\, with tasting.
+ \n\n160 NIS. 750 for the whole series\n\nSign-up form: https://www.tel-av
+ iv.gov.il/Pages/MainItemPage.aspx?ItemID=40242&ListID=d7edbd99-5ed2-48be-
+ b4cd-990641ad5f1e&WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776\nIn the app:
+  https://lioravrahami.github.io/spontaneous-tlv/?e=horshot-sipping-archae
+ ology
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:institutfr-opening-thirteen-young-photographers-look-at-pari-202701141
  900@spontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -9050,6 +9372,21 @@ DESCRIPTION:Songs by both\, silly surprises\, and a guest list that opens
  s://hameretz2.org/\nIn the app: https://lioravrahami.github.io/spontaneou
  s-tlv/?e=hameretz2-chen-porati-x-tzukush-round-two\n\nLikely M:F 41:59 ±
  11\nPage M:F 45:55 ±4 (@hameretz2\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hayotzer-gil-tetro-new-vibration-202701142100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270114T190000Z
+DTEND:20270114T203000Z
+SUMMARY:Gil Tetro: New Vibration
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-gil-tetro-n
+ ew-vibration
+DESCRIPTION:An evening on the small stage at the port.\n\nPrice not listed
+ \n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/14/gil-tet
+ ro-new-vibration-wbAE1kFKaTQ3DD1TEg15Yk\nIn the app: https://lioravrahami
+ .github.io/spontaneous-tlv/?e=hayotzer-gil-tetro-new-vibration
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9204,6 +9541,21 @@ DESCRIPTION:They open up the making of her last album: ideas\, AI\, and wo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hayotzer-exposed-citrus-fruit-202701151330@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270115T113000Z
+DTEND:20270115T130000Z
+SUMMARY:Exposed: Citrus Fruit
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-exposed-cit
+ rus-fruit
+DESCRIPTION:A Friday afternoon concert by the sea.\n\nPrice not listed\n\n
+ Source: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/15/exposed-or-
+ citrus-fruit-jy6zy3P3WyQ9R5WPrZhajw\nIn the app: https://lioravrahami.git
+ hub.io/spontaneous-tlv/?e=hayotzer-exposed-citrus-fruit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:amama-haringman-collective-da-da-da-202701151400@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270115T120000Z
@@ -9328,7 +9680,7 @@ DTSTAMP:20261224T100000Z
 DTSTART:20270116T170000Z
 DTEND:20270116T183000Z
 SUMMARY:Sound and silence: hang drum\, tea and meditation
-LOCATION:Ravnitski\, Ravnitski 7\, Tel Aviv
+LOCATION:Ravnitski\, Florentin\, see the page\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ravnitski-sound-and-
  silence-hang-drum-tea-and-meditation
 DESCRIPTION:Tea at seven\, then a hang drummer plays slowly between long s
@@ -9435,6 +9787,23 @@ DESCRIPTION:An Argentinian-Israeli pianist mixes tango\, Cuban and Balkan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:arlozorov106-milonga-milagro-tango-on-the-third-saturday-202701162100@
+ spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T190000Z
+DTEND:20270116T230000Z
+SUMMARY:Check first: Milonga Milagro: tango on the third Saturday
+LOCATION:Arlozorov 106\, Arlozorov 106\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=arlozorov106-milonga
+ -milagro-tango-on-the-third-saturday
+DESCRIPTION:A warm tango evening for regulars and curious people.\n\nPrice
+  not listed\n\nCheck first: They dance every third Saturday\n\nSource: ht
+ tps://allevents.in/tel-aviv/milonga-milagro-saturday-september-20/2000288
+ 72042658\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=a
+ rlozorov106-milonga-milagro-tango-on-the-third-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:azazel-amos-zimmerman-sings-neil-young-202701162100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270116T190000Z
@@ -9451,6 +9820,22 @@ DESCRIPTION:A quiet Saturday in a small bar with the songs of Neil Young a
  D7%99%D7%AA-%D7%90%D7%95%D7%A8%D7%97-%D7%A0%D7%93%D7%99-%D7%91%D7%99%D7%9
  C%D7%95/200031350072933\nIn the app: https://lioravrahami.github.io/spont
  aneous-tlv/?e=azazel-amos-zimmerman-sings-neil-young
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hayotzer-me-you-and-the-songs-202701162100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T190000Z
+DTEND:20270116T203000Z
+SUMMARY:Me\, You and the Songs
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-me-you-and-
+ the-songs
+DESCRIPTION:An intimate acoustic evening around a second album.\n\nPrice n
+ ot listed\n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/1
+ 6/me-you-songs-second-album-intimate-acoustic-evening-d4SmSPstr52GCXrYGYK
+ 5Pf\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=hayotz
+ er-me-you-and-the-songs
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9770,6 +10155,21 @@ DESCRIPTION:The director of Barbarian takes on the zombie game.\n\n40 NIS\
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bargiyora-shlomo-mizrahi-trio-202701192130@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270119T193000Z
+DTEND:20270119T213000Z
+SUMMARY:Shlomo Mizrahi Trio
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-shlomo-miz
+ rahi-trio
+DESCRIPTION:A guitar trio in a cellar bar.\n\nPrice not listed\n\nSource: 
+ https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/19/shlomo-mizrahi-trio
+ -26fVRUREyLuL3Mytz4ABHQ\nIn the app: https://lioravrahami.github.io/spont
+ aneous-tlv/?e=bargiyora-shlomo-mizrahi-trio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:levontin7-lior-wozner-and-friends-202701192200@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270119T200000Z
@@ -9899,6 +10299,23 @@ DESCRIPTION:Five players with horns who want to set the small stage on fir
  ebsite: https://amamajazzroom.com\nIn the app: https://lioravrahami.githu
  b.io/spontaneous-tlv/?e=amama-portman-t-soul-shaking-funk\n\nLikely M:F 5
  0:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bargiyora-topaz-mamoka-tries-out-new-jokes-202701202100@spontaneous-tl
+ v
+DTSTAMP:20261224T100000Z
+DTSTART:20270120T190000Z
+DTEND:20270120T203000Z
+SUMMARY:Topaz Mamoka tries out new jokes
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-topaz-mamo
+ ka-tries-out-new-jokes
+DESCRIPTION:"Materials testing": you laugh\, it stays in the show.\n\nPric
+ e not listed\n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027/0
+ 1/20/topaz-mamoka-materials-testing-qM1PSHwnJdySwBWhLzspvW\nIn the app: h
+ ttps://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-topaz-mamoka-t
+ ries-out-new-jokes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10155,6 +10572,23 @@ DESCRIPTION:Real street signs that finished their job\, sewing machines\,
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bargiyora-topaz-mamoka-tries-out-new-jokes-202701231930@spontaneous-tl
+ v
+DTSTAMP:20261224T100000Z
+DTSTART:20270123T173000Z
+DTEND:20270123T190000Z
+SUMMARY:Topaz Mamoka tries out new jokes
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-topaz-mamo
+ ka-tries-out-new-jokes
+DESCRIPTION:"Materials testing": you laugh\, it stays in the show.\n\nPric
+ e not listed\n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027/0
+ 1/20/topaz-mamoka-materials-testing-qM1PSHwnJdySwBWhLzspvW\nIn the app: h
+ ttps://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-topaz-mamoka-t
+ ries-out-new-jokes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:levontin7-roi-mazuz-dilemmas-202701231930@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270123T173000Z
@@ -10393,6 +10827,21 @@ DESCRIPTION:A guided tasting for people who choose wine by the label.\n\n6
  D7%A8%D7%9B%D7%AA_%D7%99%D7%99%D7%9F?id=4953\nIn the app: https://lioravr
  ahami.github.io/spontaneous-tlv/?e=rambamsq-in-goes-wine-out-comes-the-se
  cret
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hayotzer-joseph-and-the-piano-202701252100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270125T190000Z
+DTEND:20270125T203000Z
+SUMMARY:Joseph and the Piano
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-joseph-and-
+ the-piano
+DESCRIPTION:An evening of songs at the piano.\n\nPrice not listed\n\nSourc
+ e: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01/25/joseph-piano-itE
+ 2eZnXdzSCuJFkaxbPQs\nIn the app: https://lioravrahami.github.io/spontaneo
+ us-tlv/?e=hayotzer-joseph-and-the-piano
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10834,6 +11283,23 @@ DESCRIPTION:Friday noon with warm dough\, German cheese spreads and storie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bargiyora-output-a-friday-afternoon-marathon-of-small-bands-2027012913
+ 00@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270129T110000Z
+DTEND:20270129T150000Z
+SUMMARY:OUTPUT: a Friday afternoon marathon of small bands
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-output-a-f
+ riday-afternoon-marathon-of-small-bands
+DESCRIPTION:One ensemble after another from one in the afternoon.\n\nPrice
+  not listed\n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027/01
+ /01/output-ensemble-marathon-friday-11-6CocdFGhDzTSQNELLSPPj2\nIn the app
+ : https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-output-a-fr
+ iday-afternoon-marathon-of-small-bands
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sukadir-wall-e-on-a-friday-afternoon-then-we-talk-202701291400@spontan
  eous-tlv
 DTSTAMP:20261224T100000Z
@@ -10899,6 +11365,21 @@ DESCRIPTION:Shot in the real streets with almost no actors\, so real that
  //radical.org.il/calendar/\nIn the app: https://lioravrahami.github.io/sp
  ontaneous-tlv/?e=radical-films-against-fascism-the-battle-of-algiers\n\nL
  ikely M:F 36:64 ±11\nPage M:F 40:60 ±4 (@radical_idea_house\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hayotzer-hajbi-launches-fire-202701302100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270130T190000Z
+DTEND:20270130T203000Z
+SUMMARY:Hajbi launches "Fire"
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-hajbi-launc
+ hes-fire
+DESCRIPTION:The whole show\, with guests.\n\nPrice not listed\n\nSource: h
+ ttps://www.ogo.co.il/en/event/il/tel-aviv/2027/01/30/hajbi-fire-ep-launch
+ -full-show-with-special-guests-7TuPh99zc1BNCvwv19Bj3C\nIn the app: https:
+ //lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-hajbi-launches-fire
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -11056,6 +11537,22 @@ DESCRIPTION:Young rappers from all over the country perform songs with som
  2/\nWebsite: https://hameretz2.org/\nIn the app: https://lioravrahami.git
  hub.io/spontaneous-tlv/?e=hameretz2-habit-shel-aner-rap-contest-final\n\n
  Likely M:F 41:59 ±11\nPage M:F 45:55 ±4 (@hameretz2\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hayotzer-meli-yekutiel-s-second-album-202702022100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270202T190000Z
+DTEND:20270202T203000Z
+SUMMARY:Meli Yekutiel's second album
+LOCATION:Beit HaYotzer\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-meli-yekuti
+ el-s-second-album
+DESCRIPTION:A songwriter launches it on a small stage.\n\nPrice not listed
+ \n\nSource: https://www.ogo.co.il/en/event/il/tel-aviv/2027/02/02/singer-
+ songwriter-meli-yekutiel-launches-her-second-album-hYKbpxWqwFUkfKsUN3eJgc
+ \nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=hayotzer-
+ meli-yekutiel-s-second-album
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -11434,6 +11931,60 @@ DESCRIPTION:The singer of a band that fills big halls sings its songs almo
  ravrahami.github.io/spontaneous-tlv/?e=amama-amir-atias-of-beit-habubot-a
  coustic\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 2
  4.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chesshouse-time-for-myself-at-the-chess-house-202702151930@spontaneous
+ -tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270215T173000Z
+DTEND:20270215T190000Z
+SUMMARY:Time for Myself at the Chess House
+LOCATION:The Chess House\, Tagore 26\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=chesshouse-time-for-
+ myself-at-the-chess-house
+DESCRIPTION:One craft each month: burning pictures into wood\, scented can
+ dles\, a music looper\, plaster\, mandalas.\n\n120 NIS\n\nFor ages 30 and
+  up\, they write\n\nSign-up form: https://www.tel-aviv.gov.il/Pages/MainI
+ temPage.aspx?ItemID=41218&ListID=d7edbd99-5ed2-48be-b4cd-990641ad5f1e&Web
+ ID=3af57d92-807c-43c5-8d5f-6fd455eb2776\nIn the app: https://lioravrahami
+ .github.io/spontaneous-tlv/?e=chesshouse-time-for-myself-at-the-chess-hou
+ se
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:horshot-sipping-archaeology-202702181900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270218T170000Z
+DTEND:20270218T190000Z
+SUMMARY:Sipping Archaeology
+LOCATION:Beit HaBe'er in the grove\, HaHorshot Park\, Lavon 16\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=horshot-sipping-arch
+ aeology
+DESCRIPTION:The history of wine\, beer\, rum and cocktails\, with tasting.
+ \n\n160 NIS. 750 for the whole series\n\nSign-up form: https://www.tel-av
+ iv.gov.il/Pages/MainItemPage.aspx?ItemID=40242&ListID=d7edbd99-5ed2-48be-
+ b4cd-990641ad5f1e&WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776\nIn the app:
+  https://lioravrahami.github.io/spontaneous-tlv/?e=horshot-sipping-archae
+ ology
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bargiyora-standup-time-late-friday-comedy-in-a-cellar-202702192230@spo
+ ntaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270219T203000Z
+DTEND:20270219T223000Z
+SUMMARY:Standup Time: late Friday comedy in a cellar
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-standup-ti
+ me-late-friday-comedy-in-a-cellar
+DESCRIPTION:Several comedians in one late show under a bar.\n\nPrice not l
+ isted\n\nDoors open at 22:30\, the show starts at about 23:00\n\nTickets:
+  https://bar-giyora.co.il/product/standup-time-25-12-2026/\nSource: https
+ ://www.ogo.co.il/en/event/il/tel-aviv/2027/01/01/standup-time-qZ8eMeu42GD
+ ReYG2CgFtD3\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?
+ e=bargiyora-standup-time-late-friday-comedy-in-a-cellar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

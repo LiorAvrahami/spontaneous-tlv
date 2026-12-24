@@ -11,10 +11,12 @@ f = D / 'events.json'; E = {e['id']: e for e in json.loads(f.read_text())} if f.
 today = datetime.date.today().isoformat(); added = changed = 0
 def dates(e): return {d.split('/')[0] for d in e.get('dates', [e['start']])}
 def words(e): return set(re.findall(r'[a-z]{4,}', e['title'].lower()))
-def twin(e):   # the same thing under another id: same place and start time, or the same page and start time
+def close(o, e):   # the same day and at most an hour apart: some sites write when the doors open, others when it starts
+    T = datetime.datetime.fromisoformat; return any(a[:10] == b[:10] and abs((T(a) - T(b)).total_seconds()) <= 3600 for a in dates(o) for b in dates(e))
+def twin(e):   # the same thing under another id: same place or same page, same time, similar title
     for o in E.values():
         near = 2 * len(words(o) & words(e)) >= min(len(words(o)), len(words(e)))   # at least half of the shorter title's words
-        if o['id'] != e['id'] and near and dates(o) & dates(e) and (o['place'] == e['place'] or set(filter(None, o['links'].values())) & {u for k, u in e['links'].items() if u and k in ('tickets', 'source')}): return o['id']
+        if o['id'] != e['id'] and near and close(o, e) and (o['place'] == e['place'] or set(filter(None, o['links'].values())) & {u for k, u in e['links'].items() if u and k in ('tickets', 'source')}): return o['id']
 for path in sys.argv[1:]:
     for line in open(path):
         if not line.strip(): continue

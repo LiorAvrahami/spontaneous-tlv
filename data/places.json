@@ -102,7 +102,7 @@
 "azazel":{"name": "Azazel bar", "address": "Allenby 94", "city": "Tel Aviv", "area": "center", "lat": 32.06621, "lon": 34.77153},
 "dungeon":{"name": "Dungeon", "address": "HaArbaa 10", "city": "Tel Aviv", "area": "center", "lat": 32.0703, "lon": 34.78373},
 "lemmy":{"name": "Lemmy rock bar", "address": "Tel Aviv, address on the event page", "city": "Tel Aviv", "area": "center", "lat": null, "lon": null},
-"tmuna":{"name": "Tmuna", "address": "Soncino 8", "city": "Tel Aviv", "area": "south", "lat": 32.06629, "lon": 34.78761},
+"tmuna":{"name": "Tmuna", "address": "Soncino 8", "city": "Tel Aviv", "area": "south", "lat": 32.0663, "lon": 34.7876},
 "gray":{"name": "Gray", "address": "Ibn Gabirol 30", "city": "Tel Aviv", "area": "center", "lat": 32.07524, "lon": 34.78227},
 "thezone":{"name": "The Zone (HaEzor)", "address": "HaRakevet 13", "city": "Tel Aviv", "area": "south", "lat": 32.06307, "lon": 34.77615},
 "antakarana":{"name": "Antakarana", "address": "Yitzhak Sadeh 29", "city": "Tel Aviv", "area": "south", "lat": 32.06526, "lon": 34.78798},
@@ -154,7 +154,7 @@
 "rishonim":{"name": "Beit Rishonim, Studio 24", "address": "Gordon 24", "city": "Givatayim", "area": "givatayim", "lat": 32.0769, "lon": 34.8105},
 "givgallery":{"name": "Givatayim Municipal Gallery", "address": "HaShomer 7", "city": "Givatayim", "area": "givatayim", "lat": 32.0799, "lon": 34.8088},
 "shazar":{"name": "Shazar community centre", "address": "Yavne'eli 30", "city": "Givatayim", "area": "givatayim", "lat": 32.0621, "lon": 34.817},
-"ravnitski":{"name": "Ravnitski", "address": "Ravnitski 7", "city": "Tel Aviv", "area": "south", "lat": 32.0571, "lon": 34.7672},
+"ravnitski":{"name": "Ravnitski", "address": "Florentin, see the page", "city": "Tel Aviv", "area": "south", "lat": 32.0571, "lon": 34.7672},
 "maslavita":{"name": "HaAchim MiSlavita Street", "address": "HaAchim MiSlavita, by Montefiore", "city": "Tel Aviv", "area": "south", "lat": 32.06764, "lon": 34.79068},
 "greenramat":{"name": "Green Ramat Aviv community centre", "address": "Kfar Yona 12", "city": "Tel Aviv", "area": "north", "lat": 32.1092, "lon": 34.8004},
 "onetower":{"name": "ONE Tower", "address": "Abba Hillel 21", "city": "Ramat Gan", "area": "ramatgan", "lat": 32.0864, "lon": 34.8046},
@@ -229,5 +229,12 @@
 "hiriya":{"name": "Hiriya Recycling Park", "address": "Ariel Sharon Park", "city": "Tel Aviv", "area": "gushdan", "lat": 32.0264, "lon": 34.8258},
 "sdeboker":{"name": "Sde Boker community centre", "address": "Sde Boker 10", "city": "Givatayim", "area": "givatayim", "lat": 32.07025, "lon": 34.80894},
 "yadlabanim":{"name": "Beit Yad LaBanim", "address": "Gordon 26", "city": "Givatayim", "area": "givatayim", "lat": 32.07683, "lon": 34.81024},
-"schneiderman":{"name": "Beit Schneiderman", "address": "Ahdut HaAvoda 10", "city": "Givatayim", "area": "givatayim", "lat": 32.07656, "lon": 34.80456}
+"schneiderman":{"name": "Beit Schneiderman", "address": "Ahdut HaAvoda 10", "city": "Givatayim", "area": "givatayim", "lat": 32.07656, "lon": 34.80456},
+"horshot":{"name": "Beit HaBe'er in the grove, HaHorshot Park", "address": "Lavon 16", "city": "Tel Aviv", "area": "south", "lat": 32.044, "lon": 34.7699},
+"molet":{"name": "MOLET, the Design Terminal", "address": "Ehud Kinamon 32", "city": "Bat Yam", "area": "gushdan", "lat": 32.0069, "lon": 34.7477},
+"faruk":{"name": "Faruk BaShuk", "address": "Nachman 6", "city": "Tel Aviv", "area": "jaffa", "lat": 32.053, "lon": 34.7565},
+"arlozorov106":{"name": "Arlozorov 106", "address": "Arlozorov 106", "city": "Tel Aviv", "area": "north", "lat": 32.0849, "lon": 34.7825},
+"sexyfish":{"name": "Sexy Fish", "address": "Nahalat Binyamin 63", "city": "Tel Aviv", "area": "south", "lat": 32.062, "lon": 34.7718},
+"givon":{"name": "Givon Square", "address": "Givon Square", "city": "Tel Aviv", "area": "center", "lat": 32.0712, "lon": 34.7826},
+"ravnitski7":{"name": "Ravnitski 7", "address": "Ravnitski 7", "city": "Tel Aviv", "area": "center", "lat": 32.0663, "lon": 34.7897}
 }
