@@ -22,7 +22,7 @@ Paste [`tools/instagram/ig.js`](../tools/instagram/ig.js) into the console of an
 | `IG.followers(120)` | The newest followers |
 | `IG.preload()`, `IG.sheet(0)` | Numbered photo sheets of 135 people, to read from a screenshot |
 | `IG.overlap()` | How many people two scanned pages share |
-| `IG.cleanup(true)` | Forgets everything |
+| `IG.cleanup()` | Forgets the people of this scan. With `true` it also forgets the scrambled likers of all pages |
 
 ## Finding events
 
@@ -93,8 +93,8 @@ Kept outside the repo:
 - `overlap.json`: `{"pages":[["swingitisrael",591],…],"pairs":[[0,4,3],…]}` from `IG.overlap()`.
 - `uniform.json`: smiles, outdoor photos and black-and-white photos measured by [`tools/photos.py`](../tools/photos.py).
 
-`python3 tools/crowd.py PRIVATE_DIR` turns it into `data/crowd.json`. A new page also needs a name in `data/pages.json`.
+`python3 tools/crowd.py PRIVATE_DIR` turns it into `data/crowd.json`. Pages that are not in the folder keep their numbers, so a new session only needs the new scans. A new page also needs a name in `data/pages.json`.
 
 ## Cleaning up
 
-Run `IG.cleanup(true)`, leave the tab on an ordinary page, and delete the screenshots of the photo sheets.
+Run `IG.cleanup()`, leave the tab on an ordinary page, and delete the screenshots of the photo sheets. The scrambled lists of likers stay in Lior's browser, so that the next scan can be compared with the old pages.

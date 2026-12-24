@@ -32,9 +32,10 @@ def sexes(T, total=None):
     m = sum(t[0] == 'M' for t in T); f = sum(t[0] == 'F' for t in T); s = sigma(m, f, total)
     return dict(n=len(T), m=m, f=f, se=None if s is None else round(100 * s, 1))
 
-def ages(T):
+def age_counts(T): return [sum(t[0] in 'MFU' and t[1] == g for t in T) for g in '123456']
+def ages(c):
     """True ages behind the ages I wrote: maximum likelihood with the measured mix-ups, pulled gently toward all pages together."""
-    c = [sum(t[0] in 'MFU' and t[1] == g for t in T) for g in '123456']; n = sum(c)
+    n = sum(c)
     if n < 40: return None
     M, prior, pull = AGE['p_read_given_true'], AGE['all_pages'], 40; p = prior[:]
     for _ in range(100):
@@ -67,10 +68,16 @@ def profile(T, U):
         q = [(r[i], r[j]) for r in R if r[i] is not None and r[j] is not None]
         pairs.append([sum(a and b for a, b in q), sum(a and not b for a, b in q), sum(b and not a for a, b in q), sum(not a and not b for a, b in q)])
     K = [kind(t) for t in T]
-    return dict(yes=yes, pairs=pairs, kind=[K.count(k) for k in KIND], age=ages(T))
+    return dict(yes=yes, pairs=pairs, kind=[K.count(k) for k in KIND], read=age_counts(T), age=ages(age_counts(T)))
+
+def together(P):
+    """All pages as one crowd: add up the counts."""
+    add = lambda L: [sum(x) for x in zip(*L)]; m, f = sum(p['m'] for p in P), sum(p['f'] for p in P); read = add([p['read'] for p in P])
+    return dict(name='All pages together', n=sum(p['n'] for p in P), m=m, f=f, se=round(100 * sigma(m, f), 1), yes={k: add([p['yes'][k] for p in P]) for k, _ in YES}, pairs=[add(q) for q in zip(*[p['pairs'] for p in P])], kind=add([p['kind'] for p in P]), read=read, age=ages(read))
 
 def main(src):
-    src = pathlib.Path(src); pages, posts, everyone, FL = {}, {}, ([], {'smile': '', 'out': '', 'bw': ''}), ('smile', 'out', 'bw')
+    """Pages and posts that are not in PRIVATE_DIR keep the numbers they have, so a new session needs only the new scans."""
+    src, out, FL = pathlib.Path(src), pathlib.Path('data/crowd.json'), ('smile', 'out', 'bw'); old = json.loads(out.read_text()) if out.exists() else {'pages': {}, 'posts': {}}; pages, posts, new = old['pages'], old['posts'], []
     names = json.loads(pathlib.Path('data/pages.json').read_text()); UN = json.loads((src / 'uniform.json').read_text())
     for line in open(src / 'scans.jsonl'):
         r = json.loads(line); T = (src / 'codes2' / f"{r['set']}.txt").read_text().split(); U = UN.get(r['set'], {k: '-' * len(T) for k in FL})
@@ -81,22 +88,20 @@ def main(src):
             if len(part) != n: sys.exit(f"{r['set']} {key}: {len(part)} codes for {n} photos")
             if key == 'page':
                 if r['set'] not in names: sys.exit(f"Add {r['set']} to data/pages.json")
-                g = r['page']; k = g['unique'] * g['regulars'] / 100
-                pages[r['set']] = {'name': names[r['set']], **sexes(part), 'people': g['unique'], 'regulars': g['regulars'], 'regse': round(100 * math.sqrt(max(k, 1) * (1 - g['regulars'] / 100)) / g['unique'], 1), 'date': r['date'], **profile(part, {k: U[k][a:a + n] for k in FL})}
-                everyone[0].extend(part)
-                for k in FL: everyone[1][k] += U[k][a:a + n]
+                g = r['page']; k = g['unique'] * g['regulars'] / 100; was = pages.get(r['set'], {}); new.append(r['set'])
+                pages[r['set']] = {'name': names[r['set']], **sexes(part), 'people': g['unique'], 'regulars': g['regulars'], 'regse': round(100 * math.sqrt(max(k, 1) * (1 - g['regulars'] / 100)) / g['unique'], 1), 'date': r['date'], **profile(part, {k: U[k][a:a + n] for k in FL}), **({'near': was['near']} if 'near' in was else {})}
             else:
-                likes = r.get('likes', {}).get(key); posts[key] = {**sexes(part, likes), 'likes': likes, 'page': r['set'], 'date': r['date'], 'age': ages(part)}
-    near = {}
+                likes = r.get('likes', {}).get(key); posts[key] = {**sexes(part, likes), 'likes': likes, 'page': r['set'], 'date': r['date'], 'age': ages(age_counts(part))}
     if (src / 'overlap.json').exists():
-        o = json.loads((src / 'overlap.json').read_text()); N = o['pages']; rate = sum(x for *_, x in o['pairs']) / sum(a[1] * b[1] for a, b in itertools.combinations(N, 2))
+        o = json.loads((src / 'overlap.json').read_text()); N = o['pages']; rate = sum(x for *_, x in o['pairs']) / sum(a[1] * b[1] for a, b in itertools.combinations(N, 2)); near = {k: {} for k, _ in N}
         for i, j, x in o['pairs']:
             lift = x / (N[i][1] * N[j][1] * rate)
-            for a, b in ((i, j), (j, i)):
-                if x >= 5 and lift >= 1.5: near.setdefault(N[a][0], []).append([N[b][0], x, round(100 * x / N[a][1], 1), round(lift, 1)])
-    for k, v in near.items():
-        if k in pages: pages[k]['near'] = sorted((q for q in v if q[0] in pages), key=lambda q: -q[3])[:6]
-    allp = {'name': 'All pages together', **sexes(everyone[0]), **profile(*everyone)}
-    out = json.dumps({'yes': [k for k, _ in YES], 'kinds': KIND, 'all': allp, 'pages': pages, 'posts': posts}, ensure_ascii=False, separators=(',', ':')).replace('},"', '},\n"')
-    pathlib.Path('data/crowd.json').write_text(out + '\n'); print(len(pages), 'pages', len(posts), 'posts', len(everyone[0]), 'photos', len(out) // 1024, 'KB')
+            if x >= 5 and lift >= 1.5:
+                for a, b in ((i, j), (j, i)): near[N[a][0]][N[b][0]] = [N[b][0], x, round(100 * x / N[a][1], 1), round(lift, 1)]
+        for k, v in near.items():
+            if k in pages:
+                L = {q[0]: q for q in pages[k].pop('near', []) if q[0] not in near} | {q: w for q, w in v.items() if q in pages}
+                if L: pages[k]['near'] = sorted(L.values(), key=lambda q: -q[3])
+    text = json.dumps({'yes': [k for k, _ in YES], 'kinds': KIND, 'all': together(list(pages.values())), 'pages': pages, 'posts': posts}, ensure_ascii=False, separators=(',', ':')).replace('},"', '},\n"')
+    out.write_text(text + '\n'); print(f"{len(new)} pages read, {len(pages)} pages and {len(posts)} posts in all, {sum(p['n'] for p in pages.values())} photos, {len(text) // 1024} KB")
 if __name__ == '__main__': main(sys.argv[1])
