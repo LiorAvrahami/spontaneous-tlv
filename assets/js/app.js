@@ -9,7 +9,7 @@ import { setup, crowdTags } from './crowd.js';
 const $ = s => document.querySelector(s);
 const NOW = nowIL(), TODAY = dayOf(NOW);
 let E = [], P = {}, C = { pages: {}, posts: {} }, here = null;
-const S = { short: false, view: 'list', day: '', tags: new Set(), q: '', sort: 'time', saved: false, past: false, open: '', page: '', x: 'women', y: 'age' };
+const S = { short: false, view: 'list', day: '', tags: new Set(), q: '', sort: 'time', saved: false, past: false, open: '', page: '', mode: 'map', x: 'women', y: 'age' };
 
 /* ---------- data ---------- */
 const womenShare = e => { const s = (e.account && C.pages[e.account]) || (e.post && C.posts[e.post]); return s && s.m + s.f >= 20 ? s.f / (s.m + s.f) : null; };
@@ -56,14 +56,46 @@ const SORTS = {
 function readUrl() {
   const q = new URLSearchParams(location.search);
   S.view = ['list', 'map', 'crowds'].includes(q.get('view')) ? q.get('view') : 'list'; S.day = q.get('day') || ''; S.q = q.get('q') || ''; S.sort = SORTS[q.get('sort')] ? q.get('sort') : 'time';
-  S.tags = new Set((q.get('tags') || '').split(',').filter(t => TAG[t])); S.saved = q.has('saved'); S.past = q.has('past'); S.open = q.get('e') || ''; S.page = q.get('p') || ''; S.x = q.get('x') || 'women'; S.y = q.get('y') || 'age';
+  S.tags = new Set((q.get('tags') || '').split(',').filter(t => TAG[t])); S.saved = q.has('saved'); S.past = q.has('past'); S.open = q.get('e') || ''; S.page = q.get('p') || ''; S.mode = ['net', 'table'].includes(q.get('show')) ? q.get('show') : 'map'; S.x = q.get('x') || 'women'; S.y = q.get('y') || 'age';
   if (S.day && S.day !== 'weekend' && S.day < TODAY) S.day = '';
 }
+/** What counts as another view. A change here is a step for the browser's Back button; anything else only updates the address. */
+const viewKey = () => S.view === 'crowds' ? ['crowds', S.page, S.mode].join('|') : [S.view, S.day, [...S.tags].sort(), S.saved, S.past, !!S.q].join('|');
+let shown = null, back = false;
 function writeUrl() {
-  const q = []; if (S.view !== 'list') q.push('view=' + S.view); if (S.view === 'crowds') { if (S.page) q.push('p=' + S.page); if (S.x !== 'women' || S.y !== 'age') q.push('x=' + S.x, 'y=' + S.y); location.search === '?' + q.join('&') || history.replaceState(null, '', location.pathname + '?' + q.join('&')); return; } if (S.day) q.push('day=' + S.day); if (S.tags.size) q.push('tags=' + [...S.tags].join(',')); if (S.q) q.push('q=' + encodeURIComponent(S.q));
-  if (S.sort !== 'time') q.push('sort=' + S.sort); if (S.saved) q.push('saved'); if (S.past) q.push('past'); if (S.open) q.push('e=' + S.open);
-  history.replaceState(null, '', location.pathname + (q.length ? '?' + q.join('&') : ''));
+  const q = []; if (S.view !== 'list') q.push('view=' + S.view);
+  if (S.view === 'crowds') { if (S.page) q.push('p=' + S.page); if (S.mode !== 'map') q.push('show=' + S.mode); if (S.x !== 'women' || S.y !== 'age') q.push('x=' + S.x, 'y=' + S.y); }
+  else {
+    if (S.day) q.push('day=' + S.day); if (S.tags.size) q.push('tags=' + [...S.tags].join(',')); if (S.q) q.push('q=' + encodeURIComponent(S.q));
+    if (S.sort !== 'time') q.push('sort=' + S.sort); if (S.saved) q.push('saved'); if (S.past) q.push('past'); if (S.open) q.push('e=' + S.open);
+  }
+  const url = location.pathname + (q.length ? '?' + q.join('&') : ''), key = viewKey();
+  if (shown === null || key === shown || panelOpen()) history.replaceState(history.state, '', url);
+  else { keepPlace(); history.pushState({ y: 0 }, '', url); }
+  shown = key;
 }
+/** Remember how far down this view is scrolled, to return to the same spot. */
+const keepPlace = () => { clearTimeout(keepPlace.t); history.replaceState({ ...history.state, y: Math.round(scrollY) }, ''); };
+history.scrollRestoration = 'manual';
+addEventListener('scroll', () => { clearTimeout(keepPlace.t); keepPlace.t = setTimeout(keepPlace, 200); }, { passive: true });
+async function restore() {
+  const y = history.state?.y || 0; back = true;
+  try { await draw(); } finally { back = false; }
+  scrollTo({ top: y, behavior: 'instant' });
+}
+
+/* On a phone the tags open over the list. Back closes them and keeps the tags; one more Back undoes the tags. */
+const panelOpen = () => $('#filters').classList.contains('open');
+let before = '';
+function openPanel() { keepPlace(); before = location.search; openPanel.key = shown; history.pushState(history.state, ''); $('#filters').classList.add('open'); document.body.style.overflow = 'hidden'; $('#filters').querySelector('button')?.focus(); }
+function hidePanel() { $('#filters').classList.remove('open'); document.body.style.overflow = ''; }
+function closePanel() { if (!panelOpen()) return; hidePanel(); if (location.search === before) { closePanel.quiet = true; history.back(); } }
+addEventListener('popstate', () => {
+  clearTimeout(keepPlace.t);
+  if (closePanel.quiet) { closePanel.quiet = false; return; }
+  if (panelOpen()) { hidePanel(); if (location.search !== before || shown !== openPanel.key) { closePanel.quiet = true; history.forward(); } return; }
+  readUrl(); shown = viewKey(); drawTools(); restore();
+});
 
 /* ---------- parts of the page ---------- */
 function drawViews() {
@@ -128,8 +160,8 @@ async function draw() {
   const wide = S.view === 'crowds'; $('#layout').classList.toggle('wide', wide); $('#filters').hidden = wide; $('#dates').hidden = wide;
   if (!wide) drawFilters();
   if (S.view === 'list') drawList();
-  else if (S.view === 'map') { const m = await import('./map.js'); m.draw($('#main'), drawBar(hits().length), hits(), { P, open: id => { S.view = 'list'; S.open = id; S.sort = 'time'; draw(); } }); }
-  else { const m = await import('./crowds.js'); m.draw($('#main'), { C, E, S, go: (o, toOne) => { if (o.event) { S.view = 'list'; S.day = ''; S.tags.clear(); S.q = ''; S.sort = 'time'; S.open = o.event; drawTools(); return draw(); } const y = scrollY; Object.assign(S, o); draw().then(() => { const one = $('.one'); if (o.page && (toOne || innerWidth < 1000)) one.scrollIntoView({ block: 'start', behavior: 'smooth' }); else scrollTo({ top: y }); }); } }); }
+  else if (S.view === 'map') { const m = await import('./map.js'); if (S.view !== 'map') return; m.draw($('#main'), drawBar(hits().length), hits(), { P, open: id => { S.view = 'list'; S.open = id; S.sort = 'time'; draw(); } }); }
+  else { const m = await import('./crowds.js'); if (S.view !== 'crowds') return; m.draw($('#main'), { C, E, S, changed: writeUrl, go: (o, toOne) => { if (o.event) { S.view = 'list'; S.day = ''; S.tags.clear(); S.q = ''; S.sort = 'time'; S.open = o.event; drawTools(); return draw(); } const y = scrollY; Object.assign(S, o); draw().then(() => { const one = $('.one'); if (o.page && (toOne || innerWidth < 1000)) one.scrollIntoView({ block: 'start', behavior: 'smooth' }); else scrollTo({ top: y }); }); } }); }
 }
 
 /* ---------- actions ---------- */
@@ -142,7 +174,7 @@ function openEvent(id, scroll) {
   if (was && !scroll) { was.remove(); b.setAttribute('aria-expanded', 'false'); if (S.open === id) { S.open = ''; writeUrl(); } return true; }
   if (!was) slab.insertAdjacentHTML('beforeend', details(byId(id), ctx()));
   b.setAttribute('aria-expanded', 'true'); S.open = id; writeUrl();
-  if (scroll) { row.scrollIntoView({ block: 'start', behavior: !draw.done || matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); slab.classList.add('flash'); setTimeout(() => slab.classList.remove('flash'), 1700); }
+  if (scroll && !back) { row.scrollIntoView({ block: 'start', behavior: !draw.done || matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); slab.classList.add('flash'); setTimeout(() => slab.classList.remove('flash'), 1700); }
   return true;
 }
 const closeMenus = () => document.querySelectorAll('.menu').forEach(m => { m.previousElementSibling?.setAttribute('aria-expanded', 'false'); m.remove(); });
@@ -193,18 +225,17 @@ document.addEventListener('click', ev => {
   else if (act === 'short') { S.short = !S.short; try { localStorage.setItem('short', S.short ? '1' : ''); } catch { /* fine */ } S.open = ''; draw(); }
   else if (act === 'dice') { S.view = 'list'; const H = hits(); if (!H.length) return toast('Nothing to pick from'); const pick = H[Math.floor(Math.random() * H.length)][0]; S.open = ''; draw(); openEvent(pick.id, true); }
   else if (act === 'theme') { const r = document.documentElement, dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches; r.dataset.theme = dark ? 'light' : 'dark'; try { localStorage.setItem('theme', r.dataset.theme); } catch { /* fine */ } drawTools(); if (S.view !== 'list') draw(); }
-  else if (act === 'fopen') { $('#filters').classList.add('open'); document.body.style.overflow = 'hidden'; $('#filters').querySelector('button')?.focus(); }
-  else if (act === 'fdone') { $('#filters').classList.remove('open'); document.body.style.overflow = ''; }
+  else if (act === 'fopen') openPanel();
+  else if (act === 'fdone') closePanel();
 });
 document.addEventListener('input', ev => { if (ev.target.id === 'q') { S.q = ev.target.value.trim(); S.open = ''; clearTimeout(share.t); share.t = setTimeout(draw, 140); } });
 document.addEventListener('change', ev => { if (ev.target.id === 'sort') { S.sort = ev.target.value; if (S.sort === 'near' && !here) return locate(); draw(); } });
-document.addEventListener('keydown', ev => { if (ev.key === 'Escape') { closeMenus(); $('#filters').classList.remove('open'); document.body.style.overflow = ''; } if (ev.key === '/' && !/INPUT|SELECT/.test(document.activeElement.tagName)) { ev.preventDefault(); $('#q').focus(); } });
-addEventListener('popstate', () => { readUrl(); drawTools(); draw(); });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape') { closeMenus(); closePanel(); } if (ev.key === '/' && !/INPUT|SELECT/.test(document.activeElement.tagName)) { ev.preventDefault(); $('#q').focus(); } });
 
 const get = f => fetch('data/' + f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
 try {
   [E, P, C] = await Promise.all([get('events.json'), get('places.json'), get('crowd.json')]);
   try { S.short = !!localStorage.getItem('short'); } catch { /* fine */ }
-  setup(C); readUrl(); E.forEach(prepare); drawTools(); await draw(); draw.done = true;
+  setup(C); readUrl(); E.forEach(prepare); drawTools(); if (history.state?.y) await restore(); else await draw(); draw.done = true;
 } catch (err) { console.error(err); $('#main').innerHTML = '<p class="empty">The event list did not load. Check your connection and reload the page.</p>'; }
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
