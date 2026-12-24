@@ -97,5 +97,19 @@
 "haogen":{"name": "HaOgen, Warehouse 2", "address": "Jaffa Port", "city": "Tel Aviv", "area": "jaffa", "lat": 32.0515, "lon": 34.7499},
 "gagarin":{"name": "Gagarin Club", "address": "Kibbutz Galuyot 13", "city": "Tel Aviv", "area": "south", "lat": 32.05212, "lon": 34.76741},
 "inbal":{"name": "Inbal Dance Theatre", "address": "Suzanne Dellal Centre, Yehieli 5", "city": "Tel Aviv", "area": "south", "lat": 32.06076, "lon": 34.76425},
-"beiti":{"name": "Beiti Jaffa", "address": "Jaffa, address on the event page", "city": "Tel Aviv", "area": "jaffa", "lat": null, "lon": null}
+"beiti":{"name": "Beiti Jaffa", "address": "Jaffa, address on the event page", "city": "Tel Aviv", "area": "jaffa", "lat": null, "lon": null},
+"beittami":{"name": "Beit Tami, Sheinkin garden", "address": "Sheinkin Garden", "city": "Tel Aviv", "area": "center", "lat": 32.06982, "lon": 34.77275},
+"azazel":{"name": "Azazel bar", "address": "Allenby 94", "city": "Tel Aviv", "area": "center", "lat": 32.06621, "lon": 34.77153},
+"dungeon":{"name": "Dungeon", "address": "HaArbaa 10", "city": "Tel Aviv", "area": "center", "lat": 32.0703, "lon": 34.78373},
+"lemmy":{"name": "Lemmy rock bar", "address": "Tel Aviv, address on the event page", "city": "Tel Aviv", "area": "center", "lat": null, "lon": null},
+"tmuna":{"name": "Tmuna", "address": "Soncino 8", "city": "Tel Aviv", "area": "south", "lat": 32.06629, "lon": 34.78761},
+"gray":{"name": "Gray", "address": "Ibn Gabirol 30", "city": "Tel Aviv", "area": "center", "lat": 32.07524, "lon": 34.78227},
+"thezone":{"name": "The Zone (HaEzor)", "address": "HaRakevet 13", "city": "Tel Aviv", "area": "south", "lat": 32.06307, "lon": 34.77615},
+"antakarana":{"name": "Antakarana", "address": "Yitzhak Sadeh 29", "city": "Tel Aviv", "area": "south", "lat": 32.06526, "lon": 34.78798},
+"institutfr":{"name": "Institut francais", "address": "Rothschild 7", "city": "Tel Aviv", "area": "south", "lat": 32.0626, "lon": 34.7699},
+"babel":{"name": "Babel, the Russian bookshop", "address": "Allenby 19", "city": "Tel Aviv", "area": "center", "lat": 32.07324, "lon": 34.76768},
+"mollys":{"name": "Molly Bloom's", "address": "HaYarkon 100", "city": "Tel Aviv", "area": "center", "lat": 32.07908, "lon": 34.76804},
+"zoa":{"name": "ZOA House", "address": "Daniel Frisch 1", "city": "Tel Aviv", "area": "center", "lat": 32.0746, "lon": 34.78232},
+"havana":{"name": "Havana Club", "address": "Yigal Alon 126", "city": "Tel Aviv", "area": "center", "lat": 32.07439, "lon": 34.79559},
+"dekel":{"name": "Country Dekel", "address": "Rabbi Kosovsky 69", "city": "Tel Aviv", "area": "north", "lat": 32.09633, "lon": 34.80392}
 }

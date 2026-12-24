@@ -41,6 +41,26 @@ DESCRIPTION:A walk through the shared courtyards of Tel Aviv with an archi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:beittami-the-damaged-books-fair-thousands-of-new-books-for-3-202612251
+ 000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T080000Z
+DTEND:20261225T130000Z
+SUMMARY:The damaged-books fair: thousands of new books for 30 NIS
+LOCATION:Beit Tami\, Sheinkin garden\, Sheinkin Garden\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=beittami-the-damaged
+ -books-fair-thousands-of-new-books-for-3
+DESCRIPTION:Independent publishers save books with a small crease or a stu
+ bborn sticker from the bin. In the yard by the Sheinkin garden.\n\nFree. 
+ Entry is free\, books cost 30\n\nSource: https://allevents.in/tel-aviv/%D
+ 7%99%D7%A8%D7%99%D7%93-%D7%94%D7%A4%D7%92%D7%95%D7%9E%D7%99%D7%9D-2026-%D
+ 7%90%D7%9C%D7%A4%D7%99-%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%97%D7%93%D7%A9%
+ D7%99%D7%9D-%D7%91-30-%D7%A9%D7%A7%D7%9C%D7%99%D7%9D/200031350071830\nIn 
+ the app: https://lioravrahami.github.io/spontaneous-tlv/?e=beittami-the-d
+ amaged-books-fair-thousands-of-new-books-for-3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hatachana-kollektiv-70-stalls-of-vintage-and-local-design-202612251000
  @spontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -468,6 +488,23 @@ DESCRIPTION:Melodic death metal on Christmas Day\, as one of Israel's vete
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ozen-friday-nineties-on-two-dance-floors-202612252130@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T193000Z
+DTEND:20261226T020000Z
+SUMMARY:Friday nineties on two dance floors
+LOCATION:Ozen Bar\, Ben Zion Boulevard 1\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-friday-nineties
+ -on-two-dance-floors
+DESCRIPTION:One room for the nineties\, one for the 2000s\, with glitter a
+ nd a pretend fireplace.\n\nPrice not listed\n\nSource: https://allevents.
+ in/tel-aviv/%D7%A0%D7%99%D7%99%D7%A0%D7%98%D7%99%D7%96-%D7%91%D7%A9%D7%99
+ %D7%A9%D7%99-%D7%912-%D7%A8%D7%97%D7%91%D7%95%D7%AA/200031350078816\nIn t
+ he app: https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-friday-nin
+ eties-on-two-dance-floors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hatachana-kollektiv-70-stalls-of-vintage-and-local-design-202612261000
  @spontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -731,6 +768,24 @@ DESCRIPTION:Hundreds of conversations in twelve languages\, Esperanto incl
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:havana-havana-club-on-saturday-salsa-and-bachata-202612262100@spontane
+ ous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T190000Z
+DTEND:20261227T000000Z
+SUMMARY:Havana Club on Saturday: salsa and bachata
+LOCATION:Havana Club\, Yigal Alon 126\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=havana-havana-club-o
+ n-saturday-salsa-and-bachata
+DESCRIPTION:Warm-up at nine\, classes for every level at half past nine\, 
+ then dancing on two floors.\n\n50 to 60 NIS\n\nSource: https://www.salsav
+ ida.com/event/israel/tel-aviv/havana-club-weekly-salsa-bachata/\nIn the a
+ pp: https://lioravrahami.github.io/spontaneous-tlv/?e=havana-havana-club-
+ on-saturday-salsa-and-bachata
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:inbal-naseem-a-duet-for-a-musician-and-a-dancer-202612262100@spontaneo
  us-tlv
 DTSTAMP:20261224T100000Z
@@ -886,6 +941,23 @@ DESCRIPTION:One of the strangest and saddest anime films ever made\, on th
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gagarin-new-year-rave-drum-and-bass-with-symplex-202701012200@spontane
+ ous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T200000Z
+DTEND:20270102T040000Z
+SUMMARY:New Year Rave: drum and bass with SYMPLEX
+LOCATION:Gagarin Club\, Kibbutz Galuyot 13\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=gagarin-new-year-rav
+ e-drum-and-bass-with-symplex
+DESCRIPTION:The drum-and-bass family starts the year with a Czech guest\, 
+ first time here.\n\nPrice not listed\n\nSource: https://allevents.in/tel-
+ aviv/new-year-rave-2027-symplex-cz-first-time-in-israel/200031123968826\n
+ In the app: https://lioravrahami.github.io/spontaneous-tlv/?e=gagarin-new
+ -year-rave-drum-and-bass-with-symplex
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:matmon-board-games-202701021400@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270102T120000Z
@@ -994,6 +1066,28 @@ DESCRIPTION:The 1931 film enters the public domain this week\, so they sho
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:shevet-ecstatic-dance-and-workshop-with-dj-chief-202701022100@spontane
+ ous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T213000Z
+SUMMARY:Check first: Ecstatic dance and workshop with DJ Chief
+LOCATION:Shevet\, Paul Kor 16\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=shevet-ecstatic-danc
+ e-and-workshop-with-dj-chief
+DESCRIPTION:Half guided games\, half free dancing in a safe space at the S
+ hevet house.\n\nPrice not listed\n\nCheck first: The page is old\, so ask
+  Shevet if this date is on\n\nWhatsApp group: https://chat.whatsapp.com/F
+ AReXIbUG2KEqUFtqWtapp\nWebsite: https://shevet.org.il/\nSource: https://a
+ llevents.in/tel-aviv/ecstatic-dance-%E2%98%85-%D7%A8%D7%99%D7%A7%D7%95%D7
+ %93-%D7%90%D7%A7%D7%A1%D7%98%D7%98%D7%99-%E2%98%86-dj-chief/2000286251893
+ 46\n@shevetribe: https://www.instagram.com/shevetribe/\nIn the app: https
+ ://lioravrahami.github.io/spontaneous-tlv/?e=shevet-ecstatic-dance-and-wo
+ rkshop-with-dj-chief\n\nLikely M:F 39:61 ±12\nPage M:F 44:56 ±7 (@sheve
+ tribe\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:meretz-nitzan-alon-202701022145@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270102T194500Z
@@ -1008,6 +1102,24 @@ DESCRIPTION:Alternative pop from a songwriter\, guitarist and producer\, b
  .org/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=mere
  tz-nitzan-alon\n\nLikely M:F 41:59 ±11\nPage M:F 45:55 ±4 (@hameretz2\,
   24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mecholot-pishpashuk-a-giant-vintage-fair-at-the-port-202701081000@spon
+ taneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T080000Z
+DTEND:20270108T150000Z
+SUMMARY:Pishpashuk: a giant vintage fair at the port
+LOCATION:Beit HaMecholot\, Jaffa Port\, Jaffa
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=mecholot-pishpashuk-
+ a-giant-vintage-fair-at-the-port
+DESCRIPTION:Three days of old clothes\, toys and good people\, under a roo
+ f.\n\nFree\n\nSource: https://allevents.in/tel-aviv/%D7%99%D7%A8%D7%99%D7
+ %93-%D7%A4%D7%A9%D7%A4%D7%A9%D7%95%D7%A7-%D7%97%D7%95%D7%96%D7%A8-%E2%9C%
+ A6-07-09-01-2027/200031354986747\nIn the app: https://lioravrahami.github
+ .io/spontaneous-tlv/?e=mecholot-pishpashuk-a-giant-vintage-fair-at-the-po
+ rt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1138,6 +1250,24 @@ DESCRIPTION:An all-night techno party for people over 30. No photos on the
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mecholot-pishpashuk-a-giant-vintage-fair-at-the-port-202701091000@spon
+ taneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T080000Z
+DTEND:20270109T160000Z
+SUMMARY:Pishpashuk: a giant vintage fair at the port
+LOCATION:Beit HaMecholot\, Jaffa Port\, Jaffa
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=mecholot-pishpashuk-
+ a-giant-vintage-fair-at-the-port
+DESCRIPTION:Three days of old clothes\, toys and good people\, under a roo
+ f.\n\nFree\n\nSource: https://allevents.in/tel-aviv/%D7%99%D7%A8%D7%99%D7
+ %93-%D7%A4%D7%A9%D7%A4%D7%A9%D7%95%D7%A7-%D7%97%D7%95%D7%96%D7%A8-%E2%9C%
+ A6-07-09-01-2027/200031354986747\nIn the app: https://lioravrahami.github
+ .io/spontaneous-tlv/?e=mecholot-pishpashuk-a-giant-vintage-fair-at-the-po
+ rt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:radical-lynch-saturday-202701091730@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270109T153000Z
@@ -1173,6 +1303,21 @@ DESCRIPTION:A Berlin idea: pay once\, then refill your glass with wine and
   https://lioravrahami.github.io/spontaneous-tlv/?e=weinerei\n\nLikely M:F
   30:70 ±10\nPage M:F 32:68 ±4 (@matmon.space\, 24.12.26)
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lemmy-thrash-metal-at-lemmy-bar-202701092000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T213000Z
+SUMMARY:Thrash metal at Lemmy bar
+LOCATION:Lemmy rock bar\, Tel Aviv\, address on the event page\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=lemmy-thrash-metal-a
+ t-lemmy-bar
+DESCRIPTION:Two bands\, STRIDENT and CHOP HAMMER\, and a table full of pat
+ ches and shirts.\n\nPrice not listed\n\nSource: https://allevents.in/tel-
+ aviv/no-to-morrow/200031343557103\nIn the app: https://lioravrahami.githu
+ b.io/spontaneous-tlv/?e=lemmy-thrash-metal-at-lemmy-bar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1360,6 +1505,58 @@ DESCRIPTION:Two hosts\, wild stories and a drink. In Hebrew.\n\nPrice not
  listed\n\nTickets: https://bar-giyora.co.il/product/pvdkast-2000-lyyb-bbr
  -gyvra-16-01-2027/\nIn the app: https://lioravrahami.github.io/spontaneou
  s-tlv/?e=bargiyora-podcast-2000-live-and-out-of-control
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gray-alice-in-chains-unplugged-202701161930@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T173000Z
+DTEND:20270116T200000Z
+SUMMARY:Alice in Chains\, unplugged
+LOCATION:Gray\, Ibn Gabirol 30\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=gray-alice-in-chains
+ -unplugged
+DESCRIPTION:The band Stellar Lane plays the famous acoustic concert again\
+ , thirty years later.\n\nPrice not listed\n\nSource: https://allevents.in
+ /tel-aviv/%E2%98%85%E2%98%85-alice-in-chains-unplugged-tribute-%E2%98%85%
+ E2%98%85-graytlv-%E2%98%85%E2%98%85-1601/200031134239333\nIn the app: htt
+ ps://lioravrahami.github.io/spontaneous-tlv/?e=gray-alice-in-chains-unplu
+ gged
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shablul-gabriel-palatchi-trio-202701162030@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T183000Z
+DTEND:20270116T203000Z
+SUMMARY:Gabriel Palatchi Trio
+LOCATION:Shablul Jazz\, Carlebach 23\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=shablul-gabriel-pala
+ tchi-trio
+DESCRIPTION:An Argentinian-Israeli pianist mixes tango\, Cuban and Balkan 
+ music with jazz.\n\nPrice not listed\n\nSource: https://allevents.in/tel-
+ aviv/gabriel-palatchi-trio-live-in-tel-aviv/200031354979316\nIn the app: 
+ https://lioravrahami.github.io/spontaneous-tlv/?e=shablul-gabriel-palatch
+ i-trio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azazel-amos-zimmerman-sings-neil-young-202701162100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T190000Z
+DTEND:20270116T213000Z
+SUMMARY:Amos Zimmerman sings Neil Young
+LOCATION:Azazel bar\, Allenby 94\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=azazel-amos-zimmerma
+ n-sings-neil-young
+DESCRIPTION:A quiet Saturday in a small bar with the songs of Neil Young a
+ nd a tiny drum kit.\n\nFree. "Entry is free and so is the love"\n\nSource
+ : https://allevents.in/tel-aviv/%D7%A2%D7%9E%D7%95%D7%A1-%D7%A6%D7%99%D7%
+ 9E%D7%A8%D7%9E%D7%9F-%D7%9E%D7%91%D7%A6%D7%A2-%D7%A0%D7%99%D7%9C-%D7%99%D
+ 7%90%D7%A0%D7%92-%D7%9B%D7%A0%D7%99%D7%A1%D7%94-%D7%97%D7%95%D7%A4%D7%A9%
+ D7%99%D7%AA-%D7%90%D7%95%D7%A8%D7%97-%D7%A0%D7%93%D7%99-%D7%91%D7%99%D7%9
+ C%D7%95/200031350072933\nIn the app: https://lioravrahami.github.io/spont
+ aneous-tlv/?e=azazel-amos-zimmerman-sings-neil-young
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

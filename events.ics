@@ -251,6 +251,24 @@ RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=6
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dekel-capital-latina-thursday-salsa-and-bachata-202612242100@spontaneo
+ us-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261224T190000Z
+DTEND:20261225T010000Z
+SUMMARY:Capital Latina: Thursday salsa and bachata
+LOCATION:Country Dekel\, Rabbi Kosovsky 69\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=dekel-capital-latina
+ -thursday-salsa-and-bachata
+DESCRIPTION:Lessons for all levels\, beginners too\, then two halls of dan
+ cing until three. Come without a partner.\n\n50 NIS\n\nSource: https://ww
+ w.salsavida.com/event/israel/tel-aviv/thursday-salsa-and-bachata-lessons-
+ and-party/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e
+ =dekel-capital-latina-thursday-salsa-and-bachata
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hoodna-the-fragile-stand-up-evening-78-202612242100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261224T190000Z
@@ -300,6 +318,23 @@ DESCRIPTION:Sharp and funny songs with a band\, one year after the album a
  meretz2.org/e/kosta/\nIn the app: https://lioravrahami.github.io/spontane
  ous-tlv/?e=hameretz2-kosta-kaplan-the-angriest-dog-in-the-world\n\nLikely
   M:F 41:59 ±11\nPage M:F 45:55 ±4 (@hameretz2\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:studiodance-milonga-zorro-december-edition-202612242130@spontaneous-tl
+ v
+DTSTAMP:20261224T100000Z
+DTSTART:20261224T193000Z
+DTEND:20261224T230000Z
+SUMMARY:Milonga ZORRO\, December edition
+LOCATION:Studio Dance Tel Aviv\, Sa'adia Gaon 24\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=studiodance-milonga-
+ zorro-december-edition
+DESCRIPTION:Tango once a month on a very good floor\, with wine and a surp
+ rise cocktail.\n\n50 to 60 NIS. 50 before 22:00\n\nSource: https://alleve
+ nts.in/tel-aviv/milonga-zorro-special-december-edition/200031148855502\nI
+ n the app: https://lioravrahami.github.io/spontaneous-tlv/?e=studiodance-
+ milonga-zorro-december-edition
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -381,6 +416,23 @@ DESCRIPTION:A record collector from California plays techno and house\, wi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:immanuel-midnight-mass-with-mulled-wine-202612242300@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261224T210000Z
+DTEND:20261224T223000Z
+SUMMARY:Midnight Mass with mulled wine
+LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=immanuel-midnight-ma
+ ss-with-mulled-wine
+DESCRIPTION:A small Hebrew-speaking Lutheran community celebrates Christma
+ s at midnight and then offers Swedish glögg and snacks. You are welcome 
+ to stay.\n\nFree\n\nSource: https://allevents.in/tel-aviv/%D7%9E%D7%99%D7
+ %A1%D7%AA-%D7%97%D7%A6%D7%95%D7%AA-midnight-mass/200031289722247\nIn the 
+ app: https://lioravrahami.github.io/spontaneous-tlv/?e=immanuel-midnight-
+ mass-with-mulled-wine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mitzpor-market-202612250900@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261225T070000Z
@@ -412,6 +464,26 @@ DESCRIPTION:A walk through the shared courtyards of Tel Aviv with an archi
  there.\n\n70 NIS\n\nTickets: https://www.lieblinghaus.org/event-details/t
  hreshold2511heb\nIn the app: https://lioravrahami.github.io/spontaneous-t
  lv/?e=liebling-courtyards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beittami-the-damaged-books-fair-thousands-of-new-books-for-3-202612251
+ 000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T080000Z
+DTEND:20261225T130000Z
+SUMMARY:The damaged-books fair: thousands of new books for 30 NIS
+LOCATION:Beit Tami\, Sheinkin garden\, Sheinkin Garden\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=beittami-the-damaged
+ -books-fair-thousands-of-new-books-for-3
+DESCRIPTION:Independent publishers save books with a small crease or a stu
+ bborn sticker from the bin. In the yard by the Sheinkin garden.\n\nFree. 
+ Entry is free\, books cost 30\n\nSource: https://allevents.in/tel-aviv/%D
+ 7%99%D7%A8%D7%99%D7%93-%D7%94%D7%A4%D7%92%D7%95%D7%9E%D7%99%D7%9D-2026-%D
+ 7%90%D7%9C%D7%A4%D7%99-%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%97%D7%93%D7%A9%
+ D7%99%D7%9D-%D7%91-30-%D7%A9%D7%A7%D7%9C%D7%99%D7%9D/200031350071830\nIn 
+ the app: https://lioravrahami.github.io/spontaneous-tlv/?e=beittami-the-d
+ amaged-books-fair-thousands-of-new-books-for-3
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -842,6 +914,23 @@ DESCRIPTION:Melodic death metal on Christmas Day\, as one of Israel's vete
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ozen-friday-nineties-on-two-dance-floors-202612252130@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T193000Z
+DTEND:20261226T020000Z
+SUMMARY:Friday nineties on two dance floors
+LOCATION:Ozen Bar\, Ben Zion Boulevard 1\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-friday-nineties
+ -on-two-dance-floors
+DESCRIPTION:One room for the nineties\, one for the 2000s\, with glitter a
+ nd a pretend fireplace.\n\nPrice not listed\n\nSource: https://allevents.
+ in/tel-aviv/%D7%A0%D7%99%D7%99%D7%A0%D7%98%D7%99%D7%96-%D7%91%D7%A9%D7%99
+ %D7%A9%D7%99-%D7%912-%D7%A8%D7%97%D7%91%D7%95%D7%AA/200031350078816\nIn t
+ he app: https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-friday-nin
+ eties-on-two-dance-floors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hatachana-kollektiv-70-stalls-of-vintage-and-local-design-202612261000
  @spontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -1102,6 +1191,24 @@ DESCRIPTION:Hundreds of conversations in twelve languages\, Esperanto incl
  irthday-language-exchange-event-2612\nMeetup: https://www.meetup.com/lang
  uage-exchange-event-tel-aviv/events/317847360/\nIn the app: https://liora
  vrahami.github.io/spontaneous-tlv/?e=fluent-birthday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:havana-havana-club-on-saturday-salsa-and-bachata-202612262100@spontane
+ ous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T190000Z
+DTEND:20261227T000000Z
+SUMMARY:Havana Club on Saturday: salsa and bachata
+LOCATION:Havana Club\, Yigal Alon 126\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=havana-havana-club-o
+ n-saturday-salsa-and-bachata
+DESCRIPTION:Warm-up at nine\, classes for every level at half past nine\, 
+ then dancing on two floors.\n\n50 to 60 NIS\n\nSource: https://www.salsav
+ ida.com/event/israel/tel-aviv/havana-club-weekly-salsa-bachata/\nIn the a
+ pp: https://lioravrahami.github.io/spontaneous-tlv/?e=havana-havana-club-
+ on-saturday-salsa-and-bachata
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1387,6 +1494,23 @@ RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:callas-eurovision-sunday-with-the-eurofalsh-202612272100@spontaneous-t
+ lv
+DTSTAMP:20261224T100000Z
+DTSTART:20261227T190000Z
+DTEND:20261227T233000Z
+SUMMARY:Eurovision Sunday with the EuroFalsh
+LOCATION:Callas\, Menachem Begin 37\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=callas-eurovision-su
+ nday-with-the-eurofalsh
+DESCRIPTION:Drag artists lip-sync Eurovision\, badly on purpose. Every Sun
+ day\, doors at nine\, show at ten.\n\nFree\nDoors 21:00\n\nSource: https:
+ //allevents.in/tel-aviv/eurovision-sunday-with-the-eurofalsh/200031361726
+ 505\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=callas
+ -eurovision-sunday-with-the-eurofalsh
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kulialma-eternal-struggle-free-hardcore-night-202612272100@spontaneous
  -tlv
 DTSTAMP:20261224T100000Z
@@ -1515,6 +1639,22 @@ DESCRIPTION:Tiny original plays on four stages at once\, even in the offic
  24 to 29 December\n\nTickets: https://www.tzavta.co.il/event/5257\nIn the
   app: https://lioravrahami.github.io/spontaneous-tlv/?e=tzavta-short-thea
  tre-marathon-28
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:babel-a-russian-bookshop-turns-eleven-202612281900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261228T170000Z
+DTEND:20261228T203000Z
+SUMMARY:A Russian bookshop turns eleven
+LOCATION:Babel\, the Russian bookshop\, Allenby 19\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=babel-a-russian-book
+ shop-turns-eleven
+DESCRIPTION:The shop Babel and its small publishing house invite friends f
+ or an evening.\n\nFree\n\nSource: https://allevents.in/tel-aviv/%D0%9D%D0
+ %B0%D0%BC-11-%D0%BB%D0%B5%D1%82/200031222668934\nIn the app: https://lior
+ avrahami.github.io/spontaneous-tlv/?e=babel-a-russian-bookshop-turns-elev
+ en
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2168,6 +2308,24 @@ DESCRIPTION:A talk about what mushrooms and LSD do to artists\, writers an
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:havana-havana-club-on-tuesday-salsa-and-bachata-202612292100@spontaneo
+ us-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261229T190000Z
+DTEND:20261230T000000Z
+SUMMARY:Havana Club on Tuesday: salsa and bachata
+LOCATION:Havana Club\, Yigal Alon 126\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=havana-havana-club-o
+ n-tuesday-salsa-and-bachata
+DESCRIPTION:Warm-up at nine\, classes for every level at half past nine\, 
+ then dancing on two floors.\n\n50 to 60 NIS\n\nSource: https://www.salsav
+ ida.com/event/israel/tel-aviv/havana-club-weekly-salsa-bachata/\nIn the a
+ pp: https://lioravrahami.github.io/spontaneous-tlv/?e=havana-havana-club-
+ on-tuesday-salsa-and-bachata
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hoodna-tlv-laughs-stand-up-in-english-202612292100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261229T190000Z
@@ -2459,6 +2617,25 @@ RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tba-oriya-bartal-a-show-once-in-ten-years-202612302030@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261230T183000Z
+DTEND:20261230T203000Z
+SUMMARY:Oriya Bartal: a show once in ten years
+LOCATION:Place to be announced\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tba-oriya-bartal-a-s
+ how-once-in-ten-years
+DESCRIPTION:A trombone-playing singer launches "Sari" with ten players\, f
+ rom quiet folk to heavy groove.\n\nPrice not listed\n\nAt Beit HaYotzer\,
+  Hangar 19\, Tel Aviv Port\n\nSource: https://allevents.in/tel-aviv/%D7%9
+ 0%D7%95%D7%A8%D7%99%D7%94-%D7%91%D7%A8%D7%98%D7%9C-%D7%94%D7%95%D7%A4%D7%
+ A2%D7%AA-%D7%94%D7%A9%D7%A7%D7%94-%D7%9Cep-%D7%94%D7%97%D7%93%D7%A9-%D7%A
+ 1%D7%A8%D7%99-%D7%91%D7%91%D7%99%D7%AA-%D7%94%D7%99%D7%95%D7%A6%D7%A8-301
+ 226/200031220890932\nIn the app: https://lioravrahami.github.io/spontaneo
+ us-tlv/?e=tba-oriya-bartal-a-show-once-in-ten-years
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:meretz-masquerade-202612302130@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261230T193000Z
@@ -2719,6 +2896,41 @@ DESCRIPTION:A cafe in the south closes its kitchen for one night: three DJ
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:azazel-new-year-at-azazel-free-entry-202612312100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261231T190000Z
+DTEND:20270101T010000Z
+SUMMARY:New Year at Azazel\, free entry
+LOCATION:Azazel bar\, Allenby 94\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=azazel-new-year-at-a
+ zazel-free-entry
+DESCRIPTION:The house DJ and the owner share the booth in a small Allenby 
+ bar.\n\nFree\n\nSource: https://allevents.in/tel-aviv/%D7%9E%D7%A1%D7%99%
+ D7%91%D7%AA-%D7%A1%D7%99%D7%9C%D7%91%D7%A1%D7%98%D7%A8-%D7%91%D7%A2%D7%96
+ %D7%90%D7%96%D7%9C-%D7%9B%D7%A0%D7%99%D7%A1%D7%94-%D7%97%D7%95%D7%A4%D7%A
+ 9%D7%99%D7%AA/200031350075948\nIn the app: https://lioravrahami.github.io
+ /spontaneous-tlv/?e=azazel-new-year-at-azazel-free-entry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:havana-havana-club-on-thursday-salsa-and-bachata-202612312100@spontane
+ ous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261231T190000Z
+DTEND:20270101T000000Z
+SUMMARY:Havana Club on Thursday: salsa and bachata
+LOCATION:Havana Club\, Yigal Alon 126\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=havana-havana-club-o
+ n-thursday-salsa-and-bachata
+DESCRIPTION:Warm-up at nine\, classes for every level at half past nine\, 
+ then dancing on two floors.\n\n50 to 60 NIS\n\nSource: https://www.salsav
+ ida.com/event/israel/tel-aviv/havana-club-weekly-salsa-bachata/\nIn the a
+ pp: https://lioravrahami.github.io/spontaneous-tlv/?e=havana-havana-club-
+ on-thursday-salsa-and-bachata
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kulialma-new-year-at-kuli-alma-202612312100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261231T190000Z
@@ -2766,6 +2978,24 @@ DESCRIPTION:Social swing dancing with a new partner every song. Free if yo
   app: https://lioravrahami.github.io/spontaneous-tlv/?e=swing-party\n\nLi
  kely M:F 25:75 ±9\nPage M:F 26:74 ±3 (@swingitisrael\, 24.12.26)
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dungeon-new-year-s-decades-party-in-the-dungeon-202612312130@spontaneo
+ us-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261231T193000Z
+DTEND:20270101T020000Z
+SUMMARY:New Year's decades party in the Dungeon
+LOCATION:Dungeon\, HaArbaa 10\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=dungeon-new-year-s-d
+ ecades-party-in-the-dungeon
+DESCRIPTION:A nostalgia crew takes the songs of the 80s\, 90s and 2000s in
+ to the city's kinky club for one night.\n\nPrice not listed\n\nSource: ht
+ tps://allevents.in/tel-aviv/%D7%A1%D7%99%D7%9C%D7%91%D7%A1%D7%98%D7%A8-%D
+ 7%A2%D7%A9%D7%95%D7%A8%D7%99%D7%9D-%D7%91%D7%93%D7%90%D7%A0%D7%92%D7%B3%D
+ 7%9F/200031177846350\nIn the app: https://lioravrahami.github.io/spontane
+ ous-tlv/?e=dungeon-new-year-s-decades-party-in-the-dungeon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2978,6 +3208,23 @@ DESCRIPTION:One of the strangest and saddest anime films ever made\, on th
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gagarin-new-year-rave-drum-and-bass-with-symplex-202701012200@spontane
+ ous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T200000Z
+DTEND:20270102T040000Z
+SUMMARY:New Year Rave: drum and bass with SYMPLEX
+LOCATION:Gagarin Club\, Kibbutz Galuyot 13\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=gagarin-new-year-rav
+ e-drum-and-bass-with-symplex
+DESCRIPTION:The drum-and-bass family starts the year with a Czech guest\, 
+ first time here.\n\nPrice not listed\n\nSource: https://allevents.in/tel-
+ aviv/new-year-rave-2027-symplex-cz-first-time-in-israel/200031123968826\n
+ In the app: https://lioravrahami.github.io/spontaneous-tlv/?e=gagarin-new
+ -year-rave-drum-and-bass-with-symplex
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:matmon-board-games-202701021400@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270102T120000Z
@@ -3086,6 +3333,28 @@ DESCRIPTION:The 1931 film enters the public domain this week\, so they sho
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:shevet-ecstatic-dance-and-workshop-with-dj-chief-202701022100@spontane
+ ous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T213000Z
+SUMMARY:Check first: Ecstatic dance and workshop with DJ Chief
+LOCATION:Shevet\, Paul Kor 16\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=shevet-ecstatic-danc
+ e-and-workshop-with-dj-chief
+DESCRIPTION:Half guided games\, half free dancing in a safe space at the S
+ hevet house.\n\nPrice not listed\n\nCheck first: The page is old\, so ask
+  Shevet if this date is on\n\nWhatsApp group: https://chat.whatsapp.com/F
+ AReXIbUG2KEqUFtqWtapp\nWebsite: https://shevet.org.il/\nSource: https://a
+ llevents.in/tel-aviv/ecstatic-dance-%E2%98%85-%D7%A8%D7%99%D7%A7%D7%95%D7
+ %93-%D7%90%D7%A7%D7%A1%D7%98%D7%98%D7%99-%E2%98%86-dj-chief/2000286251893
+ 46\n@shevetribe: https://www.instagram.com/shevetribe/\nIn the app: https
+ ://lioravrahami.github.io/spontaneous-tlv/?e=shevet-ecstatic-dance-and-wo
+ rkshop-with-dj-chief\n\nLikely M:F 39:61 ±12\nPage M:F 44:56 ±7 (@sheve
+ tribe\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:meretz-nitzan-alon-202701022145@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270102T194500Z
@@ -3167,6 +3436,23 @@ DESCRIPTION:A free Sunday screening in a music bar: the 1999 film Mashehu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tba-speed-dating-for-thirty-and-over-202701032000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270103T180000Z
+DTEND:20270103T203000Z
+SUMMARY:Check first: Speed dating for thirty and over
+LOCATION:Place to be announced\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tba-speed-dating-for
+ -thirty-and-over
+DESCRIPTION:Short talks at small tables\, then free time at the bar.\n\nPr
+ ice not listed\n\nCheck first: At London Ministore\, Ibn Gabirol 30\n\nSo
+ urce: https://allevents.in/tel-aviv/3-1-%D7%A1%D7%A4%D7%99%D7%93-%D7%93%D
+ 7%99%D7%99%D7%98-%D7%9C%D7%92%D7%99%D7%9C%D7%90%D7%99-30-%D7%A4%D7%9C%D7%
+ 95%D7%A1/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=
+ tba-speed-dating-for-thirty-and-over
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:write-haus-202701032000@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270103T180000Z
@@ -3181,6 +3467,26 @@ DESCRIPTION:Read a short piece\, talk about how it works\, then work on th
  .secrettelaviv.com/tickets/write-haus-writers-workshop-caos\nIn the app: 
  https://lioravrahami.github.io/spontaneous-tlv/?e=write-haus
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bargiyora-freudian-slip-stand-up-about-therapy-202701032100@spontaneou
+ s-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270103T190000Z
+DTEND:20270103T210000Z
+SUMMARY:Freudian Slip: stand-up about therapy
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-freudian-s
+ lip-stand-up-about-therapy
+DESCRIPTION:Five comedians on their mothers\, their therapists and why no 
+ relationship lasts.\n\nPrice not listed\n\nSource: https://allevents.in/t
+ el-aviv/%D7%A4%D7%9C%D7%99%D7%98%D7%94-%D7%A4%D7%A8%D7%95%D7%99%D7%93%D7%
+ 99%D7%90%D7%A0%D7%99%D7%AA-%D7%A2%D7%A8%D7%91-%D7%94%D7%A1%D7%98%D7%A0%D7
+ %93%D7%90%D7%A4-%D7%A9%D7%9C-%D7%94%D7%A4%D7%A1%D7%99%D7%9B%D7%95%D7%9C%D
+ 7%95%D7%92%D7%99%D7%94-%D7%91%D7%91%D7%A8-%D7%92%D7%99%D7%95%D7%A8%D7%90/
+ 200031351311230\nIn the app: https://lioravrahami.github.io/spontaneous-t
+ lv/?e=bargiyora-freudian-slip-stand-up-about-therapy
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3589,6 +3895,24 @@ DESCRIPTION:Second-wave emo about bad wars and general anger\, then grunge
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mecholot-pishpashuk-a-giant-vintage-fair-at-the-port-202701071500@spon
+ taneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270107T130000Z
+DTEND:20270107T180000Z
+SUMMARY:Pishpashuk: a giant vintage fair at the port
+LOCATION:Beit HaMecholot\, Jaffa Port\, Jaffa
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=mecholot-pishpashuk-
+ a-giant-vintage-fair-at-the-port
+DESCRIPTION:Three days of old clothes\, toys and good people\, under a roo
+ f.\n\nFree\n\nSource: https://allevents.in/tel-aviv/%D7%99%D7%A8%D7%99%D7
+ %93-%D7%A4%D7%A9%D7%A4%D7%A9%D7%95%D7%A7-%D7%97%D7%95%D7%96%D7%A8-%E2%9C%
+ A6-07-09-01-2027/200031354986747\nIn the app: https://lioravrahami.github
+ .io/spontaneous-tlv/?e=mecholot-pishpashuk-a-giant-vintage-fair-at-the-po
+ rt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:swing-taster-202701071930@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270107T173000Z
@@ -3604,6 +3928,25 @@ DESCRIPTION:One hour of Lindy Hop basics for people who have never danced.
  aster\n\nLikely M:F 25:75 ±9\nPage M:F 26:74 ±3 (@swingitisrael\, 24.12
  .26)
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:antakarana-when-god-whispers-a-talk-on-coincidences-202701072000@spont
+ aneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270107T180000Z
+DTEND:20270107T200000Z
+SUMMARY:When God whispers: a talk on coincidences
+LOCATION:Antakarana\, Yitzhak Sadeh 29\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=antakarana-when-god-
+ whispers-a-talk-on-coincidences
+DESCRIPTION:A philosophy community asks if strange coincidences mean somet
+ hing.\n\n55 NIS\n\nWebsite: https://www.antakarana.org.il/lecture-coincid
+ ences\nSource: https://allevents.in/tel-aviv/%D7%9B%D7%A9%D7%90%D7%9C%D7%
+ 95%D7%94%D7%99%D7%9D-%D7%9C%D7%95%D7%97%D7%A9-%D7%94%D7%A8%D7%A6%D7%90%D7
+ %94-%D7%A2%D7%9C-%D7%A6%D7%99%D7%A8%D7%95%D7%A4%D7%99-%D7%9E%D7%A7%D7%A8%
+ D7%99%D7%9D/200031213712434\nIn the app: https://lioravrahami.github.io/s
+ pontaneous-tlv/?e=antakarana-when-god-whispers-a-talk-on-coincidences
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3694,6 +4037,21 @@ DESCRIPTION:Nineties-style Israeli rock with rough guitars\, soft tunes an
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tmuna-no-mad-album-release-202701072100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270107T190000Z
+DTEND:20270107T213000Z
+SUMMARY:No-mad: album release
+LOCATION:Tmuna\, Soncino 8\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tmuna-no-mad-album-r
+ elease
+DESCRIPTION:A young local band plays the first album that people abroad al
+ ready praise.\n\nPrice not listed\n\nSource: https://allevents.in/tel-avi
+ v/no-mad-album-release-show/200031156626947\nIn the app: https://lioravra
+ hami.github.io/spontaneous-tlv/?e=tmuna-no-mad-album-release
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hameretz2-yotam-reches-one-day-202701072115@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270107T191500Z
@@ -3724,6 +4082,24 @@ DESCRIPTION:A desert-festival community brings its art\, colours and danci
  he place is not published yet\n\nInstagram: https://www.instagram.com/p/D
  hIzXm_NL1q/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?
  e=tba-pixel-planet-lands-in-the-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mecholot-pishpashuk-a-giant-vintage-fair-at-the-port-202701081000@spon
+ taneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T080000Z
+DTEND:20270108T150000Z
+SUMMARY:Pishpashuk: a giant vintage fair at the port
+LOCATION:Beit HaMecholot\, Jaffa Port\, Jaffa
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=mecholot-pishpashuk-
+ a-giant-vintage-fair-at-the-port
+DESCRIPTION:Three days of old clothes\, toys and good people\, under a roo
+ f.\n\nFree\n\nSource: https://allevents.in/tel-aviv/%D7%99%D7%A8%D7%99%D7
+ %93-%D7%A4%D7%A9%D7%A4%D7%A9%D7%95%D7%A7-%D7%97%D7%95%D7%96%D7%A8-%E2%9C%
+ A6-07-09-01-2027/200031354986747\nIn the app: https://lioravrahami.github
+ .io/spontaneous-tlv/?e=mecholot-pishpashuk-a-giant-vintage-fair-at-the-po
+ rt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3854,6 +4230,24 @@ DESCRIPTION:An all-night techno party for people over 30. No photos on the
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mecholot-pishpashuk-a-giant-vintage-fair-at-the-port-202701091000@spon
+ taneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T080000Z
+DTEND:20270109T160000Z
+SUMMARY:Pishpashuk: a giant vintage fair at the port
+LOCATION:Beit HaMecholot\, Jaffa Port\, Jaffa
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=mecholot-pishpashuk-
+ a-giant-vintage-fair-at-the-port
+DESCRIPTION:Three days of old clothes\, toys and good people\, under a roo
+ f.\n\nFree\n\nSource: https://allevents.in/tel-aviv/%D7%99%D7%A8%D7%99%D7
+ %93-%D7%A4%D7%A9%D7%A4%D7%A9%D7%95%D7%A7-%D7%97%D7%95%D7%96%D7%A8-%E2%9C%
+ A6-07-09-01-2027/200031354986747\nIn the app: https://lioravrahami.github
+ .io/spontaneous-tlv/?e=mecholot-pishpashuk-a-giant-vintage-fair-at-the-po
+ rt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:radical-lynch-saturday-202701091730@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270109T153000Z
@@ -3889,6 +4283,21 @@ DESCRIPTION:A Berlin idea: pay once\, then refill your glass with wine and
   https://lioravrahami.github.io/spontaneous-tlv/?e=weinerei\n\nLikely M:F
   30:70 ±10\nPage M:F 32:68 ±4 (@matmon.space\, 24.12.26)
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lemmy-thrash-metal-at-lemmy-bar-202701092000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T213000Z
+SUMMARY:Thrash metal at Lemmy bar
+LOCATION:Lemmy rock bar\, Tel Aviv\, address on the event page\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=lemmy-thrash-metal-a
+ t-lemmy-bar
+DESCRIPTION:Two bands\, STRIDENT and CHOP HAMMER\, and a table full of pat
+ ches and shirts.\n\nPrice not listed\n\nSource: https://allevents.in/tel-
+ aviv/no-to-morrow/200031343557103\nIn the app: https://lioravrahami.githu
+ b.io/spontaneous-tlv/?e=lemmy-thrash-metal-at-lemmy-bar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3991,6 +4400,24 @@ DESCRIPTION:A new band plays in public for the first time.\n\nPrice not li
  www.levontin7.com/events/bijofu-%D7%94%D7%95%D7%A4%D7%A2%D7%AA-%D7%91%D7%
  9B%D7%95%D7%A8%D7%94/\nIn the app: https://lioravrahami.github.io/spontan
  eous-tlv/?e=levontin7-bijofu-first-show-ever
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:inbal-monger-dance-theatre-by-barak-marshall-202701102030@spontaneous-
+ tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270110T183000Z
+DTEND:20270110T193000Z
+SUMMARY:Monger: dance theatre by Barak Marshall
+LOCATION:Inbal Dance Theatre\, Suzanne Dellal Centre\, Yehieli 5\, Tel Avi
+ v
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=inbal-monger-dance-t
+ heatre-by-barak-marshall
+DESCRIPTION:Funny\, fast group dances about servants in the basement of a 
+ rich house.\n\nPrice not listed\n\nSource: https://allevents.in/tel-aviv/
+ monger-by-barak-marshall-inbal-dance-company/200031290216750\nIn the app:
+  https://lioravrahami.github.io/spontaneous-tlv/?e=inbal-monger-dance-the
+ atre-by-barak-marshall
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4135,6 +4562,24 @@ DESCRIPTION:A community sits around a fire in Park HaMesila and looks at o
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:inbal-monger-dance-theatre-by-barak-marshall-202701122030@spontaneous-
+ tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270112T183000Z
+DTEND:20270112T193000Z
+SUMMARY:Monger: dance theatre by Barak Marshall
+LOCATION:Inbal Dance Theatre\, Suzanne Dellal Centre\, Yehieli 5\, Tel Avi
+ v
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=inbal-monger-dance-t
+ heatre-by-barak-marshall
+DESCRIPTION:Funny\, fast group dances about servants in the basement of a 
+ rich house.\n\nPrice not listed\n\nSource: https://allevents.in/tel-aviv/
+ monger-by-barak-marshall-inbal-dance-company/200031290216750\nIn the app:
+  https://lioravrahami.github.io/spontaneous-tlv/?e=inbal-monger-dance-the
+ atre-by-barak-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:martef-street-orchestra-202701122100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270112T190000Z
@@ -4223,6 +4668,24 @@ DESCRIPTION:He plays on the floor of the club with the audience around him
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:inbal-monger-dance-theatre-by-barak-marshall-202701132030@spontaneous-
+ tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270113T183000Z
+DTEND:20270113T193000Z
+SUMMARY:Monger: dance theatre by Barak Marshall
+LOCATION:Inbal Dance Theatre\, Suzanne Dellal Centre\, Yehieli 5\, Tel Avi
+ v
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=inbal-monger-dance-t
+ heatre-by-barak-marshall
+DESCRIPTION:Funny\, fast group dances about servants in the basement of a 
+ rich house.\n\nPrice not listed\n\nSource: https://allevents.in/tel-aviv/
+ monger-by-barak-marshall-inbal-dance-company/200031290216750\nIn the app:
+  https://lioravrahami.github.io/spontaneous-tlv/?e=inbal-monger-dance-the
+ atre-by-barak-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:matmon-buddy-a-deadly-children-s-show-202701132100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270113T190000Z
@@ -4237,6 +4700,24 @@ DESCRIPTION:From the maker of Too Many Cooks. It was never shown in Israel
  e/program\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=
  matmon-buddy-a-deadly-children-s-show\n\nLikely M:F 30:70 ±10\nPage M:F 
  32:68 ±4 (@matmon.space\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mikes-the-nostalgic-music-quiz-202701132100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270113T190000Z
+DTEND:20270113T210000Z
+SUMMARY:Check first: The nostalgic music quiz
+LOCATION:Mike's Place\, Herbert Samuel 90\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=mikes-the-nostalgic-
+ music-quiz
+DESCRIPTION:Guess songs from the sixties to the 2000s. Come with a team\, 
+ or alone and join one.\n\n30 NIS\n\nCheck first: One text says Mike's Pla
+ ce and another the Spot Hostel\n\nSource: https://allevents.in/tel-aviv/t
+ he-nostalgic-music-quiz-%D7%97%D7%99%D7%93%D7%95%D7%9F-%D7%9E%D7%95%D7%96
+ %D7%99%D7%A7%D7%94-%D7%A0%D7%95%D7%A1%D7%98%D7%9C%D7%92%D7%99%D7%AA/20003
+ 1351055036\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e
+ =mikes-the-nostalgic-music-quiz
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4291,6 +4772,25 @@ DESCRIPTION:One practical evening: measuring\, drilling\, hanging\, sealin
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:institutfr-opening-thirteen-young-photographers-look-at-pari-202701141
+ 900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T183000Z
+SUMMARY:Opening: thirteen young photographers look at Paris
+LOCATION:Institut francais\, Rothschild 7\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=institutfr-opening-t
+ hirteen-young-photographers-look-at-pari
+DESCRIPTION:A photo exhibition opens with wine at the French institute.\n\
+ nFree\n\nSource: https://allevents.in/tel-aviv/vernissage-apprendre-de-la
+ -ville-dans-une-ville-%C3%A9trang%C3%A8re-2-%D7%A4%D7%AA%D7%99%D7%97%D7%9
+ 4-%D7%9C%D7%9C%D7%9E%D7%95%D7%93-%D7%9E%D7%94%D7%A2%D7%99%D7%A8-%D7%91%D7
+ %A2%D7%99%D7%A8-%D7%96%D7%A8%D7%94-2-tickets/80005206848997\nIn the app: 
+ https://lioravrahami.github.io/spontaneous-tlv/?e=institutfr-opening-thir
+ teen-young-photographers-look-at-pari
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:levontin7-hillel-gazit-20-202701142000@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270114T180000Z
@@ -4321,6 +4821,24 @@ DESCRIPTION:Thrash Addiction plays records at 20:00\, then the 1981 docume
  www.instagram.com/matmon.space/\nIn the app: https://lioravrahami.github.
  io/spontaneous-tlv/?e=matmon-punk-night\n\nLikely M:F 69:31 ±12\nLikes: 
  34\nPost M:F 80:20 ±9\nPage M:F 32:68 ±4 (@matmon.space\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:inbal-monger-dance-theatre-by-barak-marshall-202701142030@spontaneous-
+ tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270114T183000Z
+DTEND:20270114T193000Z
+SUMMARY:Monger: dance theatre by Barak Marshall
+LOCATION:Inbal Dance Theatre\, Suzanne Dellal Centre\, Yehieli 5\, Tel Avi
+ v
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=inbal-monger-dance-t
+ heatre-by-barak-marshall
+DESCRIPTION:Funny\, fast group dances about servants in the basement of a 
+ rich house.\n\nPrice not listed\n\nSource: https://allevents.in/tel-aviv/
+ monger-by-barak-marshall-inbal-dance-company/200031290216750\nIn the app:
+  https://lioravrahami.github.io/spontaneous-tlv/?e=inbal-monger-dance-the
+ atre-by-barak-marshall
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4463,6 +4981,58 @@ DESCRIPTION:Two hosts\, wild stories and a drink. In Hebrew.\n\nPrice not
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gray-alice-in-chains-unplugged-202701161930@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T173000Z
+DTEND:20270116T200000Z
+SUMMARY:Alice in Chains\, unplugged
+LOCATION:Gray\, Ibn Gabirol 30\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=gray-alice-in-chains
+ -unplugged
+DESCRIPTION:The band Stellar Lane plays the famous acoustic concert again\
+ , thirty years later.\n\nPrice not listed\n\nSource: https://allevents.in
+ /tel-aviv/%E2%98%85%E2%98%85-alice-in-chains-unplugged-tribute-%E2%98%85%
+ E2%98%85-graytlv-%E2%98%85%E2%98%85-1601/200031134239333\nIn the app: htt
+ ps://lioravrahami.github.io/spontaneous-tlv/?e=gray-alice-in-chains-unplu
+ gged
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shablul-gabriel-palatchi-trio-202701162030@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T183000Z
+DTEND:20270116T203000Z
+SUMMARY:Gabriel Palatchi Trio
+LOCATION:Shablul Jazz\, Carlebach 23\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=shablul-gabriel-pala
+ tchi-trio
+DESCRIPTION:An Argentinian-Israeli pianist mixes tango\, Cuban and Balkan 
+ music with jazz.\n\nPrice not listed\n\nSource: https://allevents.in/tel-
+ aviv/gabriel-palatchi-trio-live-in-tel-aviv/200031354979316\nIn the app: 
+ https://lioravrahami.github.io/spontaneous-tlv/?e=shablul-gabriel-palatch
+ i-trio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azazel-amos-zimmerman-sings-neil-young-202701162100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T190000Z
+DTEND:20270116T213000Z
+SUMMARY:Amos Zimmerman sings Neil Young
+LOCATION:Azazel bar\, Allenby 94\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=azazel-amos-zimmerma
+ n-sings-neil-young
+DESCRIPTION:A quiet Saturday in a small bar with the songs of Neil Young a
+ nd a tiny drum kit.\n\nFree. "Entry is free and so is the love"\n\nSource
+ : https://allevents.in/tel-aviv/%D7%A2%D7%9E%D7%95%D7%A1-%D7%A6%D7%99%D7%
+ 9E%D7%A8%D7%9E%D7%9F-%D7%9E%D7%91%D7%A6%D7%A2-%D7%A0%D7%99%D7%9C-%D7%99%D
+ 7%90%D7%A0%D7%92-%D7%9B%D7%A0%D7%99%D7%A1%D7%94-%D7%97%D7%95%D7%A4%D7%A9%
+ D7%99%D7%AA-%D7%90%D7%95%D7%A8%D7%97-%D7%A0%D7%93%D7%99-%D7%91%D7%99%D7%9
+ C%D7%95/200031350072933\nIn the app: https://lioravrahami.github.io/spont
+ aneous-tlv/?e=azazel-amos-zimmerman-sings-neil-young
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:reading3-grand-slam-the-spoken-word-final-202701162100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270116T190000Z
@@ -4574,6 +5144,22 @@ DESCRIPTION:Eight dreams of the old master: a fox wedding\, a snowstorm\,
  atmon.space/\nWebsite: https://matmon.space/program\nIn the app: https://
  lioravrahami.github.io/spontaneous-tlv/?e=matmon-akira-kurosawa-s-dreams\
  n\nLikely M:F 30:70 ±10\nPage M:F 32:68 ±4 (@matmon.space\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mollys-comedy-quiz-in-english-202701182100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270118T190000Z
+DTEND:20270118T210000Z
+SUMMARY:Comedy quiz in English
+LOCATION:Molly Bloom's\, HaYarkon 100\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=mollys-comedy-quiz-i
+ n-english
+DESCRIPTION:Trivia with jokes and songs in an Irish pub. Come alone and th
+ ey find you a team.\n\n30 NIS\nDoors 20:00\n\nSource: https://allevents.i
+ n/tel-aviv/comedy-quiz-general-trivia-humor-and-music-english/20003134664
+ 3124\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=molly
+ s-comedy-quiz-in-english
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4749,6 +5335,21 @@ DESCRIPTION:Acoustic versions with drums\, bass and guitar for a very smal
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:thezone-dusk-realm-hell-is-here-202701212000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270121T180000Z
+DTEND:20270121T213000Z
+SUMMARY:Dusk Realm: "Hell Is Here"
+LOCATION:The Zone (HaEzor)\, HaRakevet 13\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=thezone-dusk-realm-h
+ ell-is-here
+DESCRIPTION:An evening of dark\, angry black metal with three bands.\n\nPr
+ ice not listed\n\nSource: https://allevents.in/tel-aviv/dusk-realm-hell-i
+ s-here-album-release-show/200031156627450\nIn the app: https://lioravraha
+ mi.github.io/spontaneous-tlv/?e=thezone-dusk-realm-hell-is-here
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:spot-a-singles-party-for-ages-26-to-38-202701212100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270121T190000Z
@@ -4902,6 +5503,24 @@ DESCRIPTION:A documentary with rare archive film and love letters of the P
  io/spontaneous-tlv/?e=radical-write-down-i-am-an-arab-the-life-of-mahmoud
  -darwish\n\nLikely M:F 36:64 ±11\nPage M:F 40:60 ±4 (@radical_idea_hous
  e\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zoa-opening-art-and-trees-for-tu-bishvat-202701251900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270125T170000Z
+DTEND:20270125T190000Z
+SUMMARY:Opening: art and trees for Tu BiShvat
+LOCATION:ZOA House\, Daniel Frisch 1\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=zoa-opening-art-and-
+ trees-for-tu-bishvat
+DESCRIPTION:A group show with an environmental organisation\, about planti
+ ng and making.\n\nFree\n\nSource: https://allevents.in/tel-aviv/%D7%94%D7
+ %AA%D7%94%D7%95%D7%95%D7%AA-%D7%AA%D7%A2%D7%A8%D7%95%D7%9B%D7%94-%D7%A7%D
+ 7%91%D7%95%D7%A6%D7%AA%D7%99%D7%AA-%D7%9C%D7%9B%D7%91%D7%95%D7%93-%D7%98%
+ D7%95-%D7%91%D7%A9%D7%91%D7%98/200031350071128\nIn the app: https://liora
+ vrahami.github.io/spontaneous-tlv/?e=zoa-opening-art-and-trees-for-tu-bis
+ hvat
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5305,6 +5924,21 @@ DESCRIPTION:Young rappers from all over the country perform songs with som
  2/\nWebsite: https://hameretz2.org/\nIn the app: https://lioravrahami.git
  hub.io/spontaneous-tlv/?e=hameretz2-habit-shel-aner-rap-contest-final\n\n
  Likely M:F 41:59 ±11\nPage M:F 45:55 ±4 (@hameretz2\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spot-friends-quiz-202702032100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270203T190000Z
+DTEND:20270203T210000Z
+SUMMARY:Friends quiz
+LOCATION:The Spot Hostel\, HaTaarucha 3\, Tel Aviv Port\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=spot-friends-quiz
+DESCRIPTION:Video\, sound and picture questions about the series\, for peo
+ ple who saw it once\, twice or ten times. In Hebrew and English.\n\n30 NI
+ S\n\nSource: https://allevents.in/tel-aviv/%D7%97%D7%99%D7%93%D7%95%D7%9F
+ -%D7%97%D7%91%D7%A8%D7%99%D7%9D-friends-quiz/200031351046209\nIn the app:
+  https://lioravrahami.github.io/spontaneous-tlv/?e=spot-friends-quiz
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
