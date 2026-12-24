@@ -13,7 +13,8 @@ def dates(e): return {d.split('/')[0] for d in e.get('dates', [e['start']])}
 def words(e): return set(re.findall(r'[a-z]{4,}', e['title'].lower()))
 def twin(e):   # the same thing under another id: same place and start time, or the same page and start time
     for o in E.values():
-        if o['id'] != e['id'] and dates(o) & dates(e) and (o['place'] == e['place'] and (words(o) & words(e) or not words(e)) or set(filter(None, o['links'].values())) & {u for k, u in e['links'].items() if u and k in ('tickets', 'source')} and words(o) & words(e)): return o['id']
+        near = 2 * len(words(o) & words(e)) >= min(len(words(o)), len(words(e)))   # at least half of the shorter title's words
+        if o['id'] != e['id'] and near and dates(o) & dates(e) and (o['place'] == e['place'] or set(filter(None, o['links'].values())) & {u for k, u in e['links'].items() if u and k in ('tickets', 'source')}): return o['id']
 for path in sys.argv[1:]:
     for line in open(path):
         if not line.strip(): continue

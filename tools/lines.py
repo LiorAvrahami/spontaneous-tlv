@@ -4,6 +4,7 @@
 Usage: python3 tools/lines.py gathered.txt > new.jsonl        (then: python3 tools/merge.py new.jsonl)
 
 @ id | name | address | city | area | lat, lon                 a new place, added to data/places.json
+~ ST = https://www.secrettelaviv.com/tickets/*                  a short name for long addresses: write ST:pub-quiz-49
 = place=levontin7; com=2; size=80-200; tags=music,watch        what holds for all lines below, until the next "="
 WHEN | title | what happens | PRICE | TAGS | LINKS | more      one event; the last fields may be left out
 
@@ -43,7 +44,9 @@ def price(s):
     if note.strip(): out['note'] = note.strip()
     return out
 def slug(t): return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower()).strip('-')
-block, n, bad = {}, 0, 0
+block, short, n, bad = {}, {}, 0, 0
+def full(u):   # ST:pub-quiz-49 -> the whole address
+    m = re.match(r'(\w+):(?!//)(.+)', u); return short[m[1]].replace('*', m[2]) if m and m[1] in short else u
 for i, line in enumerate(open(sys.argv[1]), 1):
     line = line.strip()
     if not line or line[0] == '#': continue
@@ -53,11 +56,12 @@ for i, line in enumerate(open(sys.argv[1]), 1):
             if k not in places: places[k] = {'name': name, 'address': address, 'city': city, 'area': area, 'lat': float(lat) if lat.strip() else None, 'lon': float(lon) if lon.strip() else None}
             continue
         if line[0] == '=': block = fields(line[1:]); continue
-        f = [x.strip() for x in line.split(' | ')] + [''] * 7; b = {**block, **fields(f[6])}; e = {'title': f[1], 'what': f[2]}; e.update(when(f[0], float(b.pop('hours', 2.5))))
+        if line[0] == '~': k, _, u = line[1:].partition('='); short[k.strip()] = u.strip(); continue
+        f = [x.strip() for x in re.sub(r'(\s*\|)+\s*$', '', line).split(' | ')] + [''] * 7; b = {**block, **fields(f[6])}; e = {'title': f[1], 'what': f[2]}; e.update(when(f[0], float(b.pop('hours', 2.5))))
         e['price'] = price(f[3] or b.pop('price', '?')); b.pop('price', None); T = f[4].lstrip('+'); e['tags'] = list(dict.fromkeys(([] if f[4] and f[4][0] != '+' else b.get('tags', '').split(',')) + T.split(','))); e['tags'] = [t for t in e['tags'] if t]; b.pop('tags', None)
         L = {k: b.pop(k) for k in LINKS if k in b}; web = lambda u: urllib.parse.quote(u, safe="%/:?&=#@+,;~!$'()*")   # Hebrew addresses may be written as they look
         for x in f[5].split():
-            k, _, u = x.partition('='); L.update({k: web(u)} if k in LINKS else {('tickets' if e['price']['kind'] == 'paid' and SHOP.search(x) else 'source'): web(x)})
+            k, _, u = x.partition('='); k, u = (k, full(u)) if k in LINKS else ('', full(x)); L[k or ('tickets' if e['price']['kind'] == 'paid' and SHOP.search(u) else 'source')] = web(u)
         e['links'] = L; e['com'] = int(b.pop('com', 2)); lo, _, hi = b.pop('size', '20-60').partition('-'); e['size'] = [int(lo), int(hi or lo)]
         if 'why' in b: e['sizeWhy'] = b.pop('why')
         if 'lang' in b: e['lang'] = b.pop('lang').split(',')
