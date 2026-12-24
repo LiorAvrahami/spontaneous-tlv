@@ -16,24 +16,26 @@ const PAIR = ['women', 'young', 'smile', 'out', 'perform', 'company', 'bw'];
 const NS = 'http://www.w3.org/2000/svg', svg = (t, a = {}, kids = []) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); e.append(...kids); return e; };
 const ticks = (a, b, n = 6) => { const r = (b - a) / n, p = 10 ** Math.floor(Math.log10(r)), s = [1, 2, 5, 10].map(k => k * p).find(k => k >= r), o = []; for (let v = Math.ceil(a / s) * s; v <= b + 1e-9; v += s) o.push(+v.toFixed(6)); return o; };
 
+let mode = 'map';
 export function draw(main, { C, E, S, go }) {
   const id = C.pages[S.page] ? S.page : '', s = id ? C.pages[id] : C.all, x = METRIC[S.x] || METRIC.women, y = METRIC[S.y] && S.y !== x.id ? METRIC[S.y] : x.id === 'age' ? METRIC.women : METRIC.age;
   const opt = (v, not) => METRICS.map(m => `<option value="${m.id}" ${m === v ? 'selected' : ''} ${m === not ? 'disabled' : ''}>${m.name}</option>`).join('');
   main.innerHTML = `<div class="bar"><h1>Who comes</h1></div>
   <p class="intro">Read from the profile photos of people who liked each page's posts: ${C.all.n.toLocaleString('en')} photos from ${Object.keys(C.pages).length} pages. It describes a crowd, never a person. <a href="https://github.com/LiorAvrahami/spontaneous-tlv/blob/main/docs/reading-a-crowd.md">How it is done and how accurate it is</a>.</p>
   <div class="who"><section class="panel cmap" aria-label="All crowds">
-    <div class="axes"><label>Across <select data-axis="x">${opt(x, y)}</select></label><button class="btn icon" data-swap aria-label="Swap the two axes" title="Swap the two axes">${icon('arrow-left-right')}</button><label>Up <select data-axis="y">${opt(y, x)}</select></label><button class="btn" data-table aria-pressed="false">${icon('table-2')}Table</button></div>
+    <div class="modes" role="group" aria-label="How to show the pages">${[['map', 'chart-scatter', 'Compare'], ['net', 'waypoints', 'Shared people'], ['table', 'table-2', 'Table']].map(([m, i, t]) => `<button data-mode="${m}" aria-pressed="${mode === m}">${icon(i)}${t}</button>`).join('')}</div>
+    <div class="axes" ${mode === 'net' ? 'hidden' : ''}><label>Across <select data-axis="x">${opt(x, y)}</select></label><button class="btn icon" data-swap aria-label="Swap the two axes" title="Swap the two axes">${icon('arrow-left-right')}</button><label>Up <select data-axis="y">${opt(y, x)}</select></label></div>
     <div class="plot"></div><p class="rel"></p></section>
     <section class="panel one" aria-live="polite">${profile(id, s, C, E)}</section></div>`;
   const box = main.querySelector('.plot'), pts = Object.entries(C.pages).map(([k, p]) => ({ k, p, a: x.get(p), b: y.get(p) })).filter(q => q.a && q.b);
-  main.querySelector('.rel').innerHTML = relation(pts, x, y);
-  let table = false; const paint = () => table ? drawTable(box, C, x, id) : scatter(box, pts, x, y, id, k => go({ page: k === id ? '' : k }));
+  const pick = k => go({ page: k === id ? '' : k }), rel = main.querySelector('.rel');
+  const paint = () => { if (mode === 'table') { drawTable(box, C, x, id); rel.textContent = `Sorted by ${x.name.toLowerCase()}. Press a name to look at one crowd.`; } else if (mode === 'net') rel.innerHTML = network(box, C, id, pick); else { scatter(box, pts, x, y, id, pick); rel.innerHTML = relation(pts, x, y); } };
   paint(); let w = box.clientWidth; draw.obs?.disconnect(); (draw.obs = new ResizeObserver(() => { if (box.clientWidth !== w) { w = box.clientWidth; paint(); } })).observe(box);
   const pair = main.querySelector('.pairs'); if (pair) pairs(pair, s, C);
   main.onchange = e => { const a = e.target.dataset.axis; if (a) go({ [a]: e.target.value }); };
   main.onclick = e => {
     const t = e.target.closest('button'); if (!t) return;
-    if ('table' in t.dataset) { table = !table; t.setAttribute('aria-pressed', table); paint(); }
+    if (t.dataset.mode) { mode = t.dataset.mode; main.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b === t)); main.querySelector('.axes').hidden = mode === 'net'; paint(); }
     else if ('swap' in t.dataset) go({ x: y.id, y: x.id });
     else if ('page' in t.dataset) go({ page: t.dataset.page }, true);
     else if (t.dataset.event) go({ event: t.dataset.event });
@@ -71,6 +73,32 @@ function scatter(box, P, X, Y, sel, pick) {
     const k = box.clientWidth / W, l = q.cx * k, right = l > box.clientWidth * .6; tt.style.left = right ? '' : l + 14 + 'px'; tt.style.right = right ? box.clientWidth - l + 14 + 'px' : ''; tt.style.top = Math.max(0, q.cy * k - 30) + 'px'; }
   const near = e => { const r = el.getBoundingClientRect(), k = W / r.width, x = (e.clientX - r.left) * k, y = (e.clientY - r.top) * k; const q = Q.reduce((a, b) => Math.hypot(b.cx - x, b.cy - y) < Math.hypot(a.cx - x, a.cy - y) ? b : a); return Math.hypot(q.cx - x, q.cy - y) < 34 ? q : null; };
   el.addEventListener('pointermove', e => { const q = near(e); tip(q); el.style.cursor = q ? 'pointer' : ''; }); el.addEventListener('pointerleave', () => tip(null)); el.addEventListener('click', e => { const q = near(e); if (q) pick(q.k); });
+}
+/* ---------- pages that share people ---------- */
+const places = new Map();
+/** Where to put each page: springs pull linked pages together, everything else pushes apart. The tidiest of 60 tries wins. */
+function arrange(wide, L, W, H) {
+  const key = `${W}x${H}`; if (places.has(key)) return places.get(key); const n = wide.length, k = 0.82 * Math.sqrt(W * H / n), bx = (P, i, v) => Math.max(wide[i] / 2 + 3, Math.min(W - wide[i] / 2 - 3, v)), by = v => Math.max(22, Math.min(H - 12, v)); let best = null;
+  for (let seed = 1; seed <= 60; seed++) { let r = seed * 7919; const rnd = () => (r = (r * 1103515245 + 12345) % 2147483648) / 2147483648, P = wide.map(() => [rnd() * W, rnd() * H]);
+    for (let t = 0; t < 240; t++) { const T = W / 7 * (1 - t / 240) + .5, D = P.map(p => [(W / 2 - p[0]) * .05, (H / 2 - p[1]) * .09]);
+      for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { const x = P[i][0] - P[j][0], y = P[i][1] - P[j][1], d = Math.hypot(x, y) || .1, f = k * k / d / d; D[i][0] += x * f; D[i][1] += y * f; D[j][0] -= x * f; D[j][1] -= y * f; }
+      for (const [i, j, w] of L) { const x = P[i][0] - P[j][0], y = P[i][1] - P[j][1], f = Math.hypot(x, y) / k * w; D[i][0] -= x * f; D[i][1] -= y * f; D[j][0] += x * f; D[j][1] += y * f; }
+      P.forEach((p, i) => { const d = Math.hypot(...D[i]) || 1, m = Math.min(d, T) / d; p[0] = bx(P, i, p[0] + D[i][0] * m); p[1] = by(p[1] + D[i][1] * m); }); }
+    let bad = 0; for (let t = 0; t < 260; t++) { bad = 0; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { const x = P[j][0] - P[i][0], y = P[j][1] - P[i][1], ox = (wide[i] + wide[j]) / 2 + 6 - Math.abs(x), oy = 32 - Math.abs(y); if (ox <= 0 || oy <= 0) continue; bad++; if (ox < oy * 1.3) { const s = (ox / 4 + .3) * (x < 0 ? -1 : 1); P[i][0] -= s; P[j][0] += s; } else { const s = (oy / 4 + .3) * (y < 0 ? -1 : 1); P[i][1] -= s; P[j][1] += s; } } P.forEach((p, i) => { p[0] = bx(P, i, p[0]); p[1] = by(p[1]); }); if (!bad) break; }
+    const s = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]); let cross = 0; for (let a = 0; a < L.length; a++) for (let b = a + 1; b < L.length; b++) { const [i, j] = L[a], [u, v] = L[b]; if (i === u || i === v || j === u || j === v) continue; if (s(P[i], P[j], P[u]) * s(P[i], P[j], P[v]) < 0 && s(P[u], P[v], P[i]) * s(P[u], P[v], P[j]) < 0) cross++; }
+    const score = cross + 25 * bad; if (!best || score < best.score) best = { score, P }; }
+  places.set(key, best.P); return best.P;
+}
+function network(box, C, sel, pick) {
+  const links = new Map(); for (const [k, p] of Object.entries(C.pages)) for (const [o, shared, , lift] of p.near || []) if (lift >= 2.6 && C.pages[o]) links.set([k, o].sort().join('|'), [k, o, shared, lift]);
+  const L = [...links.values()], ids = [...new Set(L.flatMap(l => [l[0], l[1]]))].sort(), W = Math.max(320, box.clientWidth), H = Math.round(W < 480 ? W * 1.5 : Math.min(540, W * .82)); box.replaceChildren();
+  const el = svg('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'group', 'aria-label': 'Pages that share people' }), g = svg('g', { class: 'ties' }), d = svg('g'), nm = svg('g', { class: 'names' }); el.append(g, d, nm); box.append(el);
+  const T = ids.map(k => { const t = svg('text', { class: k === sel ? 'on' : '' }, [C.pages[k].name]); nm.append(t); return t; }), P = arrange(T.map(t => t.getComputedTextLength()), L.map(l => [ids.indexOf(l[0]), ids.indexOf(l[1]), Math.min(l[3], 30) ** .25]), W, H);
+  for (const [a, b, n, x] of L) { const [i, j] = [ids.indexOf(a), ids.indexOf(b)], t = svg('line', { x1: P[i][0], y1: P[i][1], x2: P[j][0], y2: P[j][1], 'stroke-width': Math.min(9, .7 + x ** .62).toFixed(1), class: a === sel || b === sel ? 'on' : '' }); t.append(svg('title', {}, [`${C.pages[a].name} and ${C.pages[b].name} share ${n} people, ${x} times more than chance`])); g.append(t); }
+  ids.forEach((k, i) => { const c = svg('circle', { cx: P[i][0], cy: P[i][1], r: k === sel ? 8 : 5.5, class: k === sel ? 'dot on' : 'dot', tabindex: 0, role: 'button', 'aria-label': `${C.pages[k].name}, tied to ${L.filter(l => l[0] === k || l[1] === k).map(l => C.pages[l[0] === k ? l[1] : l[0]].name).join(', ')}` }); c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(k); } }); d.append(c); T[i].setAttribute('x', P[i][0]); T[i].setAttribute('y', P[i][1] - 10); T[i].setAttribute('text-anchor', 'middle'); });
+  el.addEventListener('click', e => { const r = el.getBoundingClientRect(), k = W / r.width, x = (e.clientX - r.left) * k, y = (e.clientY - r.top) * k, i = P.reduce((a, p, q) => Math.hypot(p[0] - x, p[1] - 5 - y) < Math.hypot(P[a][0] - x, P[a][1] - 5 - y) ? q : a, 0); if (Math.hypot(P[i][0] - x, P[i][1] - 5 - y) < 34) pick(ids[i]); });
+  const alone = Object.entries(C.pages).filter(([k]) => !ids.includes(k)).sort((a, b) => a[1].name < b[1].name ? -1 : 1);
+  return `A line joins pages that the same people like. The thicker it is, the more they share compared with chance. <span class="alone">No strong tie: ${alone.map(([k, p]) => `<button data-page="${esc(k)}">${esc(p.name)}</button>`).join(', ')}.</span>`;
 }
 function drawTable(box, C, by, sel) {
   const L = Object.entries(C.pages).sort((a, b) => (by.get(b[1])?.v ?? -1) - (by.get(a[1])?.v ?? -1));

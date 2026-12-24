@@ -11,7 +11,7 @@ Every event has a link to where it was found, a price, an estimated group size, 
 - **The curb** next to each event is painted by price: bare concrete is free, blue and white is paid, a little blue is "you choose", red and white means check before you go.
 - **Add to calendar** opens Google Calendar with everything filled in, or downloads a file with a reminder two hours before. For a course it can add all the meetings.
 - **The bar with ♂ and ♀** is the share of men and women among people who liked the post and the page. The small line on it is one standard error.
-- **Who comes** puts every page on a map by any two numbers you choose: women, age, smiling, performing, regulars and more. Press a dot to meet one crowd: 100 of them drawn as icons, their ages, how they differ from the other pages, what goes together inside the crowd, and which other pages the same people like.
+- **Who comes** puts every page on a map by any two numbers you choose: women, age, smiling, performing, regulars and more. *Shared people* draws which pages the same people like. Press a dot to meet one crowd: 100 of them drawn as icons, their ages, how they differ from the other pages, what goes together inside the crowd, and which other pages the same people like.
 - **Surprise me** picks one of the listed events. The bookmark saves an event in this browser only.
 - The address bar always holds your filters, so a filtered list can be shared or bookmarked.
 

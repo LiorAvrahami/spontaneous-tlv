@@ -5,17 +5,15 @@ Everything the crowd research turned up on 24 December 2026, useful in practice 
 ## About the crowds
 
 - **Women are the majority almost everywhere.** 63% overall. On 31 of 39 pages there are more women than men, and no page clearly has more men. The extremes are Opshop's second-hand fair (90% women) and AMAMA Jazz Room (56% men).
-- **An event's own post can have a very different crowd.** Beyond sampling noise, a post typically differs from its page by 14 points. Yuka Monsters as a page is half men, half women; its makers' fair is 90% women. Pluto as a page is 63% women; its Legally Blonde night is 80%.
+- **An event's own post can have a very different crowd.** Half of 19 event posts are within 6 points of their page's share of women. Four are 17 to 41 points away, all toward women: Yuka Monsters as a page is 49% women, its makers' fair 90% and its comics talk 71%; the Martef 56%, its Rihanna record club 75%; Pluto 63%, its Legally Blonde night 80%.
 - **The women look younger than the men.** 37% of women look under 30, against 12% of men. A second reader also finds women younger, but by 1.4 years instead of 3.6.
 - **Women smile more in their photos** (32% against 23%), and so do people over 30 (33% against 22%). So pages with an older crowd smile more (r = 0.54 ± 0.11 over 39 pages).
 - **People who play or perform in their photo are mostly men.** 7% of men and 1% of women. They rarely look under 30 (8% against 29%) and rarely smile (14% against 28%).
 - **Some pages have regulars, others have passers-by.** At Outside Mondays, Swing It, Rising Muse, Hillsong and Mike's Place, more than one in four people liked at least two of the ten posts. At Erev Devek, Beit HaMecholot, the Martef and HaMeretz 2 it is about one in thirty or fewer. Pages with more regulars also smile more (r = 0.36 ± 0.14).
-- **The scenes are small worlds.** The same people like several pages. Grouping pages by shared people gives five neighbourhoods:
-  - *South Tel Aviv culture:* Radical, the Martef, Culture of Solidarity, Jaffa Cinema, Matmon, Tarab, AMAMA, Felicja, HaMeretz 2, Yuka Monsters, Bosser, Beit HaMecholot, the Kiryat HaMelacha studios.
-  - *Free dance and cacao:* Shevet, Freedom Dance, Ecstatic Dance TLV.
-  - *Markets and courtyards:* Mitzpor, Migdalor, Opshop.
-  - *Choir and stage:* Cuties Choir, Erev Devek, HaKvutza, Beer and singing, Pluto, Sora.
-  - *Going out and partner dancing:* Swing It, Pop Tuno, INSOMNIA, Hamama, Malabi Tropical, Outside Mondays, Adika Dance and others. This one is loose.
+- **The scenes are small worlds.** The same people like several pages (the *Shared people* drawing in the app shows it).
+  - The culture houses of South Tel Aviv share one crowd: Radical, the Martef, Jaffa Cinema, Matmon, Tarab, Felicja, Culture of Solidarity and HaMeretz 2 are all tied to each other.
+  - The free dancers around Shevet, Freedom Dance and Ecstatic Dance TLV are a world of their own. Cuties Choir connects them to the culture houses.
+  - A small going-out circle sits around Pop Tuno, INSOMNIA, Outside Mondays and Rising Muse.
 - **Hillsong is an island.** It shares at most two people with any other page.
 - **Two overlaps have a simple reason.** Radical and the Martef share 223 people because the Martef is Radical's basement. Cuties Choir and Erev Devek share 103 because they posted together.
 - **Some things are the same in every crowd.** Of 100 photos, about 2 show friends and 1 or 2 an animal, wherever you look. The differences between pages in these are noise.

@@ -210,7 +210,10 @@ main:focus{outline:none}
 .axes{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-bottom:12px}
 .axes label{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--ink2)}
 .axes select{height:38px;border:1px solid var(--line);border-radius:5px;background:var(--field);color:var(--ink);padding:0 8px;font-weight:600;max-width:158px}
-.axes [data-table]{margin-inline-start:auto}
+.modes{display:flex;gap:3px;margin-bottom:12px;border-bottom:1px solid var(--line);padding-bottom:10px;flex-wrap:wrap}
+.modes button{display:inline-flex;align-items:center;gap:7px;border:0;background:none;padding:6px 11px 6px 9px;border-radius:5px;font-weight:600}.modes button:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}.modes [aria-pressed=true]{background:var(--ink);color:var(--slab)}.modes [aria-pressed=true]:hover{background:var(--ink)}
+.plot .ties line{stroke:var(--ink2);stroke-opacity:.38}.plot .ties .on{stroke:var(--blue-ink);stroke-opacity:.85}
+.alone{display:block;margin-top:5px}.alone button{all:unset;cursor:pointer;color:var(--blue-ink)}.alone button:hover{text-decoration:underline}.alone button:focus-visible{outline:3px solid var(--blue-ink);border-radius:3px}
 .plot{position:relative}.plot svg{display:block;max-width:100%;height:auto;touch-action:pan-y}
 .plot text{font:400 14px var(--text);fill:var(--ink2)}.plot .ax{font-weight:600;fill:var(--ink)}
 .plot .names text{font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--slab);stroke-width:3px;stroke-linejoin:round}.plot .names .on{font-weight:800}
@@ -267,7 +270,7 @@ main:focus{outline:none}
 .near{display:flex;flex-wrap:wrap;gap:6px}
 .evs{display:grid;gap:0}.evs button{all:unset;cursor:pointer;padding:6px 0;border-top:1px solid var(--line)}.evs button:hover{text-decoration:underline}.evs button:focus-visible{outline:3px solid var(--blue-ink)}
 @media (max-width:1000px){.who{grid-template-columns:minmax(0,1fr)}.cmap{position:static}}
-@media (max-width:820px){.intro{padding:0 14px}.who{gap:12px}.panel{border-radius:0;padding:13px 14px 16px}.axes select{max-width:150px}.axes [data-table]{margin:0}
+@media (max-width:820px){.intro{padding:0 14px}.who{gap:12px}.panel{border-radius:0;padding:13px 14px 16px}.axes select{max-width:150px}
   .strip{grid-template-columns:minmax(0,1fr) 74px;gap:0 10px;padding:3px 0}.strip .track{grid-column:1/-1;grid-row:2}.wall{grid-template-columns:repeat(20,minmax(0,1fr))}
   .pairs{grid-template-columns:minmax(0,1fr)}}
 
