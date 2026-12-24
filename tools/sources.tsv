@@ -1,0 +1,30 @@
+source	how to read it	last read	read again	events used	notes
+www.ogo.co.il	Event list for all of Israel. Paths from /sitemap/100.xml to 108.xml (Hebrew, /he/event/il/CITY/YYYY/MM/DD/slug-ID); filter by the words in the slug; then /en/event/... has one JSON-LD block with name, description, start, end, place and the organiser's link (offers.url), and a Waze link with coordinates. Its robots.txt closes addresses with "?"	2026-12-24	2026-12-25	150	5,500 events until 15 March in Gush Dan. Read so far: Tel Aviv until 8 January, Givatayim and Ramat Gan. Next: Tel Aviv 9 January to 15 March, Holon, Bat Yam, Herzliya, Petah Tikva, Ramat HaSharon. Always check who the event is for on the organiser's page: many are for children, seniors or women only
+www.tel-aviv.gov.il	City events: /Pages/MainItemPage.aspx?ItemID=N&ListID=...&WebID=... . Filled in by script, so read it in a hidden iframe on the same site and take the text from "מתי?" on	2026-12-24	2026-12-28	35	Short names TA, TB and TC in the gathering files
+coing.co	Community centres of Tel Aviv, Givatayim and Bat Yam: /ORG/NUMBER, readable with fetch. Orgs seen: TLV_Monti_Adults, TLV_RamatIsraelbitzaron, TLV_NTZ, TLV_CountryHaaliya, TLV_TelBaruch_events, TLV_BetReka, TLV_RamatAviv, TLV_Libraries_KochavHaTzafon, TLV_Southwest, TelAvivBarbur, Sviva_tlv, Kehila-NorthEast, kehilatayim_yc	2026-12-24	2026-12-25	25	Has a field for the audience. The list page of each org is not read yet
+events.kehilatayim.org.il	Givatayim culture: /Kehilatayim_events/NUMBER, readable with fetch	2026-12-24	2026-12-25	14	The full list is not read yet
+ramat-gan.smarticket.co.il	Ramat Gan city events	2026-12-24	2026-12-26	6	Only events that OGO listed
+www.secrettelaviv.com	/tickets?pno=1 to 9, table rows; details in .post-content, organisers' links inside	2026-12-24	2026-12-27	75	Its dates are sometimes wrong: the organiser's site wins
+www.meetup.com	/find/il--tel-aviv-yafo/ : __NEXT_DATA__, props.pageProps.__APOLLO_STATE__, keys "Event:"	2026-12-24	2026-12-28	20	Mostly technology and networking, skip those
+matmon.space	/program, then /events/NAME	2026-12-24	2026-12-31	35
+radical.org.il	/calendar/ and its rooms (/auditorium, /hamartef, /movies), then /product/NAME; the time follows "התחלה:"	2026-12-24	2026-12-31	30	Skip books. Not read: /product/young-and-restless/ (27.12), /product/things-you-see-from-here/ (28.12)
+www.levontin7.com	/events, calendar with a "next" button; price 070 is a placeholder	2026-12-24	2027-01-05	47
+hameretz2.org	/schedule/ ; pages come out empty with fetch, use hidden iframes	2026-12-24	2027-01-05	29	Not entered: 18.2, 20.2, 24.2
+www.ozentelaviv.com	/event/NAME from the home page	2026-12-24	2026-12-31	22
+www.tmu-na.org.il	/?pg=show is the calendar; /?CategoryID=A&ArticleID=B one show	2026-12-24	2027-01-05	32	Skip category 76, children
+goshow.co.il	/pages/place/1780 (AMAMA), /minisite/758 (Beit HaMecholot)	2026-12-24	2027-01-03	42
+lauter.co.il	/collections/monthly_events/products.json	2026-12-24	2027-01-05	9
+bar-giyora.co.il	Home page	2026-12-24	2027-01-05	6
+futures.utopiafest.org.il	/news/2026festprogram/	2026-12-24	never	14	Festival until 2 January
+www.cinema.co.il	/event/NAME ; the home page has the day's films	2026-12-24	2026-12-31	8	Whole programme not read
+rokdim.co.il	/sessions/byLocationAndDay	2026-12-24	2027-03-01	28	Weekly folk dancing
+allevents.in	/tel-aviv/all?page=1 to 5, also ramat-gan, givatayim, holon	2026-12-24	2027-01-07	27
+salsavida.com	/guides/israel/tel-aviv/	2026-12-24	2027-03-01	4
+www.eventbrite.com	/d/israel--tel-aviv-yafo/all-events/?page=N, JSON-LD itemListElement	2026-12-24	2026-12-31	8
+luma.com	/tel-aviv : __NEXT_DATA__, initialData.data.events	2026-12-24	2026-12-29	2
+tovana.org.il	/sitting-groups, /sitting-groups/community, /events-table	2026-12-24	2027-02-01	6
+www.newacropolis.org.il	/אירועים , then /event-details/NAME	2026-12-24	2027-01-10	1	Not entered: Nei Kung on 11.1 at 17:45 (Salomon 7), drawing from observation on 21.1
+go-out.co	Home page only; big parties	2026-12-24	2027-01-05	0	Too commercial, take links from it, not ideas
+html.duckduckgo.com	/html/?q=WORDS opened as a page (not with fetch) gives ten links for few tokens	2026-12-24	any time	-	Good for finding new sources
+instagram.com	docs/scanning.md	2026-12-24	2026-12-26	60	The crowd counts come only from here
+not read yet	communities.direct, the-space.co.il, live.tickchak.co.il, radartlv.co.il, sababa.events, lodesilvia.com (milongas), selector.org.il/events, chillz.com, eventer.co.il, hanut31.co.il, kikar-bialik.smarticket.co.il, tlv-bialik.smarticket.co.il, sdc.smarticket.co.il, tarbuta.com, basalon.co.il, il.funzing.com, haezor.com, tzavta.co.il, tamuseum.org.il, lieblinghaus.org, cca.org.il, gaycenter.org.il	-	2026-12-25	0

@@ -29,7 +29,9 @@ Lior asks Claude to gather events, Claude reads Instagram and the organisers' ow
 | `data/places.json` | Venues and their coordinates |
 | `data/crowd.json` | Totals from profile photos, per page and per post. No people, only counts |
 | `data/pages.json` | The name of each Instagram page, and links that belong to all its events (WhatsApp group, site) |
-| `tools/merge.py` | Adds new events and checks every field |
+| `tools/merge.py` | Adds new events, skips what is already there and checks every field |
+| `tools/lines.py` | Turns short lines into events and new places |
+| `tools/sources.tsv` | Where events come from, how to read each source and when to read it again |
 | `events.ics`, `weekend.ics` | The same events as calendars to subscribe to, written by `tools/feed.mjs` |
 | `tools/crowd.py` | Turns photo codes into `data/crowd.json` |
 | `tools/model.py` | Learns how far an event's crowd lies from its page's crowd, for the one estimate per event |
