@@ -25,6 +25,14 @@ export function icsFile(e, place, starts) {
   rows.push('END:VCALENDAR');
   return rows.map(fold).join('\r\n') + '\r\n';
 }
+/** A calendar to subscribe to: [event, place, start] per entry. No reminders, because it holds everything. */
+export function feed(name, rows) {
+  const price = p => p.kind === 'free' ? 'Free' : p.min == null ? p.kind === 'donation' ? 'Pay what you like' : `Price not listed${p.note ? `. ${p.note}` : ''}` : `${p.min}${p.max && p.max !== p.min ? ` to ${p.max}` : ''} NIS${p.kind === 'donation' ? ', you choose' : ''}`;
+  const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Spontaneous St.//EN', 'CALSCALE:GREGORIAN', `X-WR-CALNAME:${esc(name)}`, 'X-WR-TIMEZONE:Asia/Jerusalem', 'REFRESH-INTERVAL;VALUE=DURATION:PT12H', 'X-PUBLISHED-TTL:PT12H'];
+  for (const [e, p, s] of rows) L.push('BEGIN:VEVENT', `UID:${e.id}-${s.replace(/\D/g, '')}@spontaneous-tlv`, `DTSTAMP:${utc(e.added + 'T12:00')}`, `DTSTART:${utc(s)}`, `DTEND:${utc(endOf(e, s))}`, `SUMMARY:${esc((e.status ? 'Check first: ' : '') + e.title)}`, `LOCATION:${esc(where(p))}`,
+    `DESCRIPTION:${esc([e.what, price(e.price), e.meetings ? `You sign up for ${e.meetings} meetings. ${e.schedule || ''}` : '', e.notes, 'https://lioravrahami.github.io/spontaneous-tlv/?e=' + e.id].filter(Boolean).join('\n\n'))}`, 'TRANSP:TRANSPARENT', 'END:VEVENT');
+  return [...L, 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
+}
 export function downloadIcs(e, place, starts) {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([icsFile(e, place, starts)], { type: 'text/calendar' }));

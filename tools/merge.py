@@ -3,7 +3,7 @@
 
 Usage: python3 tools/merge.py [new.jsonl ...]      without files it only checks and re-sorts data/events.json
 """
-import json, sys, re, pathlib, datetime
+import json, sys, re, pathlib, datetime, shutil, subprocess
 D = pathlib.Path('data'); P = json.loads((D / 'places.json').read_text())
 TAGS = set(re.findall(r"\['([a-z]+)',", pathlib.Path('assets/js/tags.js').read_text()))
 DT = re.compile(r'^\d{4}-\d\d-\d\dT\d\d:\d\d$'); SPAN = re.compile(r'^\d{4}-\d\d-\d\dT\d\d:\d\d(/\d{4}-\d\d-\d\dT\d\d:\d\d)?$')
@@ -26,3 +26,5 @@ for i, e in E.items():
 if bad: print('\n'.join(bad)); sys.exit(1)
 L = sorted(E.values(), key=lambda e: (e['start'], e['id']))
 f.write_text('[\n' + ',\n'.join(json.dumps(e, ensure_ascii=False) for e in L) + '\n]\n'); print(f'{len(L)} events, {added} added, {changed} changed')
+if shutil.which('node'): subprocess.run(['node', 'tools/feed.mjs'], check=True)   # events.ics and weekend.ics
+else: print('Node is missing: run "node tools/feed.mjs" somewhere before you push')

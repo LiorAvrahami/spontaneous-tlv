@@ -1,0 +1,1180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Spontaneous St.//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Spontaneous St. weekends
+X-WR-TIMEZONE:Asia/Jerusalem
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:mitzpor-market-202612250900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T070000Z
+DTEND:20261225T150000Z
+SUMMARY:Christmas market in the Mitzpor courtyard
+LOCATION:Mitzpor\, Heinrich Mendelssohn 15 (parking: Ofer Cohen 4)\, T
+ el Aviv
+DESCRIPTION:Small food makers\, art and design stalls\, a bar and some
+ one playing records\, in a courtyard in south Tel Aviv.\n\nFree\n\nhtt
+ ps://lioravrahami.github.io/spontaneous-tlv/?e=mitzpor-market
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liebling-courtyards-202612250900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T070000Z
+DTEND:20261225T083000Z
+SUMMARY:What grows behind apartment buildings
+LOCATION:Chen Boulevard\, corner of Letris Alley\, Meeting point of th
+ e tour\, Tel Aviv
+DESCRIPTION:A walk through the shared courtyards of Tel Aviv with an a
+ rchitect who studies them: who planned them\, who plants them and what
+  lives there.\n\n70 NIS\n\nhttps://lioravrahami.github.io/spontaneous-
+ tlv/?e=liebling-courtyards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kiryat-hamelacha-open-studios-202612251000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T080000Z
+DTEND:20261225T120000Z
+SUMMARY:Open studios in Kiryat HaMelacha
+LOCATION:Kiryat HaMelacha studios\, Shvil HaMeretz 6\, Tel Aviv
+DESCRIPTION:Eight artists open their studios\, each with a guest artis
+ t from Knafayim\, for mental health awareness week. Wander in and out\
+ , or take a guided tour.\n\nFree\n\nhttps://lioravrahami.github.io/spo
+ ntaneous-tlv/?e=kiryat-hamelacha-open-studios
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mitzpor-yoga-friday-202612251000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T080000Z
+DTEND:20261225T093000Z
+SUMMARY:Free yoga in the grove\, then coffee
+LOCATION:Mitzpor\, Heinrich Mendelssohn 15 (parking: Ofer Cohen 4)\, T
+ el Aviv
+DESCRIPTION:Outdoor vinyasa among the trees with Sharon Dori Farhi\, t
+ hen everyone stays for Friday coffee. Bring a mat.\n\nFree\n\nhttps://
+ lioravrahami.github.io/spontaneous-tlv/?e=mitzpor-yoga-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radical-terrarium-202612251030@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T083000Z
+DTEND:20261225T103000Z
+SUMMARY:Terrarium workshop
+LOCATION:Beit Radical\, HaTehiya 27\, corner of Herzl\, Tel Aviv
+DESCRIPTION:A short talk\, then you build a sealed glass garden that f
+ eeds itself for months. You take home a one-litre terrarium. Two round
+ s: 10:30 and 13:00.\n\n300 NIS\n\nhttps://lioravrahami.github.io/spont
+ aneous-tlv/?e=radical-terrarium
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gutman-model-drawing-202612251100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T090000Z
+DTEND:20261225T110000Z
+SUMMARY:Life drawing in the Gutman Museum
+LOCATION:Nachum Gutman Museum\, Rokach 21\, Neve Tzedek\, Tel Aviv
+DESCRIPTION:Two hours of drawing and painting a nude model among Gutma
+ n's paintings\, with guidance and any technique you like.\n\n50 to 65 
+ NIS\n\nBook on the museum's ticket page\; the link is a listing that p
+ oints to it.\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=gutm
+ an-model-drawing
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:matmon-book-launch-202612251100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T090000Z
+DTEND:20261225T120000Z
+SUMMARY:Daisy and Belinda: graphic-novel launch party
+LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
+DESCRIPTION:Friday-morning launch of Niv Tishbi's new comic: signings\
+ , short talks on visual storytelling\, and DJs.\n\nFree\n\nhttps://lio
+ ravrahami.github.io/spontaneous-tlv/?e=matmon-book-launch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:opshop-fair-202612251100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T090000Z
+DTEND:20261225T150000Z
+SUMMARY:Opshop second-hand fair
+LOCATION:Migdalor Cafe\, Reading Park\, Rehavam Ze'evi 1\, Tel Aviv
+DESCRIPTION:Thirty stalls by the sea where no second-hand item costs m
+ ore than 200 NIS\, plus jewellery\, candles\, tattoos and a DJ all day
+ .\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=opshop-
+ fair
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:philosophy-friday-202612251100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T090000Z
+DTEND:20261225T110000Z
+SUMMARY:Check first: Friday philosophy circle
+LOCATION:Council for a Beautiful Israel gardens\, Rokach Boulevard 80\
+ , Tel Aviv
+DESCRIPTION:A few people sit in a garden on Friday morning and talk ab
+ out what is true\, good and beautiful. No background needed.\n\nFree\n
+ \nTime and place change. They post them in the WhatsApp group.\n\nhttp
+ s://lioravrahami.github.io/spontaneous-tlv/?e=philosophy-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:borogodo-202612251200@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T100000Z
+DTEND:20261225T160000Z
+SUMMARY:Borogodo: pagode on a roof
+LOCATION:SOLE rooftop\, 7even hotel\, Arye Shenkar 2\, Tel Aviv
+DESCRIPTION:A live Brazilian pagode band plays through the afternoon u
+ ntil the sun goes down behind the roofs.\n\n95 NIS\n\nhttps://lioravra
+ hami.github.io/spontaneous-tlv/?e=borogodo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bosser-christmas-202612251200@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T100000Z
+DTEND:20261225T140000Z
+SUMMARY:A Christmas festival for people who never had one
+LOCATION:Bosser wine bar\, HaHashmal 5\, Tel Aviv
+DESCRIPTION:A wine bar full on a Friday noon: hot eggnog with rum\, a 
+ Scandinavian-Chinese menu invented last week\, and the same twenty Chr
+ istmas songs.\n\nPrice not listed. Pay for what you eat and drink\n\nT
+ hey don't take reservations.\n\nhttps://lioravrahami.github.io/spontan
+ eous-tlv/?e=bosser-christmas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meretz-sting-202612251430@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T123000Z
+DTEND:20261225T143000Z
+SUMMARY:Friday lunchtime gig: Sting and The Police tribute
+LOCATION:HaMeretz 2\, Shvil HaMeretz 2\, Kiryat HaMelacha\, Tel Aviv
+DESCRIPTION:A young band plays every Police and Sting hit in the middl
+ e of a Friday afternoon\, at a nonprofit club.\n\n80 NIS\n\nhttps://li
+ oravrahami.github.io/spontaneous-tlv/?e=meretz-sting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:drummers-beach-202612251500@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T130000Z
+DTEND:20261225T160000Z
+SUMMARY:Drummers Beach
+LOCATION:Drummers Beach\, Aviv Beach\, by the old Dolphinarium\, Tel A
+ viv
+DESCRIPTION:Dozens of people drum and dance on the sand until after su
+ nset\, as they have every Friday for decades. Bring a drum or just dan
+ ce.\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=drumm
+ ers-beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-immanuel-friday-202612251800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T160000Z
+DTEND:20261225T173000Z
+SUMMARY:Friday evening worship at Beit Immanuel
+LOCATION:Beit Immanuel\, Auerbach 8\, Jaffa
+DESCRIPTION:A Messianic congregation prays and sings for an hour and a
+  half\, in Hebrew with English and Russian translation. Guests are wel
+ come\, and they have a young adults' group.\n\nFree\n\nhttps://lioravr
+ ahami.github.io/spontaneous-tlv/?e=beit-immanuel-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sho-christmas-202612251900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T170000Z
+DTEND:20261225T200000Z
+SUMMARY:Ukrainian Christmas with carols and a nativity play
+LOCATION:Sho? Ukrainian kitchen\, Carlebach 3\, Tel Aviv
+DESCRIPTION:A comic Christmas tale from a village where Solokha the wi
+ tch has had enough\, with carols\, Shchedryk\, a children's nativity p
+ lay and kutia\, the Christmas porridge.\n\n100 NIS\n\nBook by phone: 0
+ 53-330-8016. The show is in Ukrainian.\n\nhttps://lioravrahami.github.
+ io/spontaneous-tlv/?e=sho-christmas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meretz-metal-202612252100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T190000Z
+DTEND:20261225T213000Z
+SUMMARY:Christmas metal: Prey For Nothing turns 20
+LOCATION:HaMeretz 2\, Shvil HaMeretz 2\, Kiryat HaMelacha\, Tel Aviv
+DESCRIPTION:Melodic death metal on Christmas Day\, as one of Israel's 
+ veteran metal bands celebrates twenty years.\n\n79 NIS\n\nhttps://lior
+ avrahami.github.io/spontaneous-tlv/?e=meretz-metal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kiryat-hamelacha-open-studios-202612261000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T080000Z
+DTEND:20261226T120000Z
+SUMMARY:Open studios in Kiryat HaMelacha
+LOCATION:Kiryat HaMelacha studios\, Shvil HaMeretz 6\, Tel Aviv
+DESCRIPTION:Eight artists open their studios\, each with a guest artis
+ t from Knafayim\, for mental health awareness week. Wander in and out\
+ , or take a guided tour.\n\nFree\n\nhttps://lioravrahami.github.io/spo
+ ntaneous-tlv/?e=kiryat-hamelacha-open-studios
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gordon-folk-dance-202612261100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T090000Z
+DTEND:20261226T110000Z
+SUMMARY:Check first: Folk dancing on the promenade
+LOCATION:Gordon Beach promenade\, Gordon Beach\, Tel Aviv
+DESCRIPTION:A free open-air folk dance circle by the sea. Watch the fe
+ et of the person in front of you and join in.\n\nFree\n\nThe hours com
+ e from a travel guide\, not from the dancers.\n\nhttps://lioravrahami.
+ github.io/spontaneous-tlv/?e=gordon-folk-dance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:immanuel-saturday-202612261100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T090000Z
+DTEND:20261226T103000Z
+SUMMARY:Saturday service at Immanuel Church
+LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
+DESCRIPTION:A small\, friendly service in Hebrew and English in the Ge
+ rman Colony's 1904 church.\n\nFree\n\nhttps://lioravrahami.github.io/s
+ pontaneous-tlv/?e=immanuel-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecstatic-tlv-live-202612262000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T180000Z
+DTEND:20261226T210000Z
+SUMMARY:Ecstatic Dance TLV: live tribal set
+LOCATION:Suzanne Dellal Centre\, Studio Zehava\, Yehieli 5\, Neve Tzed
+ ek\, Tel Aviv
+DESCRIPTION:Free dancing to a set built live from electronic beats\, b
+ ouzouki\, oud\, didgeridoo and trumpet\, after an opening concert. No 
+ talking\, no phones\, no alcohol.\n\n120 to 140 NIS\n\nhttps://lioravr
+ ahami.github.io/spontaneous-tlv/?e=ecstatic-tlv-live
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:malabi-christmas-202612262000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T180000Z
+DTEND:20261226T230000Z
+SUMMARY:Feliz Navidad: Malabi Tropical live
+LOCATION:Kuli Alma\, Mikve Israel 10\, Tel Aviv
+DESCRIPTION:A cumbia and salsa band plays a tropical Christmas\, with 
+ DJs in the other rooms.\n\nFree\n\nhttps://lioravrahami.github.io/spon
+ taneous-tlv/?e=malabi-christmas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:matmon-john-wilson-202612262000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T180000Z
+DTEND:20261226T200000Z
+SUMMARY:How to Spend an Evening: a John Wilson tribute
+LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
+DESCRIPTION:A Saturday evening on the films of John Wilson\, who made 
+ How To with John Wilson\, the awkward and tender New York documentary 
+ series.\n\n40 NIS\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e
+ =matmon-john-wilson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fluent-birthday-202612262030@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T183000Z
+DTEND:20261226T220000Z
+SUMMARY:Fluent's 10th birthday language night
+LOCATION:Abraham Hostel\, HaRakevet 8\, Tel Aviv
+DESCRIPTION:Hundreds of conversations in twelve languages\, Esperanto 
+ included\, with name tags showing what you speak. Mingle bingo makes y
+ ou talk to strangers.\n\nPrice not listed. Ticket on their site\; a Me
+ etup sign-up is not enough\n\nhttps://lioravrahami.github.io/spontaneo
+ us-tlv/?e=fluent-birthday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:martef-jazz-poetry-202612262100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:Jazz in the Martef: live trio\, German poems\, beer
+LOCATION:Beit Radical\, HaTehiya 27\, corner of Herzl\, Tel Aviv
+DESCRIPTION:A close-up jazz trio plays in Radical's basement\, and bet
+ ween pieces someone reads German poems in Hebrew. The first 100 ticket
+ s come with a beer from the Goethe-Institut.\n\n70 NIS\n\nhttps://lior
+ avrahami.github.io/spontaneous-tlv/?e=martef-jazz-poetry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meretz-tamar-aphek-202612262145@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T194500Z
+DTEND:20261226T213000Z
+SUMMARY:Tamar Aphek with the bassist of Big Thief
+LOCATION:HaMeretz 2\, Shvil HaMeretz 2\, Kiryat HaMelacha\, Tel Aviv
+DESCRIPTION:Noisy\, inventive rock with new songs before an album. Max
+  Oleartchik\, who played bass in Big Thief\, is in the band.\n\n69 NIS
+ \n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=meretz-tamar-aph
+ ek
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:masibassa-fair-202701011000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T080000Z
+DTEND:20270101T130000Z
+SUMMARY:Masibassa Fair at Yuka Monsters
+LOCATION:Yuka Monsters\, Mikve Israel 23\, Tel Aviv
+DESCRIPTION:Illustrators and makers with a gloomy sense of humour sell
+  their work in a shop full of monsters.\n\nFree\n\nhttps://lioravraham
+ i.github.io/spontaneous-tlv/?e=masibassa-fair
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sora-flash-day-202701011000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T080000Z
+DTEND:20270101T140000Z
+SUMMARY:Tattoo flash day with free sake
+LOCATION:Sora gallery\, Address by message on Instagram\, Tel Aviv
+DESCRIPTION:A tattoo gallery opens its doors on New Year's Day: small 
+ ready-made tattoos at low prices\, sake on the house\, or just come an
+ d say hello.\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv
+ /?e=sora-flash-day
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:philosophy-friday-202701011100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T090000Z
+DTEND:20270101T110000Z
+SUMMARY:Check first: Friday philosophy circle
+LOCATION:Council for a Beautiful Israel gardens\, Rokach Boulevard 80\
+ , Tel Aviv
+DESCRIPTION:A few people sit in a garden on Friday morning and talk ab
+ out what is true\, good and beautiful. No background needed.\n\nFree\n
+ \nTime and place change. They post them in the WhatsApp group.\n\nhttp
+ s://lioravrahami.github.io/spontaneous-tlv/?e=philosophy-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radical-new-year-meditation-202701011200@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T100000Z
+DTEND:20270101T113000Z
+SUMMARY:New-year meditation and writing
+LOCATION:Beit Radical\, HaTehiya 27\, corner of Herzl\, Tel Aviv
+DESCRIPTION:Friday noon on New Year's Day: breathing\, writing and ref
+ lection exercises about what to take into 2027 and what to leave behin
+ d.\n\n60 NIS\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=radi
+ cal-new-year-meditation
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:drummers-beach-202701011500@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T130000Z
+DTEND:20270101T160000Z
+SUMMARY:Drummers Beach
+LOCATION:Drummers Beach\, Aviv Beach\, by the old Dolphinarium\, Tel A
+ viv
+DESCRIPTION:Dozens of people drum and dance on the sand until after su
+ nset\, as they have every Friday for decades. Bring a drum or just dan
+ ce.\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=drumm
+ ers-beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-immanuel-friday-202701011800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T160000Z
+DTEND:20270101T173000Z
+SUMMARY:Friday evening worship at Beit Immanuel
+LOCATION:Beit Immanuel\, Auerbach 8\, Jaffa
+DESCRIPTION:A Messianic congregation prays and sings for an hour and a
+  half\, in Hebrew with English and Russian translation. Guests are wel
+ come\, and they have a young adults' group.\n\nFree\n\nhttps://lioravr
+ ahami.github.io/spontaneous-tlv/?e=beit-immanuel-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:matmon-evangelion-202701012100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T190000Z
+DTEND:20270101T203000Z
+SUMMARY:The End of Evangelion
+LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
+DESCRIPTION:One of the strangest and saddest anime films ever made\, o
+ n the first night of the year.\n\n40 NIS\n\nhttps://lioravrahami.githu
+ b.io/spontaneous-tlv/?e=matmon-evangelion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gordon-folk-dance-202701021100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T090000Z
+DTEND:20270102T110000Z
+SUMMARY:Check first: Folk dancing on the promenade
+LOCATION:Gordon Beach promenade\, Gordon Beach\, Tel Aviv
+DESCRIPTION:A free open-air folk dance circle by the sea. Watch the fe
+ et of the person in front of you and join in.\n\nFree\n\nThe hours com
+ e from a travel guide\, not from the dancers.\n\nhttps://lioravrahami.
+ github.io/spontaneous-tlv/?e=gordon-folk-dance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:immanuel-saturday-202701021100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T090000Z
+DTEND:20270102T103000Z
+SUMMARY:Saturday service at Immanuel Church
+LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
+DESCRIPTION:A small\, friendly service in Hebrew and English in the Ge
+ rman Colony's 1904 church.\n\nFree\n\nhttps://lioravrahami.github.io/s
+ pontaneous-tlv/?e=immanuel-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:matmon-board-games-202701021400@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T120000Z
+DTEND:20270102T160000Z
+SUMMARY:Board-game Saturday with DRIX
+LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
+DESCRIPTION:A winter afternoon of cards\, dice and board games for eve
+ ry level. DRIX's people teach the rules and help you find a table. Com
+ e with friends or meet people there.\n\n50 NIS\n\nhttps://lioravrahami
+ .github.io/spontaneous-tlv/?e=matmon-board-games
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hakvutza-contact-202701021900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T170000Z
+DTEND:20270102T210000Z
+SUMMARY:Contact improv jam
+LOCATION:HaKvutza dance school\, Kehilat New York 17\, Tel Aviv
+DESCRIPTION:Half an hour of guided warm-up\, then three and a half hou
+ rs of dancing where the only rule is to share weight with someone.\n\n
+ 50 NIS\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=hakvutza-c
+ ontact
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-stage-last-page-202701021930@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T173000Z
+DTEND:20270102T203000Z
+SUMMARY:The Open Stage: One Last Page
+LOCATION:Hoodna Bar\, Abarbanel 13\, Florentin\, Tel Aviv
+DESCRIPTION:A small night to sum up the year in texts\, songs and stor
+ ies. Go up\, or sit and listen. There are letters from strangers and s
+ mall surprises.\n\n33 NIS\n\nhttps://lioravrahami.github.io/spontaneou
+ s-tlv/?e=open-stage-last-page
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecstatic-tlv-gili-202701022000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T180000Z
+DTEND:20270102T210000Z
+SUMMARY:Ecstatic Dance TLV: Gili Golomb
+LOCATION:Suzanne Dellal Centre\, Studio Zehava\, Yehieli 5\, Neve Tzed
+ ek\, Tel Aviv
+DESCRIPTION:A Saturday evening of free dancing with no talking\, phone
+ s or alcohol.\n\n120 NIS\n\nTheir site gives the date and price but no
+ t the hall yet\; it is usually Suzanne Dellal.\n\nhttps://lioravrahami
+ .github.io/spontaneous-tlv/?e=ecstatic-tlv-gili
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meretz-nitzan-alon-202701022145@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T194500Z
+DTEND:20270102T213000Z
+SUMMARY:Nitzan Alon live
+LOCATION:HaMeretz 2\, Shvil HaMeretz 2\, Kiryat HaMelacha\, Tel Aviv
+DESCRIPTION:Alternative pop from a songwriter\, guitarist and producer
+ \, before a new album.\n\n84 NIS\n\nhttps://lioravrahami.github.io/spo
+ ntaneous-tlv/?e=meretz-nitzan-alon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:philosophy-friday-202701081100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T110000Z
+SUMMARY:Check first: Friday philosophy circle
+LOCATION:Council for a Beautiful Israel gardens\, Rokach Boulevard 80\
+ , Tel Aviv
+DESCRIPTION:A few people sit in a garden on Friday morning and talk ab
+ out what is true\, good and beautiful. No background needed.\n\nFree\n
+ \nTime and place change. They post them in the WhatsApp group.\n\nhttp
+ s://lioravrahami.github.io/spontaneous-tlv/?e=philosophy-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:matmon-film-developing-202701081200@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T130000Z
+SUMMARY:Develop your own colour film
+LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
+DESCRIPTION:Three hours with two film photographers: shoot portraits i
+ n a pop-up studio\, then watch every step from developing to scanning\
+ , live. No camera or experience needed.\n\n200 NIS\n\nhttps://lioravra
+ hami.github.io/spontaneous-tlv/?e=matmon-film-developing
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:poptuno-salsa-202701081300@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T110000Z
+DTEND:20270108T140000Z
+SUMMARY:Friday-noon salsa with a live band
+LOCATION:HaMashbir\, HaMashbir 2\, Florentin\, Tel Aviv
+DESCRIPTION:Pop Tuno brings a full salsa band to a bar in Florentin in
+  the middle of a Friday.\n\nPrice not listed. Not in the post\n\nhttps
+ ://lioravrahami.github.io/spontaneous-tlv/?e=poptuno-salsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:drummers-beach-202701081500@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T130000Z
+DTEND:20270108T160000Z
+SUMMARY:Drummers Beach
+LOCATION:Drummers Beach\, Aviv Beach\, by the old Dolphinarium\, Tel A
+ viv
+DESCRIPTION:Dozens of people drum and dance on the sand until after su
+ nset\, as they have every Friday for decades. Bring a drum or just dan
+ ce.\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=drumm
+ ers-beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-immanuel-friday-202701081800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T160000Z
+DTEND:20270108T173000Z
+SUMMARY:Friday evening worship at Beit Immanuel
+LOCATION:Beit Immanuel\, Auerbach 8\, Jaffa
+DESCRIPTION:A Messianic congregation prays and sings for an hour and a
+  half\, in Hebrew with English and Russian translation. Guests are wel
+ come\, and they have a young adults' group.\n\nFree\n\nhttps://lioravr
+ ahami.github.io/spontaneous-tlv/?e=beit-immanuel-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:matmon-free-cult-films-202701082100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T190000Z
+DTEND:20270108T210000Z
+SUMMARY:Free cult-film nights at Matmon
+LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
+DESCRIPTION:Free screenings of the strange stuff: YouTube found-footag
+ e horror (4.1)\, a Buffy marathon (5.1)\, The Toxic Avenger (8.1)\, Sk
+ inamarink (10.1)\, trashy double features (21.1 and 31.1)\, Surf Nazis
+  Must Die (25.1) and animated Batman (26.1). Sign up on the site.\n\nF
+ ree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=matmon-free-c
+ ult-films
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radical-twin-peaks-202701082100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T190000Z
+DTEND:20270108T211500Z
+SUMMARY:Twin Peaks: Fire Walk With Me
+LOCATION:Beit Radical\, HaTehiya 27\, corner of Herzl\, Tel Aviv
+DESCRIPTION:A Friday-night screening that opens Radical's Lynch weeken
+ d. Eraserhead (17:30) and Lost Highway (19:30) follow on Saturday. You
+  can watch it without having seen the series.\n\n40 NIS\n\nhttps://lio
+ ravrahami.github.io/spontaneous-tlv/?e=radical-twin-peaks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:insomnia-27-202701082300@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T210000Z
+DTEND:20270109T040000Z
+SUMMARY:INSOMNIA #27 with SinEthics
+LOCATION:INSOMNIA\, Derech Kibbutz Galuyot 13\, Tel Aviv
+DESCRIPTION:An all-night techno party for people over 30. No photos on
+  the dance floor\, and every guest is approved in advance.\n\n100 NIS\
+ n\n30+. Ask for approval early.\n\nhttps://lioravrahami.github.io/spon
+ taneous-tlv/?e=insomnia-27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gordon-folk-dance-202701091100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T110000Z
+SUMMARY:Check first: Folk dancing on the promenade
+LOCATION:Gordon Beach promenade\, Gordon Beach\, Tel Aviv
+DESCRIPTION:A free open-air folk dance circle by the sea. Watch the fe
+ et of the person in front of you and join in.\n\nFree\n\nThe hours com
+ e from a travel guide\, not from the dancers.\n\nhttps://lioravrahami.
+ github.io/spontaneous-tlv/?e=gordon-folk-dance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:immanuel-saturday-202701091100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T103000Z
+SUMMARY:Saturday service at Immanuel Church
+LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
+DESCRIPTION:A small\, friendly service in Hebrew and English in the Ge
+ rman Colony's 1904 church.\n\nFree\n\nhttps://lioravrahami.github.io/s
+ pontaneous-tlv/?e=immanuel-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:radical-lynch-saturday-202701091730@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T153000Z
+DTEND:20270109T194500Z
+SUMMARY:David Lynch Saturday: Eraserhead\, then Lost Highway
+LOCATION:Beit Radical\, HaTehiya 27\, corner of Herzl\, Tel Aviv
+DESCRIPTION:Two Lynch films back to back on a Saturday evening. Come f
+ or one or stay for both.\n\n40 to 80 NIS\n\nEraserhead 17:30\, Lost Hi
+ ghway 19:30. Both use the same hall as the samba night at 21:00.\n\nht
+ tps://lioravrahami.github.io/spontaneous-tlv/?e=radical-lynch-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:weinerei-202701091800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T210000Z
+SUMMARY:Check first: WEINEREI: pour your own wine
+LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
+DESCRIPTION:A Berlin idea: pay once\, then refill your glass with wine
+  and beer for as long as you stay. Popcorn\, records and video art.\n\
+ n79 NIS\n\nThe announcement was deleted and it is not in Matmon's Janu
+ ary programme. Ask them before going.\n\nhttps://lioravrahami.github.i
+ o/spontaneous-tlv/?e=weinerei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:martef-samba-202701092100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T220000Z
+SUMMARY:Carnival at Radical: a Rio-style samba circle
+LOCATION:Beit Radical\, HaTehiya 27\, corner of Herzl\, Tel Aviv
+DESCRIPTION:Musicians from Israel and Brazil sit in a circle with trom
+ bone\, cavaquinho\, percussion and a 7-string guitar\, and everyone da
+ nces around them.\n\n65 to 80 NIS\n\nhttps://lioravrahami.github.io/sp
+ ontaneous-tlv/?e=martef-samba
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:philosophy-friday-202701151100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270115T090000Z
+DTEND:20270115T110000Z
+SUMMARY:Check first: Friday philosophy circle
+LOCATION:Council for a Beautiful Israel gardens\, Rokach Boulevard 80\
+ , Tel Aviv
+DESCRIPTION:A few people sit in a garden on Friday morning and talk ab
+ out what is true\, good and beautiful. No background needed.\n\nFree\n
+ \nTime and place change. They post them in the WhatsApp group.\n\nhttp
+ s://lioravrahami.github.io/spontaneous-tlv/?e=philosophy-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:drummers-beach-202701151500@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270115T130000Z
+DTEND:20270115T160000Z
+SUMMARY:Drummers Beach
+LOCATION:Drummers Beach\, Aviv Beach\, by the old Dolphinarium\, Tel A
+ viv
+DESCRIPTION:Dozens of people drum and dance on the sand until after su
+ nset\, as they have every Friday for decades. Bring a drum or just dan
+ ce.\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=drumm
+ ers-beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-immanuel-friday-202701151800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270115T160000Z
+DTEND:20270115T173000Z
+SUMMARY:Friday evening worship at Beit Immanuel
+LOCATION:Beit Immanuel\, Auerbach 8\, Jaffa
+DESCRIPTION:A Messianic congregation prays and sings for an hour and a
+  half\, in Hebrew with English and Russian translation. Guests are wel
+ come\, and they have a young adults' group.\n\nFree\n\nhttps://lioravr
+ ahami.github.io/spontaneous-tlv/?e=beit-immanuel-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meretz-david-lerner-202701152100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270115T190000Z
+DTEND:20270115T204500Z
+SUMMARY:David Lerner: "Read and Burn"
+LOCATION:HaMeretz 2\, Shvil HaMeretz 2\, Kiryat HaMelacha\, Tel Aviv
+DESCRIPTION:Dark synth-pop halfway between a concert and a performance
+  piece\, for the release of his first Hebrew album.\n\n69 NIS\n\nhttps
+ ://lioravrahami.github.io/spontaneous-tlv/?e=meretz-david-lerner
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gordon-folk-dance-202701161100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T110000Z
+SUMMARY:Check first: Folk dancing on the promenade
+LOCATION:Gordon Beach promenade\, Gordon Beach\, Tel Aviv
+DESCRIPTION:A free open-air folk dance circle by the sea. Watch the fe
+ et of the person in front of you and join in.\n\nFree\n\nThe hours com
+ e from a travel guide\, not from the dancers.\n\nhttps://lioravrahami.
+ github.io/spontaneous-tlv/?e=gordon-folk-dance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:immanuel-saturday-202701161100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T103000Z
+SUMMARY:Saturday service at Immanuel Church
+LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
+DESCRIPTION:A small\, friendly service in Hebrew and English in the Ge
+ rman Colony's 1904 church.\n\nFree\n\nhttps://lioravrahami.github.io/s
+ pontaneous-tlv/?e=immanuel-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:weinerei-202701161800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T160000Z
+DTEND:20270116T210000Z
+SUMMARY:Check first: WEINEREI: pour your own wine
+LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
+DESCRIPTION:A Berlin idea: pay once\, then refill your glass with wine
+  and beer for as long as you stay. Popcorn\, records and video art.\n\
+ n79 NIS\n\nThe announcement was deleted and it is not in Matmon's Janu
+ ary programme. Ask them before going.\n\nhttps://lioravrahami.github.i
+ o/spontaneous-tlv/?e=weinerei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:philosophy-friday-202701221100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270122T090000Z
+DTEND:20270122T110000Z
+SUMMARY:Check first: Friday philosophy circle
+LOCATION:Council for a Beautiful Israel gardens\, Rokach Boulevard 80\
+ , Tel Aviv
+DESCRIPTION:A few people sit in a garden on Friday morning and talk ab
+ out what is true\, good and beautiful. No background needed.\n\nFree\n
+ \nTime and place change. They post them in the WhatsApp group.\n\nhttp
+ s://lioravrahami.github.io/spontaneous-tlv/?e=philosophy-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamama-noon-202701221200@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270122T100000Z
+DTEND:20270122T160000Z
+SUMMARY:Check first: Hamama Friday-noon party
+LOCATION:Place to be announced\, Tel Aviv
+DESCRIPTION:A new community for meeting people throws a daytime party 
+ with DJs. About 150 people came to their last evening\, almost all of 
+ them alone.\n\nPrice not listed. Not announced yet\n\nThe hours are co
+ pied from their last party. Place and tickets are not out yet.\n\nhttp
+ s://lioravrahami.github.io/spontaneous-tlv/?e=hamama-noon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:drummers-beach-202701221500@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270122T130000Z
+DTEND:20270122T160000Z
+SUMMARY:Drummers Beach
+LOCATION:Drummers Beach\, Aviv Beach\, by the old Dolphinarium\, Tel A
+ viv
+DESCRIPTION:Dozens of people drum and dance on the sand until after su
+ nset\, as they have every Friday for decades. Bring a drum or just dan
+ ce.\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=drumm
+ ers-beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-immanuel-friday-202701221800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270122T160000Z
+DTEND:20270122T173000Z
+SUMMARY:Friday evening worship at Beit Immanuel
+LOCATION:Beit Immanuel\, Auerbach 8\, Jaffa
+DESCRIPTION:A Messianic congregation prays and sings for an hour and a
+  half\, in Hebrew with English and Russian translation. Guests are wel
+ come\, and they have a young adults' group.\n\nFree\n\nhttps://lioravr
+ ahami.github.io/spontaneous-tlv/?e=beit-immanuel-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gordon-folk-dance-202701231100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270123T090000Z
+DTEND:20270123T110000Z
+SUMMARY:Check first: Folk dancing on the promenade
+LOCATION:Gordon Beach promenade\, Gordon Beach\, Tel Aviv
+DESCRIPTION:A free open-air folk dance circle by the sea. Watch the fe
+ et of the person in front of you and join in.\n\nFree\n\nThe hours com
+ e from a travel guide\, not from the dancers.\n\nhttps://lioravrahami.
+ github.io/spontaneous-tlv/?e=gordon-folk-dance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:immanuel-saturday-202701231100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270123T090000Z
+DTEND:20270123T103000Z
+SUMMARY:Saturday service at Immanuel Church
+LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
+DESCRIPTION:A small\, friendly service in Hebrew and English in the Ge
+ rman Colony's 1904 church.\n\nFree\n\nhttps://lioravrahami.github.io/s
+ pontaneous-tlv/?e=immanuel-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:weinerei-202701231800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270123T160000Z
+DTEND:20270123T210000Z
+SUMMARY:Check first: WEINEREI: pour your own wine
+LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
+DESCRIPTION:A Berlin idea: pay once\, then refill your glass with wine
+  and beer for as long as you stay. Popcorn\, records and video art.\n\
+ n79 NIS\n\nThe announcement was deleted and it is not in Matmon's Janu
+ ary programme. Ask them before going.\n\nhttps://lioravrahami.github.i
+ o/spontaneous-tlv/?e=weinerei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liebling-courtyards-202701290900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270129T070000Z
+DTEND:20270129T083000Z
+SUMMARY:What grows behind apartment buildings
+LOCATION:Chen Boulevard\, corner of Letris Alley\, Meeting point of th
+ e tour\, Tel Aviv
+DESCRIPTION:A walk through the shared courtyards of Tel Aviv with an a
+ rchitect who studies them: who planned them\, who plants them and what
+  lives there.\n\n70 NIS\n\nhttps://lioravrahami.github.io/spontaneous-
+ tlv/?e=liebling-courtyards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:philosophy-friday-202701291100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270129T090000Z
+DTEND:20270129T110000Z
+SUMMARY:Check first: Friday philosophy circle
+LOCATION:Council for a Beautiful Israel gardens\, Rokach Boulevard 80\
+ , Tel Aviv
+DESCRIPTION:A few people sit in a garden on Friday morning and talk ab
+ out what is true\, good and beautiful. No background needed.\n\nFree\n
+ \nTime and place change. They post them in the WhatsApp group.\n\nhttp
+ s://lioravrahami.github.io/spontaneous-tlv/?e=philosophy-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:drummers-beach-202701291500@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270129T130000Z
+DTEND:20270129T160000Z
+SUMMARY:Drummers Beach
+LOCATION:Drummers Beach\, Aviv Beach\, by the old Dolphinarium\, Tel A
+ viv
+DESCRIPTION:Dozens of people drum and dance on the sand until after su
+ nset\, as they have every Friday for decades. Bring a drum or just dan
+ ce.\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=drumm
+ ers-beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-immanuel-friday-202701291800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270129T160000Z
+DTEND:20270129T173000Z
+SUMMARY:Friday evening worship at Beit Immanuel
+LOCATION:Beit Immanuel\, Auerbach 8\, Jaffa
+DESCRIPTION:A Messianic congregation prays and sings for an hour and a
+  half\, in Hebrew with English and Russian translation. Guests are wel
+ come\, and they have a young adults' group.\n\nFree\n\nhttps://lioravr
+ ahami.github.io/spontaneous-tlv/?e=beit-immanuel-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gordon-folk-dance-202701301100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270130T090000Z
+DTEND:20270130T110000Z
+SUMMARY:Check first: Folk dancing on the promenade
+LOCATION:Gordon Beach promenade\, Gordon Beach\, Tel Aviv
+DESCRIPTION:A free open-air folk dance circle by the sea. Watch the fe
+ et of the person in front of you and join in.\n\nFree\n\nThe hours com
+ e from a travel guide\, not from the dancers.\n\nhttps://lioravrahami.
+ github.io/spontaneous-tlv/?e=gordon-folk-dance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:immanuel-saturday-202701301100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270130T090000Z
+DTEND:20270130T103000Z
+SUMMARY:Saturday service at Immanuel Church
+LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
+DESCRIPTION:A small\, friendly service in Hebrew and English in the Ge
+ rman Colony's 1904 church.\n\nFree\n\nhttps://lioravrahami.github.io/s
+ pontaneous-tlv/?e=immanuel-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:weinerei-202701301800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270130T160000Z
+DTEND:20270130T210000Z
+SUMMARY:Check first: WEINEREI: pour your own wine
+LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
+DESCRIPTION:A Berlin idea: pay once\, then refill your glass with wine
+  and beer for as long as you stay. Popcorn\, records and video art.\n\
+ n79 NIS\n\nThe announcement was deleted and it is not in Matmon's Janu
+ ary programme. Ask them before going.\n\nhttps://lioravrahami.github.i
+ o/spontaneous-tlv/?e=weinerei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:philosophy-friday-202702051100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270205T090000Z
+DTEND:20270205T110000Z
+SUMMARY:Check first: Friday philosophy circle
+LOCATION:Council for a Beautiful Israel gardens\, Rokach Boulevard 80\
+ , Tel Aviv
+DESCRIPTION:A few people sit in a garden on Friday morning and talk ab
+ out what is true\, good and beautiful. No background needed.\n\nFree\n
+ \nTime and place change. They post them in the WhatsApp group.\n\nhttp
+ s://lioravrahami.github.io/spontaneous-tlv/?e=philosophy-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:drummers-beach-202702051500@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270205T130000Z
+DTEND:20270205T160000Z
+SUMMARY:Drummers Beach
+LOCATION:Drummers Beach\, Aviv Beach\, by the old Dolphinarium\, Tel A
+ viv
+DESCRIPTION:Dozens of people drum and dance on the sand until after su
+ nset\, as they have every Friday for decades. Bring a drum or just dan
+ ce.\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=drumm
+ ers-beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-immanuel-friday-202702051800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270205T160000Z
+DTEND:20270205T173000Z
+SUMMARY:Friday evening worship at Beit Immanuel
+LOCATION:Beit Immanuel\, Auerbach 8\, Jaffa
+DESCRIPTION:A Messianic congregation prays and sings for an hour and a
+  half\, in Hebrew with English and Russian translation. Guests are wel
+ come\, and they have a young adults' group.\n\nFree\n\nhttps://lioravr
+ ahami.github.io/spontaneous-tlv/?e=beit-immanuel-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gordon-folk-dance-202702061100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270206T090000Z
+DTEND:20270206T110000Z
+SUMMARY:Check first: Folk dancing on the promenade
+LOCATION:Gordon Beach promenade\, Gordon Beach\, Tel Aviv
+DESCRIPTION:A free open-air folk dance circle by the sea. Watch the fe
+ et of the person in front of you and join in.\n\nFree\n\nThe hours com
+ e from a travel guide\, not from the dancers.\n\nhttps://lioravrahami.
+ github.io/spontaneous-tlv/?e=gordon-folk-dance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:immanuel-saturday-202702061100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270206T090000Z
+DTEND:20270206T103000Z
+SUMMARY:Saturday service at Immanuel Church
+LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
+DESCRIPTION:A small\, friendly service in Hebrew and English in the Ge
+ rman Colony's 1904 church.\n\nFree\n\nhttps://lioravrahami.github.io/s
+ pontaneous-tlv/?e=immanuel-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hakvutza-contact-202702061900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270206T170000Z
+DTEND:20270206T210000Z
+SUMMARY:Contact improv jam
+LOCATION:HaKvutza dance school\, Kehilat New York 17\, Tel Aviv
+DESCRIPTION:Half an hour of guided warm-up\, then three and a half hou
+ rs of dancing where the only rule is to share weight with someone.\n\n
+ 50 NIS\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=hakvutza-c
+ ontact
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:philosophy-friday-202702121100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270212T090000Z
+DTEND:20270212T110000Z
+SUMMARY:Check first: Friday philosophy circle
+LOCATION:Council for a Beautiful Israel gardens\, Rokach Boulevard 80\
+ , Tel Aviv
+DESCRIPTION:A few people sit in a garden on Friday morning and talk ab
+ out what is true\, good and beautiful. No background needed.\n\nFree\n
+ \nTime and place change. They post them in the WhatsApp group.\n\nhttp
+ s://lioravrahami.github.io/spontaneous-tlv/?e=philosophy-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:drummers-beach-202702121500@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270212T130000Z
+DTEND:20270212T160000Z
+SUMMARY:Drummers Beach
+LOCATION:Drummers Beach\, Aviv Beach\, by the old Dolphinarium\, Tel A
+ viv
+DESCRIPTION:Dozens of people drum and dance on the sand until after su
+ nset\, as they have every Friday for decades. Bring a drum or just dan
+ ce.\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=drumm
+ ers-beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-immanuel-friday-202702121800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270212T160000Z
+DTEND:20270212T173000Z
+SUMMARY:Friday evening worship at Beit Immanuel
+LOCATION:Beit Immanuel\, Auerbach 8\, Jaffa
+DESCRIPTION:A Messianic congregation prays and sings for an hour and a
+  half\, in Hebrew with English and Russian translation. Guests are wel
+ come\, and they have a young adults' group.\n\nFree\n\nhttps://lioravr
+ ahami.github.io/spontaneous-tlv/?e=beit-immanuel-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gordon-folk-dance-202702131100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270213T090000Z
+DTEND:20270213T110000Z
+SUMMARY:Check first: Folk dancing on the promenade
+LOCATION:Gordon Beach promenade\, Gordon Beach\, Tel Aviv
+DESCRIPTION:A free open-air folk dance circle by the sea. Watch the fe
+ et of the person in front of you and join in.\n\nFree\n\nThe hours com
+ e from a travel guide\, not from the dancers.\n\nhttps://lioravrahami.
+ github.io/spontaneous-tlv/?e=gordon-folk-dance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:immanuel-saturday-202702131100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270213T090000Z
+DTEND:20270213T103000Z
+SUMMARY:Saturday service at Immanuel Church
+LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
+DESCRIPTION:A small\, friendly service in Hebrew and English in the Ge
+ rman Colony's 1904 church.\n\nFree\n\nhttps://lioravrahami.github.io/s
+ pontaneous-tlv/?e=immanuel-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:philosophy-friday-202702191100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270219T090000Z
+DTEND:20270219T110000Z
+SUMMARY:Check first: Friday philosophy circle
+LOCATION:Council for a Beautiful Israel gardens\, Rokach Boulevard 80\
+ , Tel Aviv
+DESCRIPTION:A few people sit in a garden on Friday morning and talk ab
+ out what is true\, good and beautiful. No background needed.\n\nFree\n
+ \nTime and place change. They post them in the WhatsApp group.\n\nhttp
+ s://lioravrahami.github.io/spontaneous-tlv/?e=philosophy-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:drummers-beach-202702191500@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270219T130000Z
+DTEND:20270219T160000Z
+SUMMARY:Drummers Beach
+LOCATION:Drummers Beach\, Aviv Beach\, by the old Dolphinarium\, Tel A
+ viv
+DESCRIPTION:Dozens of people drum and dance on the sand until after su
+ nset\, as they have every Friday for decades. Bring a drum or just dan
+ ce.\n\nFree\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=drumm
+ ers-beach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beit-immanuel-friday-202702191800@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270219T160000Z
+DTEND:20270219T173000Z
+SUMMARY:Friday evening worship at Beit Immanuel
+LOCATION:Beit Immanuel\, Auerbach 8\, Jaffa
+DESCRIPTION:A Messianic congregation prays and sings for an hour and a
+  half\, in Hebrew with English and Russian translation. Guests are wel
+ come\, and they have a young adults' group.\n\nFree\n\nhttps://lioravr
+ ahami.github.io/spontaneous-tlv/?e=beit-immanuel-friday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gordon-folk-dance-202702201100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270220T090000Z
+DTEND:20270220T110000Z
+SUMMARY:Check first: Folk dancing on the promenade
+LOCATION:Gordon Beach promenade\, Gordon Beach\, Tel Aviv
+DESCRIPTION:A free open-air folk dance circle by the sea. Watch the fe
+ et of the person in front of you and join in.\n\nFree\n\nThe hours com
+ e from a travel guide\, not from the dancers.\n\nhttps://lioravrahami.
+ github.io/spontaneous-tlv/?e=gordon-folk-dance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:immanuel-saturday-202702201100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270220T090000Z
+DTEND:20270220T103000Z
+SUMMARY:Saturday service at Immanuel Church
+LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
+DESCRIPTION:A small\, friendly service in Hebrew and English in the Ge
+ rman Colony's 1904 church.\n\nFree\n\nhttps://lioravrahami.github.io/s
+ pontaneous-tlv/?e=immanuel-saturday
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

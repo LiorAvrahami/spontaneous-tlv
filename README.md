@@ -13,6 +13,7 @@ Every event has a link to where it was found, a price, an estimated group size, 
 - **The bar with ♂ and ♀** is the share of men and women among people who liked the post and the page. The small line on it is one standard error.
 - **Who comes** puts every page on a map by any two numbers you choose: women, age, smiling, performing, regulars and more. *Shared people* draws which pages the same people like. Press a dot to meet one crowd: 100 of them drawn as icons, their ages, how they differ from the other pages, what goes together inside the crowd, and which other pages the same people like.
 - **Surprise me** picks one of the listed events. The bookmark saves an event in this browser only.
+- **Subscribe** at the bottom of the page puts all events, or only Fridays and Saturdays, in Google Calendar and keeps them up to date.
 - The address bar always holds your filters, so a filtered list can be shared or bookmarked.
 
 ## How it is kept up to date
@@ -26,6 +27,7 @@ Lior asks Claude to gather events, Claude reads Instagram and the organisers' ow
 | `data/crowd.json` | Totals from profile photos, per page and per post. No people, only counts |
 | `data/pages.json` | The name shown for each Instagram page |
 | `tools/merge.py` | Adds new events and checks every field |
+| `events.ics`, `weekend.ics` | The same events as calendars to subscribe to, written by `tools/feed.mjs` |
 | `tools/crowd.py` | Turns photo codes into `data/crowd.json` |
 | `tools/photos.py` | Reads smiles, outdoor photos and black-and-white photos the same way on every page |
 | `tools/instagram/ig.js` | The read-only helper used in the browser |

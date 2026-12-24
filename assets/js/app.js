@@ -119,6 +119,7 @@ function drawList() {
 function drawFoot() {
   const past = E.filter(e => !e.next.length).length, latest = E.map(e => e.added).sort().at(-1);
   $('#foot').innerHTML = `<p>${E.filter(e => e.next.length).length} events, last gathered on ${longDate(latest)}. ${past ? `<button class="btn" data-act="past" aria-pressed="${S.past}">${icon('history')}${past} that already happened</button>` : ''} ${hidden.size ? `<button class="btn" data-act="unhide">${icon('eye')}Bring back ${hidden.size} hidden</button>` : ''}</p>
+    <p>Keep it in Google Calendar, always up to date: ${[['events', 'all events'], ['weekend', 'only Fridays and Saturdays']].map(([f, t]) => `<a href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent('webcal://lioravrahami.github.io/spontaneous-tlv/' + f + '.ics')}" target="_blank" rel="noopener">${t}</a>`).join(' or ')}. For another calendar app: <a href="events.ics">events.ics</a>, <a href="weekend.ics">weekend.ics</a>.</p>
     <p>Men and women are estimated from the profile photos of people who liked the posts, so they describe a crowd, never a person. The line on each bar is one standard error. <a href="https://github.com/LiorAvrahami/spontaneous-tlv/blob/main/docs/reading-a-crowd.md">How it is measured</a>.</p>
     <p>Times and prices change. Open the source before you leave home. <a href="https://github.com/LiorAvrahami/spontaneous-tlv">Code and data on GitHub</a>. Icons by <a href="https://lucide.dev">Lucide</a>.</p>`;
 }
