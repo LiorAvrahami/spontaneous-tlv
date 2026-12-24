@@ -22,7 +22,7 @@ About 73% of the photos show one clear man or woman. For the share of women:
 | ±3 points | 360 |
 | ±2 points | 800 |
 
-We read 240 per page, which gives ±3 to ±4. Three pages stay above ±4 because they list fewer than 160 people in all, and everyone was counted: Shevet, Freedom Dance and Mike's Place. A single post lists 100 to 200 people at most, so its error is usually ±3 to ±5.
+We read 240 to 310 per page, which gives ±3 to ±4. Two pages were scanned twice with new random draws, and every number came back within its error: women 46 then 49% at Pop Tuno, 49 then 51% at Yuka Monsters. Three pages stay above ±4 because they list fewer than 160 people in all, and everyone was counted: Shevet, Freedom Dance and Mike's Place. A single post lists 100 to 200 people at most, so its error is usually ±3 to ±5.
 
 ## Each number
 

@@ -2276,19 +2276,6 @@ DESCRIPTION:The bar of a Middle-Eastern music school. A different band
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:martef-street-orchestra-202701122000@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20270112T180000Z
-DTEND:20270112T200000Z
-SUMMARY:A street orchestra in a basement
-LOCATION:Beit Radical\, HaTehiya 27\, corner of Herzl\, Tel Aviv
-DESCRIPTION:A trio from the Jerusalem Street Orchestra\, who usually p
- lay classical music on pavements\, plays up close in Radical's basemen
- t.\n\n60 NIS\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=mart
- ef-street-orchestra
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tune-in-tuesdays-202701122100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270112T190000Z
@@ -2298,6 +2285,19 @@ LOCATION:Polly\, Rothschild 60\, Tel Aviv
 DESCRIPTION:A weekly open mic on Rothschild where anyone can play.\n\n
  Free\n\nThey have not posted since mid-November\, so ask them first.\n
  \nhttps://lioravrahami.github.io/spontaneous-tlv/?e=tune-in-tuesdays
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:martef-street-orchestra-202701122100@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270112T190000Z
+DTEND:20270112T203000Z
+SUMMARY:A street orchestra in a basement
+LOCATION:Beit Radical\, HaTehiya 27\, corner of Herzl\, Tel Aviv
+DESCRIPTION:A trio from the Jerusalem Street Orchestra\, who usually p
+ lay classical music on pavements\, plays up close in Radical's basemen
+ t.\n\n60 NIS\n\nhttps://lioravrahami.github.io/spontaneous-tlv/?e=mart
+ ef-street-orchestra
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

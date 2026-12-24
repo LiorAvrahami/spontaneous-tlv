@@ -26,7 +26,7 @@ export function mfBar(s, label, right = '') {
 export function crowdHtml(e, C) {
   const post = e.post && C.posts[e.post], page = e.account && C.pages[e.account];
   if (!post && !page) return `<p class="nocrowd">${e.account ? 'The crowd on this page has not been counted yet.' : 'No Instagram page, so no crowd numbers.'}</p>`;
-  const pm = s => `<abbr title="One standard error from the sample size">±${s.se < 1 ? '<1' : Math.round(s.se)}</abbr>`;
+  const pm = s => !s.se ? '<abbr title="Everyone who liked it was counted, so there is no sampling error">all counted</abbr>' : `<abbr title="One standard error from the sample size">±${s.se < 1 ? '<1' : Math.round(s.se)}</abbr>`;
   const likes = post ? (post.likes == null ? `${post.n}+ likes` : `${post.likes} ${post.likes === 1 ? 'like' : 'likes'}`) : '';
   return (post ? mfBar(post, 'This post', `${likes} ${post.m + post.f ? pm(post) : ''}`) || `<p class="nocrowd">This post: ${likes}, nobody recognisable yet.</p>` : '') + (page ? mfBar(page, 'The page', pm(page)) + facts(page) : '');
 }

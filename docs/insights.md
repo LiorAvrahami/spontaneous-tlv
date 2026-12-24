@@ -1,11 +1,11 @@
 # What we learned
 
-Everything the crowd research turned up on 24 December 2026, useful in practice or not. It rests on 9,379 profile photos from 39 Tel Aviv pages and 50 single posts, plus 910 followers and 270 people of known sex and age. The method is in [reading-a-crowd.md](reading-a-crowd.md).
+Everything the crowd research turned up on 24 December 2026, useful in practice or not. It rests on 9,509 profile photos from 39 Tel Aviv pages and 50 single posts, plus 910 followers and 270 people of known sex and age. The method is in [reading-a-crowd.md](reading-a-crowd.md).
 
 ## About the crowds
 
-- **Women are the majority almost everywhere.** 63% overall. On 31 of 39 pages there are more women than men, and no page clearly has more men. The extremes are Opshop's second-hand fair (90% women) and AMAMA Jazz Room (56% men).
-- **An event's own post can have a very different crowd.** Half of 19 event posts are within 6 points of their page's share of women. Four are 17 to 41 points away, all toward women: Yuka Monsters as a page is 49% women, its makers' fair 90% and its comics talk 71%; the Martef 56%, its Rihanna record club 75%; Pluto 63%, its Legally Blonde night 80%.
+- **Women are the majority almost everywhere.** 63% overall. On 32 of 39 pages there are more women than men, and no page clearly has more men. The extremes are Opshop's second-hand fair (90% women) and AMAMA Jazz Room (56% men).
+- **An event's own post can have a very different crowd.** Half of 19 event posts are within 6 points of their page's share of women. Four are 17 to 39 points away, all toward women: Yuka Monsters as a page is 51% women, its makers' fair 90% and its comics talk 71%; the Martef 56%, its Rihanna record club 75%; Pluto 63%, its Legally Blonde night 80%.
 - **The women look younger than the men.** 37% of women look under 30, against 12% of men. A second reader also finds women younger, but by 1.4 years instead of 3.6.
 - **Women smile more in their photos** (32% against 23%), and so do people over 30 (33% against 22%). So pages with an older crowd smile more (r = 0.54 ± 0.11 over 39 pages).
 - **People who play or perform in their photo are mostly men.** 7% of men and 1% of women. They rarely look under 30 (8% against 29%) and rarely smile (14% against 28%).
@@ -28,7 +28,7 @@ Everything the crowd research turned up on 24 December 2026, useful in practice 
 - New followers are not the people who like. On eight of nine pages, 3 to 16% of the newest followers were among the likers.
 - Followers and likers have nearly the same share of men here: likers 3.3 ± 2.2 points less. In an earlier count of clubs, likers had 6 points more men. The gap depends on the scene, so don't convert one into the other.
 - New followers look 2 years younger than likers (± 0.5).
-- Many business accounts among the likers hint at traded likes. Pop Tuno has 28%, the usual page 5%. It has 140 followers, but 459 different people liked its top posts.
+- Many business accounts among the likers hint at traded likes. Pop Tuno has 21%, the usual page 5%. It has 140 followers, but 459 different people liked its top posts.
 
 ## About reading photos
 

@@ -17,7 +17,7 @@ Clubs, jams, board games, parties, markets, craft and weird things are all good.
 6. Open the live site and check one of the new events.
 
 Never commit photos, usernames, names or per-person rows. Only totals. Never guess religion, education, origin, politics or sexual orientation of people, not even as a total.
-The error of the men and women share should be under 4 points for every page that lists enough people. Pop Tuno (4.3) and Yuka Monsters (4.1) still need about 40 and 15 more photos.
+The error of the men and women share should be under 4 points for every page that lists enough people. With fewer than 156 recognisable people, read more photos: `IG.page({cap: 300})`.
 
 ## An event
 
