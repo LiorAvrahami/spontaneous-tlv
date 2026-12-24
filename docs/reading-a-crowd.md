@@ -26,6 +26,33 @@ We read 240 to 310 per page, which gives ±3 to ±4. Two pages were scanned twic
 
 A single post lists 100 to 200 people at most, so its error is usually ±4 to ±6 when it has many likes, about ±12 with 17 likes and ±28 with 3. That holds also when everyone who liked was counted: they are a draw from all the people the event could interest, not the whole crowd.
 
+## One estimate per event
+
+A post and its page answer different questions. The page has many photos but describes all its events together. The post is about this event, but often has only a few likes. The app joins them into one number, the *likely crowd*, and shows the two counts behind it when you open the event.
+
+How it works, in words: before looking at the post, expect the page's crowd. Then let the post pull the estimate, more strongly the more likes it has. How far events usually lie from their page was learned from the 50 posts whose page was counted too:
+
+- An event's own post has about 4 points more women than its page.
+- Beyond that, half of the events lie within 5 points of their page and two out of three within 9, but a few are very different. So the spread is a Student t with 3 degrees of freedom, not a bell curve; a bell curve fits the same posts worse.
+
+To test it we hid most of the people who liked a post, predicted them, and compared. No page helped to predict its own events.
+
+| People seen on the post | Page alone is off by | Post alone | Both together | Error the app states |
+|---|---|---|---|---|
+| 0 | 10.8 | | **9.9** | 10.0 |
+| 3 | 10.8 | 18.3 | **9.4** | 9.3 |
+| 8 | 10.8 | 13.9 | **8.8** | 8.3 |
+| 17 | 10.6 | 9.5 | **6.7** | 7.1 |
+| 40 | 12.0 | 7.0 | **5.9** | 5.4 |
+
+Numbers are points of the share of women. The truth was inside the stated error in 66 to 75% of the cases and inside twice that in 94 to 97%, as it should be.
+
+Age needs no such step: an event's crowd is within a year of its page's crowd, so the page's age is used.
+
+One gap stays open: the estimate describes who *likes* an event. Whether the same people *come* is what the question "Was it true?" in the app collects.
+
+`tools/model.py` learns the five numbers and stores them as `model` in `data/crowd.json`; `estimate()` in `assets/js/crowd.js` applies them.
+
 ## Each number
 
 "Error" is one standard error for one page with 240 photos. "Differs between pages" is how much of the spread between pages is real and not noise.

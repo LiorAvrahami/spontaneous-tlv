@@ -10,7 +10,10 @@ Every event has a link to where it was found, a price, an estimated group size, 
 - **Filters**: days of the week, start time, price, kind of event, vibe, crowd, area. Choices in one group mean "either", different groups mean "and": *Tue* + *Thu* + *Free* + *Dance* shows free dance events on Tuesdays or Thursdays.
 - **The curb** next to each event is painted by price: bare concrete is free, blue and white is paid, a little blue is "you choose", red and white means check before you go.
 - **Add to calendar** opens Google Calendar with everything filled in, or downloads a file with a reminder two hours before. The entry holds every link (tickets, WhatsApp group, site) and ends with the crowd numbers. For a course it can add all the meetings.
-- **The bar with ♂ and ♀** is the share of men and women among people who liked the post and the page. The line on it is one standard error, so it is long when only a few people liked the post.
+- **Tonight** lists what you can still reach from where you are: minutes on foot and by bike, when to leave, and pairs of events that fit in one evening. Your location stays on your device.
+- **The bar with ♂ and ♀** is the likely share of men and women, worked out from the people who liked the event's post and its page together. The line on it is one standard error. Open an event to see both counts.
+- **For you** is one of the ways to sort. It counts which tags turn up among the events you save and hide, on your own device.
+- **Was it true?** After an event you saved, the app asks what you saw. Answers go without a name to a private form.
 - **Who comes** puts every page on a map by any two numbers you choose: women, age, smiling, performing, regulars and more. *Shared people* draws which pages the same people like. Press a dot to meet one crowd and see what is coming up there.
 - **Back** returns to the previous view inside the app, at the same spot, and closes popups.
 - **About** holds the calendars to subscribe to and explains the colours and the numbers. The bookmark saves an event in this browser only.
@@ -29,6 +32,7 @@ Lior asks Claude to gather events, Claude reads Instagram and the organisers' ow
 | `tools/merge.py` | Adds new events and checks every field |
 | `events.ics`, `weekend.ics` | The same events as calendars to subscribe to, written by `tools/feed.mjs` |
 | `tools/crowd.py` | Turns photo codes into `data/crowd.json` |
+| `tools/model.py` | Learns how far an event's crowd lies from its page's crowd, for the one estimate per event |
 | `tools/photos.py` | Reads smiles, outdoor photos and black-and-white photos the same way on every page |
 | `tools/instagram/ig.js` | The read-only helper used in the browser |
 | `docs/scanning.md` | How Instagram is scanned, through likes and through followers |

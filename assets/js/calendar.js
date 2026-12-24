@@ -26,10 +26,10 @@ export function icsFile(e, place, starts, data) {
   starts.forEach((s, i) => rows.push(...entry(e, place, s, e.title + (starts.length > 1 && e.meetings ? ` (${i + 1} of ${starts.length})` : ''), stamp, data), 'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${esc(e.title)}`, 'TRIGGER:-PT2H', 'END:VALARM', 'END:VEVENT'));
   return [...rows, 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
 }
-/** A calendar to subscribe to: [event, place, start] per entry. No reminders, because it holds everything. */
+/** A calendar to subscribe to: [event, place, start, repeat rule or ''] per entry. No reminders, because it holds everything. */
 export function feed(name, rows, data) {
   const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Spontaneous St.//EN', 'CALSCALE:GREGORIAN', `X-WR-CALNAME:${esc(name)}`, 'X-WR-TIMEZONE:Asia/Jerusalem', 'REFRESH-INTERVAL;VALUE=DURATION:PT12H', 'X-PUBLISHED-TTL:PT12H'];
-  for (const [e, p, s] of rows) L.push(...entry(e, p, s, (e.status ? 'Check first: ' : '') + e.title, utc(e.added + 'T12:00'), data), 'TRANSP:TRANSPARENT', 'END:VEVENT');
+  for (const [e, p, s, rule] of rows) L.push(...entry(e, p, s, (e.status ? 'Check first: ' : '') + e.title, utc(e.added + 'T12:00'), data), ...(rule ? ['RRULE:' + rule] : []), 'TRANSP:TRANSPARENT', 'END:VEVENT');
   return [...L, 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
 }
 export function downloadIcs(e, place, starts, data) {

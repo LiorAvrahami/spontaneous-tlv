@@ -40,3 +40,19 @@ export function hundred(counts) {
 /** Two yes/no properties: [both, only the first, only the second, neither] -> link strength and its size in standard errors. */
 export function link([a, b, c, d]) { const q = (a + b) * (c + d) * (a + c) * (b + d); if (!q) return null; const r = (a * d - b * c) / Math.sqrt(q); return { r, z: r * Math.sqrt(a + b + c + d), first: pc(a, a + b), second: pc(c, c + d) }; }
 export const pairAt = (n, i, j) => { if (i > j) [i, j] = [j, i]; return i * n - i * (i + 1) / 2 + (j - i - 1); };
+
+/* ---------- one estimate per event ----------
+   An event's crowd is usually like its page's crowd, sometimes very different, and its own post says which. tools/model.py learned from
+   the counted posts how large that difference tends to be. A post with few likes therefore moves the estimate a little, a post with many decides it. */
+const X = Array.from({ length: 181 }, (_, i) => -4.5 + i / 20), SHARE = X.map(v => 1 / (1 + Math.exp(-v))), memo = new Map();
+const likely = (f, m) => { const l = SHARE.map(p => f * Math.log(p) + m * Math.log(1 - p)), top = Math.max(...l); return l.map(v => Math.exp(v - top)); };
+/** {m, f, se}: men and women in percent and the standard error in points, or null when neither the page nor the post was counted. */
+export function estimate(e, C) {
+  const page = C.pages[e.account], post = C.posts[e.post], M = C.model; if (!M || !page && !(post && post.m + post.f)) return null;
+  const id = `${page ? e.account : ''}|${post ? e.post : ''}`; if (memo.has(id)) return memo.get(id);
+  const L = page ? likely(page.f, page.m) : null, P = X.map((v, i) => Math.exp(-(((v - M.mu) / M.s) ** 2) / 2) * (L ? L[i] : 1));
+  let W = X.map(v => P.reduce((s, p, j) => p < 1e-9 ? s : s + p * (1 + ((v - X[j] - M.shift) / M.tau) ** 2 / M.nu) ** (-(M.nu + 1) / 2), 0));
+  if (post) { const K = likely(post.f, post.m); W = W.map((w, i) => w * K[i]); }
+  const sum = W.reduce((a, b) => a + b, 0), f = W.reduce((s, w, i) => s + w * SHARE[i], 0) / sum, sd = Math.sqrt(W.reduce((s, w, i) => s + w * (SHARE[i] - f) ** 2, 0) / sum);
+  const r = { m: 100 * (1 - f), f: 100 * f, se: 100 * sd }; memo.set(id, r); return r;
+}

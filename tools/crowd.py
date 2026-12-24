@@ -101,6 +101,6 @@ def main(src):
             if k in pages:
                 L = {q[0]: q for q in pages[k].pop('near', []) if q[0] not in near} | {q: w for q, w in v.items() if q in pages}
                 if L: pages[k]['near'] = sorted(L.values(), key=lambda q: -q[3])
-    text = json.dumps({'yes': [k for k, _ in YES], 'kinds': KIND, 'all': together(list(pages.values())), 'pages': pages, 'posts': posts}, ensure_ascii=False, separators=(',', ':')).replace('},"', '},\n"')
+    text = json.dumps({'yes': [k for k, _ in YES], 'kinds': KIND, 'all': together(list(pages.values())), 'model': old.get('model'), 'pages': pages, 'posts': posts}, ensure_ascii=False, separators=(',', ':')).replace('},"', '},\n"')
     out.write_text(text + '\n'); print(f"{len(new)} pages read, {len(pages)} pages and {len(posts)} posts in all, {sum(p['n'] for p in pages.values())} photos, {len(text) // 1024} KB")
 if __name__ == '__main__': main(sys.argv[1])

@@ -2,7 +2,7 @@ import { icon } from './icons.js';
 import { TAG } from './tags.js';
 import { timeOf, dayOf, longDate, shortDate, DAY, weekday, endOf } from './time.js';
 import { saved } from './store.js';
-import { METRIC, standsOut } from './crowd.js';
+import { METRIC, standsOut, estimate } from './crowd.js';
 import { priceText, linksOf } from './facts.js';
 
 export const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -20,12 +20,18 @@ export function mfBar(s, label, right = '') {
   return `<div class="mf" role="img" aria-label="${esc(text)}"><div class="lab"><b>${esc(label)}</b><span>${right}</span></div>
     <div class="mfbar" style="--m:${m.toFixed(1)}%;--e:${e.toFixed(1)}%"><span class="m">${icon('mars')}${men}</span><span class="track"><span class="err"></span></span><span class="w">${100 - men}${icon('venus')}</span></div></div>`;
 }
+const pm = s => `<abbr title="Likely error (one standard error)">±${Math.max(1, Math.round(s.se))}</abbr>`;
+const likes = p => p.likes == null ? `${p.n}+ likes` : `${p.likes} ${p.likes === 1 ? 'like' : 'likes'}`;
+/** The one estimate of an event's crowd, worked out from its post and its page together. */
 export function crowdHtml(e, C) {
-  const post = e.post && C.posts[e.post], page = e.account && C.pages[e.account];
-  if (!post && !page) return `<p class="nocrowd">${e.account ? 'Crowd not counted yet' : 'No Instagram page'}</p>`;
-  const pm = s => `<abbr title="Likely error (one standard error). The fewer the people, the bigger it is.">±${Math.max(1, Math.round(s.se))}</abbr>`;
-  const likes = post ? (post.likes == null ? `${post.n}+ likes` : `${post.likes} ${post.likes === 1 ? 'like' : 'likes'}`) : '';
-  return (post ? mfBar(post, 'This post', `${likes} ${post.m + post.f ? pm(post) : ''}`) || `<p class="nocrowd">This post: ${likes}, nobody recognisable yet.</p>` : '') + (page ? mfBar(page, 'The page', pm(page)) + facts(page) : '');
+  const s = estimate(e, C), post = C.posts[e.post], page = C.pages[e.account];
+  if (!s) return `<p class="nocrowd">${e.account ? 'Crowd not counted yet' : 'No Instagram page'}</p>`;
+  return mfBar(s, 'Likely crowd', `${post ? likes(post) + ' ' : ''}${pm(s)}`) + (page ? facts(page) : '');
+}
+/** What was really counted, behind that estimate. */
+function countedHtml(e, C) {
+  const post = C.posts[e.post], page = C.pages[e.account]; if (!post && !page) return '';
+  return `<div><h4>Counted likes</h4><div class="crowd">${post ? mfBar(post, 'This post', `${likes(post)} ${pm(post)}`) || `<p class="nocrowd">This post: ${likes(post)}, nobody recognisable yet.</p>` : ''}${page ? mfBar(page, 'The page', pm(page)) : ''}</div></div>`;
 }
 /** Age and the one thing that stands out most, in a line of words. */
 const facts = s => { const out = standsOut(s, 3).filter(o => o.m.id !== 'age').slice(0, 1); return `<p class="facts">${s.age ? `<span>${icon('cake')}about ${Math.round(s.age.mean)}</span>` : ''}${out.map(o => `<span>${icon(o.m.icon)}${o.t}</span>`).join('')}<button data-act="crowd">Meet this crowd</button></p>`; };
@@ -45,10 +51,12 @@ export function card(e, at, ctx) {
     <div class="body">
       <h3><button data-act="open" aria-expanded="false">${titled(e.title)}</button>${isNew(e) ? '<span class="mark">New</span>' : ''}</h3>
       <p class="meta"><span>${icon('map-pin')}${esc(p.name)}</span><span>${icon(TAG[e.price.kind].icon)}${esc(priceText(e.price))}${e.price.note && e.price.note.length < 62 ? ` <small>${esc(e.price.note)}</small>` : ''}</span>${e.size ? `<span>${icon('users')}${sizeText(e.size)}</span>` : ''}${e.kind === 'dropin' && when ? `<span>${icon('repeat')}${esc(when)}</span>` : ''}${e.kind === 'course' ? `<span class="mini">${icon('calendar-range')}${e.meetings} meetings</span>` : ''}${e.status ? `<span class="mini warn">${icon('triangle-alert')}Check first</span>` : ''}</p>
+      ${ctx.trip ? ctx.trip(e, at) : ''}
       <p class="what">${esc(e.what)}</p>
       ${e.kind === 'course' ? `<p class="course">${icon('calendar-range')}<span><b>You sign up for ${e.meetings} meetings.</b> ${esc(e.schedule || '')}</span></p>` : ''}
       ${e.kind === 'once' && when ? `<p class="course">${icon('calendar-days')}<span>${esc(when)}</span></p>` : ''}
       ${e.status ? `<p class="check">${icon('triangle-alert')}<span><b>Check first.</b> ${esc(e.notes || '')}</span></p>` : ''}
+      ${ctx.fit ? ctx.fit(e, at) : ''}
       <div class="tagline">${shown.map(t => chip(t, tags)).join('')}</div>
     </div>
     <div class="side"><div class="crowd">${crowdHtml(e, crowd)}</div>
@@ -79,6 +87,7 @@ export function details(e, ctx) {
     <div><h4>Links</h4><div class="links">
       ${p.lat ? `<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q}">${icon('navigation')}Directions</a>` : ''}
       ${linksOf(e, ctx.pages).filter(l => !['instagram', 'tickets'].includes(l.k)).map(l => `<a class="btn" target="_blank" rel="noopener" href="${esc(l.url)}">${icon(l.icon)}${esc(l.name)}</a>`).join('')}
-      <button class="btn" data-act="hide">${icon('eye-off')}Hide this event</button></div></div></div>`;
+      ${ctx.was?.(e) ? `<button class="btn" data-act="was">${icon('thumbs-up')}I was there</button>` : ''}
+      <button class="btn" data-act="hide">${icon('eye-off')}Hide this event</button></div></div>${countedHtml(e, ctx.crowd)}</div>`;
 }
 export const dayHead = d => ({ en: `${DAY[weekday(d)]}`, date: shortDate(d), long: longDate(d) });

@@ -5,7 +5,7 @@ Everything the crowd research turned up on 24 December 2026, useful in practice 
 ## About the crowds
 
 - **Women are the majority almost everywhere.** 63% overall. On 32 of 39 pages there are more women than men, and no page clearly has more men. The extremes are Opshop's second-hand fair (90% women) and AMAMA Jazz Room (56% men).
-- **An event's own post can have a very different crowd.** Half of 19 event posts are within 6 points of their page's share of women. Four are 17 to 39 points away, all toward women: Yuka Monsters as a page is 51% women, its makers' fair 90% and its comics talk 71%; the Martef 56%, its Rihanna record club 75%; Pluto 63%, its Legally Blonde night 80%.
+- **An event is not its page.** Its own post has about 4 points more women than the page. Beyond that, half of the events lie within 5 points of their page and two out of three within 9, but some are very different. Yuka Monsters as a page is 51% women, its makers' fair 90% and its comics talk 71%; the Martef is 56%, its Rihanna record club 75%. In the other direction, Matmon is 68% women, but only 4 of the 20 people we could tell on its punk night's post. For age the page is enough: events differ from it by less than a year. (50 posts, 24 December)
 - **The women look younger than the men.** 37% of women look under 30, against 12% of men. A second reader also finds women younger, but by 1.4 years instead of 3.6.
 - **Women smile more in their photos** (32% against 23%), and so do people over 30 (33% against 22%). So pages with an older crowd smile more (r = 0.54 ± 0.11 over 39 pages).
 - **People who play or perform in their photo are mostly men.** 7% of men and 1% of women. They rarely look under 30 (8% against 29%) and rarely smile (14% against 28%).

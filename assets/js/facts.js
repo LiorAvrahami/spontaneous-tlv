@@ -1,4 +1,5 @@
 // Plain facts about an event, as text. Used by the page and by tools/feed.mjs, so nothing here may need a browser.
+import { estimate } from './crowd.js';
 export const APP = 'https://lioravrahami.github.io/spontaneous-tlv/';
 
 export function priceText(p) {
@@ -21,11 +22,12 @@ export function linksOf(e, pages = {}) {
   return out;
 }
 
-/** The crowd numbers in the same three lines as in Lior's own calendar. */
+/** The estimate for this event, then the counts behind it in the same three lines as in Lior's own calendar. */
 export function statLines(e, crowd) {
   const post = e.post && crowd?.posts[e.post], page = e.account && crowd?.pages[e.account], day = d => `${d.slice(8, 10)}.${d.slice(5, 7)}.${d.slice(2, 4)}`;
   const mf = s => { const m = Math.round(100 * s.m / (s.m + s.f)); return `${m}:${100 - m} ±${Math.max(1, Math.round(s.se))}`; };
-  return [post && `Likes: ${post.likes ?? `${post.n}+`}`, post && post.m + post.f > 0 && `Post M:F ${mf(post)}`, page && `Page M:F ${mf(page)} (@${e.account}, ${day(page.date)})`].filter(Boolean);
+  const likely = crowd && estimate(e, crowd);
+  return [likely && `Likely M:F ${mf(likely)}`, post && `Likes: ${post.likes ?? `${post.n}+`}`, post && post.m + post.f > 0 && `Post M:F ${mf(post)}`, page && `Page M:F ${mf(page)} (@${e.account}, ${day(page.date)})`].filter(Boolean);
 }
 
 /** The text inside a calendar entry: the event, all its links, and the crowd numbers at the bottom. */
