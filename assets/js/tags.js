@@ -22,7 +22,7 @@ export const GROUPS = [
   { id: 'when', name: 'Time', tags: [
     ['weekend', 'Friday and Saturday', 'calendar-days'], ['early', 'Starts before 20:00', 'sunrise'], ['late', 'Starts after 22:00', 'moon-star']] },
   { id: 'area', name: 'Where', tags: [
-    ['near', 'Under 2.5 km from HaShalom', 'train-front'], ['telaviv', 'Tel Aviv', 'map-pin'], ['jaffa', 'Jaffa', 'map-pin'], ['givatayim', 'Givatayim', 'map-pin'], ['ramatgan', 'Ramat Gan', 'map-pin'], ['gushdan', 'Elsewhere in Gush Dan', 'map-pin']] },
+    ['center', 'Tel Aviv centre', 'map-pin'], ['south', 'Tel Aviv south', 'map-pin'], ['north', 'Tel Aviv north', 'map-pin'], ['jaffa', 'Jaffa', 'map-pin'], ['givatayim', 'Givatayim', 'map-pin'], ['ramatgan', 'Ramat Gan', 'map-pin'], ['gushdan', 'Rest of Gush Dan', 'map-pin']] },
   { id: 'lang', name: 'Language', tags: [['english', 'Works in English', 'globe']] },
 ];
 export const TAG = {};

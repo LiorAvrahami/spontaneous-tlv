@@ -133,7 +133,8 @@ main:focus{outline:none}
 .mark{display:inline-block;font:700 14px/1 var(--text);background:#F2C230;color:#1B1F23;padding:3px 7px 4px;border-radius:3px;margin-inline-start:8px;vertical-align:5px}
 .meta{display:flex;flex-wrap:wrap;gap:3px 18px;margin:7px 0 8px;font-weight:600;font-size:16px}
 .meta span{display:inline-flex;gap:6px;align-items:baseline}
-.meta .i{color:var(--ink2);align-self:center}
+.meta .i{color:var(--ink2);align-self:center}.meta small{font-size:.92em;font-weight:400;color:var(--ink2)}
+.short .slab:not(.full) .meta small{display:none}
 .what{max-width:68ch;text-wrap:pretty}
 .course,.check{display:flex;gap:9px;align-items:flex-start;margin-top:9px;padding:7px 11px 8px 9px;border-radius:4px;font-size:16px;max-width:68ch}
 .course .i,.check .i{margin-top:.18em}

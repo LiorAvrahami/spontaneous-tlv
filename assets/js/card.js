@@ -9,7 +9,7 @@ export function priceText(p) {
   if (p.kind === 'free') return 'Free';
   const range = p.min == null ? '' : p.max && p.max !== p.min ? `${p.min} to ${p.max} NIS` : `${p.min} NIS`;
   if (p.kind === 'donation') return range ? `${range}, you choose` : 'Pay what you like';
-  return range || 'Paid, price not listed';
+  return range || 'Price not listed';
 }
 const sizeText = s => s ? `${s[0]} to ${s[1]} people` : '';
 const curb = e => e.status ? 'stop' : e.price.kind;
@@ -26,7 +26,7 @@ export function crowdHtml(e, C) {
   const post = e.post && C.posts[e.post], page = e.account && C.pages[e.account];
   if (!post && !page) return `<p class="nocrowd">${e.account ? 'The crowd on this page has not been counted yet.' : 'No Instagram page, so no crowd numbers.'}</p>`;
   const pm = s => `<abbr title="One standard error from the sample size">±${s.se < 1 ? '<1' : Math.round(s.se)}</abbr>`;
-  const likes = post ? (post.likes == null ? 'likes hidden' : `${post.likes} ${post.likes === 1 ? 'like' : 'likes'}`) : '';
+  const likes = post ? (post.likes == null ? `${post.n}+ likes` : `${post.likes} ${post.likes === 1 ? 'like' : 'likes'}`) : '';
   return (post ? mfBar(post, 'This post', `${likes} ${post.m + post.f ? pm(post) : ''}`) || `<p class="nocrowd">This post: ${likes}, nobody recognisable yet.</p>` : '') + (page ? mfBar(page, 'The page', pm(page)) : '');
 }
 
@@ -44,7 +44,7 @@ export function card(e, at, ctx) {
   <div class="cell"><article class="slab" id="e-${e.id}">
     <div class="body">
       <h3><button data-act="open" aria-expanded="false">${esc(e.title)}</button>${isNew(e) ? '<span class="mark">New</span>' : ''}</h3>
-      <p class="meta"><span>${icon('map-pin')}${esc(p.name)}</span><span>${icon(TAG[e.price.kind].icon)}${esc(priceText(e.price))}</span>${e.size ? `<span>${icon('users')}${sizeText(e.size)}</span>` : ''}${e.kind === 'dropin' && when ? `<span>${icon('repeat')}${esc(when)}</span>` : ''}</p>
+      <p class="meta"><span>${icon('map-pin')}${esc(p.name)}</span><span>${icon(TAG[e.price.kind].icon)}${esc(priceText(e.price))}${e.price.note && e.price.note.length < 62 ? ` <small>${esc(e.price.note)}</small>` : ''}</span>${e.size ? `<span>${icon('users')}${sizeText(e.size)}</span>` : ''}${e.kind === 'dropin' && when ? `<span>${icon('repeat')}${esc(when)}</span>` : ''}</p>
       <p class="what">${esc(e.what)}</p>
       ${e.kind === 'course' ? `<p class="course">${icon('calendar-range')}<span><b>You sign up for ${e.meetings} meetings.</b> ${esc(e.schedule || '')}</span></p>` : ''}
       ${e.kind === 'once' && when ? `<p class="course">${icon('calendar-days')}<span>${esc(when)}</span></p>` : ''}
@@ -71,7 +71,7 @@ export function details(e, ctx) {
     e.size && ['Group size', `${sizeText(e.size)} (estimate). ${e.sizeWhy || ''}`],
     e.faith && ['Congregation', e.faith],
     ['Where', [p.address, p.city].filter(Boolean).join(', ') || p.name],
-    e.lang?.length && ['Language', e.lang.map(l => ({ he: 'Hebrew', en: 'English', ar: 'Arabic', ru: 'Russian', es: 'Spanish', fr: 'French' }[l] || l)).join(', ')],
+    e.lang?.length && ['Language', e.lang.map(l => ({ he: 'Hebrew', en: 'English', ar: 'Arabic', ru: 'Russian', es: 'Spanish', fr: 'French', uk: 'Ukrainian' }[l] || l)).join(', ')],
     next.length > 1 && ['Next dates', next.map(d => `${DAY[weekday(d)].slice(0, 3)} ${shortDate(d)}`).join(', ')],
   ].filter(Boolean);
   return `<div class="more"><div><dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl></div>
