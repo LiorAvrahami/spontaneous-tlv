@@ -2632,10 +2632,10 @@ SUMMARY:Readers' club: a short story by Chekhov
 LOCATION:Beit Rishonim\, Studio 24\, Gordon 24\, Givatayim
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-readers-clu
  b-a-short-story-by-chekhov
-DESCRIPTION:A Friday morning with a librarian about "He and She".\n\nPrice
-  not listed\n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayi
- m_events/297310\nIn the app: https://lioravrahami.github.io/spontaneous-t
- lv/?e=rishonim-readers-club-a-short-story-by-chekhov
+DESCRIPTION:A Friday morning with a librarian about "He and She".\n\nFree\
+ n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayim_events/297
+ 310\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=rishon
+ im-readers-club-a-short-story-by-chekhov
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2769,6 +2769,22 @@ DESCRIPTION:Dark synth-pop halfway between a concert and a performance pie
  2/\nWebsite: https://hameretz2.org/\nIn the app: https://lioravrahami.git
  hub.io/spontaneous-tlv/?e=meretz-david-lerner\n\nLikely M:F 41:59 ±11\nP
  age M:F 45:55 ±4 (@hameretz2\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yadlabanim-telemann-s-fantasias-on-a-saturday-morning-202701161100@spo
+ ntaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T100000Z
+SUMMARY:Telemann's fantasias on a Saturday morning
+LOCATION:Beit Yad LaBanim\, Gordon 26\, Givatayim
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=yadlabanim-telemann-
+ s-fantasias-on-a-saturday-morning
+DESCRIPTION:Chamber music in a small house.\n\n50 to 70 NIS. 50 for reside
+ nts\n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayim_events
+ /289155\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ya
+ dlabanim-telemann-s-fantasias-on-a-saturday-morning
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3491,6 +3507,23 @@ DESCRIPTION:The singer of a band that fills big halls sings its songs almo
  ravrahami.github.io/spontaneous-tlv/?e=amama-amir-atias-of-beit-habubot-a
  coustic\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 2
  4.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yadlabanim-beethoven-s-sonatas-for-piano-and-cello-202702201100@sponta
+ neous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270220T090000Z
+DTEND:20270220T100000Z
+SUMMARY:Beethoven's sonatas for piano and cello
+LOCATION:Beit Yad LaBanim\, Gordon 26\, Givatayim
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=yadlabanim-beethoven
+ -s-sonatas-for-piano-and-cello
+DESCRIPTION:Another Saturday morning of chamber music in a small house.\n\
+ n50 to 70 NIS. 50 for residents\n\nSign-up form: https://events.kehilatay
+ im.org.il/Kehilatayim_events/289156\nIn the app: https://lioravrahami.git
+ hub.io/spontaneous-tlv/?e=yadlabanim-beethoven-s-sonatas-for-piano-and-ce
+ llo
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

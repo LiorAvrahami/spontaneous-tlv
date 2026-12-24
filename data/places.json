@@ -155,7 +155,7 @@
 "givgallery":{"name": "Givatayim Municipal Gallery", "address": "HaShomer 7", "city": "Givatayim", "area": "givatayim", "lat": 32.0799, "lon": 34.8088},
 "shazar":{"name": "Shazar community centre", "address": "Yavne'eli 30", "city": "Givatayim", "area": "givatayim", "lat": 32.0621, "lon": 34.817},
 "ravnitski":{"name": "Ravnitski", "address": "Ravnitski 7", "city": "Tel Aviv", "area": "south", "lat": 32.0571, "lon": 34.7672},
-"maslavita":{"name": "HaAchim MiSlavita Street", "address": "HaAchim MiSlavita, by Montefiore", "city": "Tel Aviv", "area": "south", "lat": null, "lon": null},
+"maslavita":{"name": "HaAchim MiSlavita Street", "address": "HaAchim MiSlavita, by Montefiore", "city": "Tel Aviv", "area": "south", "lat": 32.06764, "lon": 34.79068},
 "greenramat":{"name": "Green Ramat Aviv community centre", "address": "Kfar Yona 12", "city": "Tel Aviv", "area": "north", "lat": 32.1092, "lon": 34.8004},
 "onetower":{"name": "ONE Tower", "address": "Abba Hillel 21", "city": "Ramat Gan", "area": "ramatgan", "lat": 32.0864, "lon": 34.8046},
 "wallenberg":{"name": "Wallenberg 32 community centre", "address": "Raoul Wallenberg 32", "city": "Tel Aviv", "area": "north", "lat": 32.1134, "lon": 34.8398},
@@ -184,7 +184,7 @@
 "florentin24":{"name": "Florentin 24", "address": "Florentin 24", "city": "Tel Aviv", "area": "south", "lat": 32.0561, "lon": 34.7693},
 "jaffahotel":{"name": "The Jaffa Hotel, the chapel", "address": "Louis Pasteur 2", "city": "Tel Aviv", "area": "jaffa", "lat": 32.0525, "lon": 34.753},
 "tamuseum":{"name": "Tel Aviv Museum of Art", "address": "Shaul HaMelech 27", "city": "Tel Aviv", "area": "center", "lat": 32.0772, "lon": 34.7861},
-"citymuseum":{"name": "Tel Aviv City Museum", "address": "Bialik 27", "city": "Tel Aviv", "area": "center", "lat": 32.0722, "lon": 34.7705},
+"citymuseum":{"name": "Tel Aviv City Museum", "address": "Bialik 27", "city": "Tel Aviv", "area": "center", "lat": 32.0734, "lon": 34.77099},
 "camel":{"name": "Camel Comedy Club", "address": "Allenby 128", "city": "Tel Aviv", "area": "south", "lat": 32.0623, "lon": 34.7732},
 "acropolis":{"name": "New Acropolis House", "address": "Salomon 7", "city": "Tel Aviv", "area": "south", "lat": 32.0615, "lon": 34.7799},
 "kochavlib":{"name": "Kochav HaTzafon library", "address": "Abba Kovner 16", "city": "Tel Aviv", "area": "north", "lat": 32.1015, "lon": 34.7863},
@@ -200,7 +200,6 @@
 "davai":{"name": "Davai studio", "address": "Francoise 12", "city": "Tel Aviv", "area": "south", "lat": 32.0556, "lon": 34.7636},
 "rgpride":{"name": "Ramat Gan LGBTQ centre, Park David", "address": "Marom Naveh", "city": "Ramat Gan", "area": "ramatgan", "lat": 32.0717, "lon": 34.8311},
 "theplace":{"name": "The Place", "address": "Kibbutz Galuyot 52", "city": "Tel Aviv", "area": "south", "lat": 32.0513, "lon": 34.7698},
-"secondaliya":{"name": "Second Aliyah Park", "address": "Second Aliyah Park", "city": "Givatayim", "area": "givatayim", "lat": 32.0698, "lon": 34.8148},
 "kalei":{"name": "Kalei High School", "address": "Aharon Goldstein 12", "city": "Givatayim", "area": "givatayim", "lat": 32.0783, "lon": 34.8094},
 "gantower":{"name": "Migdal HaGan", "address": "Haruzim Street", "city": "Ramat Gan", "area": "ramatgan", "lat": 32.093, "lon": 34.8022},
 "beitezrach":{"name": "Beit HaEzrach", "address": "Bialik Street", "city": "Ramat Gan", "area": "ramatgan", "lat": 32.0832, "lon": 34.8147},
@@ -227,5 +226,8 @@
 "beitbialik":{"name": "Bialik House", "address": "Bialik 22", "city": "Tel Aviv", "area": "center", "lat": 32.073, "lon": 34.7709},
 "yitzhaksade":{"name": "Yitzhak Sadeh Street, by Montefiore", "address": "Yitzhak Sadeh", "city": "Tel Aviv", "area": "center", "lat": 32.0656, "lon": 34.7854},
 "arlozorov97":{"name": "The community country club", "address": "Arlozorov 97", "city": "Tel Aviv", "area": "north", "lat": 32.0851, "lon": 34.7855},
-"hiriya":{"name": "Hiriya Recycling Park", "address": "Ariel Sharon Park", "city": "Tel Aviv", "area": "gushdan", "lat": 32.0264, "lon": 34.8258}
+"hiriya":{"name": "Hiriya Recycling Park", "address": "Ariel Sharon Park", "city": "Tel Aviv", "area": "gushdan", "lat": 32.0264, "lon": 34.8258},
+"sdeboker":{"name": "Sde Boker community centre", "address": "Sde Boker 10", "city": "Givatayim", "area": "givatayim", "lat": 32.07025, "lon": 34.80894},
+"yadlabanim":{"name": "Beit Yad LaBanim", "address": "Gordon 26", "city": "Givatayim", "area": "givatayim", "lat": 32.07683, "lon": 34.81024},
+"schneiderman":{"name": "Beit Schneiderman", "address": "Ahdut HaAvoda 10", "city": "Givatayim", "area": "givatayim", "lat": 32.07656, "lon": 34.80456}
 }

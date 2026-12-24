@@ -3621,10 +3621,26 @@ SUMMARY:Pride book club in Givatayim
 LOCATION:Beit Rishonim\, Studio 24\, Gordon 24\, Givatayim
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-pride-book-
  club-in-givatayim
-DESCRIPTION:Queer literature and people to read it with.\n\nPrice not list
- ed\n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayim_events/
- 293903\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ris
- honim-pride-book-club-in-givatayim
+DESCRIPTION:Queer literature and people to read it with.\n\n20 NIS\n\nSign
+ -up form: https://events.kehilatayim.org.il/Kehilatayim_events/293903\nIn
+  the app: https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-prid
+ e-book-club-in-givatayim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sdeboker-nia-on-tuesdays-in-givatayim-202612291930@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261229T173000Z
+DTEND:20261229T183000Z
+SUMMARY:Nia on Tuesdays in Givatayim
+LOCATION:Sde Boker community centre\, Sde Boker 10\, Givatayim
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=sdeboker-nia-on-tues
+ days-in-givatayim
+DESCRIPTION:Dance\, martial arts and breathing in one free hour.\n\n60 NIS
+ \n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayim_events/29
+ 2715\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=sdebo
+ ker-nia-on-tuesdays-in-givatayim
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3741,6 +3757,21 @@ DESCRIPTION:A mixed evening with Lilach Dvilanski.\n\n30 NIS\n\nSource: ht
  s://lioravrahami.github.io/spontaneous-tlv/?e=ramoncc-tuesday-folk-dancin
  g-at-ramon
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rishonim-alon-eder-acoustic-202612292000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261229T180000Z
+DTEND:20261229T193000Z
+SUMMARY:Alon Eder\, acoustic
+LOCATION:Beit Rishonim\, Studio 24\, Gordon 24\, Givatayim
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-alon-eder-a
+ coustic
+DESCRIPTION:A pop songwriter alone with a guitar in a small cinema.\n\n60 
+ NIS\n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayim_events
+ /289319\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ri
+ shonim-alon-eder-acoustic
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4174,10 +4205,10 @@ SUMMARY:Wednesday folk dancing in Givatayim
 LOCATION:Shazar community centre\, Yavne'eli 30\, Givatayim
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=shazar-wednesday-fol
  k-dancing-in-givatayim
-DESCRIPTION:From the very first step\, partner dances included.\n\nPrice n
- ot listed\n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayim_
- events/291883\nIn the app: https://lioravrahami.github.io/spontaneous-tlv
- /?e=shazar-wednesday-folk-dancing-in-givatayim
+DESCRIPTION:From the very first step\, partner dances included.\n\n40 NIS\
+ n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayim_events/291
+ 883\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=shazar
+ -wednesday-folk-dancing-in-givatayim
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4583,6 +4614,21 @@ DESCRIPTION:You sit together and listen to a whole record\, Plastic Ono Ba
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rishonim-book-launch-wildflower-202612302000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261230T180000Z
+DTEND:20261230T193000Z
+SUMMARY:Book launch: Wildflower
+LOCATION:Beit Rishonim\, Studio 24\, Gordon 24\, Givatayim
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-book-launch
+ -wildflower
+DESCRIPTION:Naomi Laor tells her own life\, candidly.\n\nFree\n\nSign-up f
+ orm: https://events.kehilatayim.org.il/Kehilatayim_events/292292\nIn the 
+ app: https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-book-laun
+ ch-wildflower
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tamuseum-radio-play-a-spy-story-with-live-sound-effects-202612302000@s
  pontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -4674,13 +4720,13 @@ DTSTAMP:20261224T100000Z
 DTSTART:20261230T183000Z
 DTEND:20261230T193000Z
 SUMMARY:Baroque Givatayim: a small choir sings Carissimi
-LOCATION:Beit Rishonim\, Studio 24\, Gordon 24\, Givatayim
+LOCATION:Beit Yad LaBanim\, Gordon 26\, Givatayim
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-baroque-giv
  atayim-a-small-choir-sings-carissimi
-DESCRIPTION:The Accord choir and soloists in a neighbourhood hall.\n\nPric
- e not listed\n\nSign-up form: https://events.kehilatayim.org.il/Kehilatay
- im_events/296910\nIn the app: https://lioravrahami.github.io/spontaneous-
- tlv/?e=rishonim-baroque-givatayim-a-small-choir-sings-carissimi
+DESCRIPTION:The Accord choir and soloists in a neighbourhood hall.\n\n40 N
+ IS\n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayim_events/
+ 296910\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ris
+ honim-baroque-givatayim-a-small-choir-sings-carissimi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4927,11 +4973,11 @@ SUMMARY:Look through a telescope in Givatayim
 LOCATION:Givatayim Observatory\, HaAliya HaShniya Garden\, Givatayim
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=observatory-thursday
 DESCRIPTION:A short talk\, a planetarium and then the big telescopes: moon
- \, planets and\, on a good night\, a nebula.\n\nPrice not listed. Price o
- n their ticket page\n\nBook ahead. The dome has stairs only. Clouds cance
- l the telescopes\, not the visit.\n\nTickets: https://www.astronomy.org.i
- l/general-6\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?
- e=observatory-thursday
+ \, planets and\, on a good night\, a nebula.\n\n30 to 40 NIS. 30 for resi
+ dents\n\nBook ahead. The dome has stairs only. Clouds cancel the telescop
+ es\, not the visit.\n\nTickets: https://www.astronomy.org.il/general-6\nI
+ n the app: https://lioravrahami.github.io/spontaneous-tlv/?e=observatory-
+ thursday
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -6286,13 +6332,13 @@ DTSTAMP:20261224T100000Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:Make a set of clay mezze bowls
-LOCATION:Second Aliyah Park\, Second Aliyah Park\, Givatayim
+LOCATION:Beit Schneiderman\, Ahdut HaAvoda 10\, Givatayim
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=secondaliya-make-a-s
  et-of-clay-mezze-bowls
-DESCRIPTION:Slabs\, pinching and glaze: bowls that belong together.\n\nPri
- ce not listed\n\nSign-up form: https://events.kehilatayim.org.il/Kehilata
- yim_events/298169\nIn the app: https://lioravrahami.github.io/spontaneous
- -tlv/?e=secondaliya-make-a-set-of-clay-mezze-bowls
+DESCRIPTION:Slabs\, pinching and glaze: bowls that belong together.\n\n120
+  to 150 NIS. 120 for residents\n\nSign-up form: https://events.kehilatayi
+ m.org.il/Kehilatayim_events/298169\nIn the app: https://lioravrahami.gith
+ ub.io/spontaneous-tlv/?e=secondaliya-make-a-set-of-clay-mezze-bowls
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7381,6 +7427,22 @@ DESCRIPTION:A night of loud young bands with a mosh pit.\n\n50 to 70 NIS.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rishonim-who-is-afraid-of-artificial-intelligence-202701072000@spontan
+ eous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270107T180000Z
+DTEND:20270107T193000Z
+SUMMARY:Who is afraid of artificial intelligence?
+LOCATION:Beit Rishonim\, Studio 24\, Gordon 24\, Givatayim
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-who-is-afra
+ id-of-artificial-intelligence
+DESCRIPTION:A free evening talk in the community centre.\n\nFree\n\nSign-u
+ p form: https://events.kehilatayim.org.il/Kehilatayim_events/297294\nIn t
+ he app: https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-who-is
+ -afraid-of-artificial-intelligence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:taiber-a-men-s-evening-over-beer-and-pizza-202701072000@spontaneous-tl
  v
 DTSTAMP:20261224T100000Z
@@ -8305,6 +8367,23 @@ DESCRIPTION:A drummer from Tel Aviv who studies in New York brings his jaz
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:acropolis-nei-kung-inner-strength-in-movement-202701111745@spontaneous
+ -tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270111T154500Z
+DTEND:20270111T174500Z
+SUMMARY:Nei Kung: inner strength in movement
+LOCATION:New Acropolis House\, Salomon 7\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=acropolis-nei-kung-i
+ nner-strength-in-movement
+DESCRIPTION:A martial art that sees life as a work of art: body\, breath a
+ nd attention. At the volunteer school New Acropolis.\n\nPrice not listed\
+ n\nSource: https://www.newacropolis.org.il/event-details/nyy-qwng-kwh-pny
+ my-btnwh-2027-01-11-17-45\nIn the app: https://lioravrahami.github.io/spo
+ ntaneous-tlv/?e=acropolis-nei-kung-inner-strength-in-movement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lauter-the-lauter-parliament-one-table-israeli-spirits-stori-202701111
  900@spontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -9069,10 +9148,10 @@ SUMMARY:Readers' club: a short story by Chekhov
 LOCATION:Beit Rishonim\, Studio 24\, Gordon 24\, Givatayim
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-readers-clu
  b-a-short-story-by-chekhov
-DESCRIPTION:A Friday morning with a librarian about "He and She".\n\nPrice
-  not listed\n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayi
- m_events/297310\nIn the app: https://lioravrahami.github.io/spontaneous-t
- lv/?e=rishonim-readers-club-a-short-story-by-chekhov
+DESCRIPTION:A Friday morning with a librarian about "He and She".\n\nFree\
+ n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayim_events/297
+ 310\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=rishon
+ im-readers-club-a-short-story-by-chekhov
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9206,6 +9285,22 @@ DESCRIPTION:Dark synth-pop halfway between a concert and a performance pie
  2/\nWebsite: https://hameretz2.org/\nIn the app: https://lioravrahami.git
  hub.io/spontaneous-tlv/?e=meretz-david-lerner\n\nLikely M:F 41:59 ±11\nP
  age M:F 45:55 ±4 (@hameretz2\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yadlabanim-telemann-s-fantasias-on-a-saturday-morning-202701161100@spo
+ ntaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T100000Z
+SUMMARY:Telemann's fantasias on a Saturday morning
+LOCATION:Beit Yad LaBanim\, Gordon 26\, Givatayim
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=yadlabanim-telemann-
+ s-fantasias-on-a-saturday-morning
+DESCRIPTION:Chamber music in a small house.\n\n50 to 70 NIS. 50 for reside
+ nts\n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayim_events
+ /289155\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ya
+ dlabanim-telemann-s-fantasias-on-a-saturday-morning
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9919,10 +10014,10 @@ LOCATION:Beit Rishonim\, Studio 24\, Gordon 24\, Givatayim
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-drinking-gr
  ass-a-cocktail-party-with-garden-herbs
 DESCRIPTION:Everyone makes three cocktails\, drinks them\, and learns to g
- row the herbs on a balcony.\n\nPrice not listed\n\nSign-up form: https://
- events.kehilatayim.org.il/Kehilatayim_events/297253\nIn the app: https://
- lioravrahami.github.io/spontaneous-tlv/?e=rishonim-drinking-grass-a-cockt
- ail-party-with-garden-herbs
+ row the herbs on a balcony.\n\n115 to 135 NIS. 115 for residents\n\nSign-
+ up form: https://events.kehilatayim.org.il/Kehilatayim_events/297253\nIn 
+ the app: https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-drink
+ ing-grass-a-cocktail-party-with-garden-herbs
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10601,10 +10696,10 @@ DESCRIPTION:Artist Yuli Maroz turns fruit peel into a material you can sew
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:observatory-israeli-space-week-at-the-givatayim-observatory-2027012820
- 30@spontaneous-tlv
+UID:observatory-israeli-space-week-at-the-givatayim-observatory-2027012819
+ 00@spontaneous-tlv
 DTSTAMP:20261224T100000Z
-DTSTART:20270128T183000Z
+DTSTART:20270128T170000Z
 DTEND:20270128T190000Z
 SUMMARY:Israeli Space Week at the Givatayim Observatory
 LOCATION:Givatayim Observatory\, HaAliya HaShniya Garden\, Givatayim
@@ -10614,6 +10709,22 @@ DESCRIPTION:Look through the telescope and learn the map of the winter sky
  .\n\n25 NIS\n\nSign-up form: https://events.kehilatayim.org.il/Kehilatayi
  m_events/298029\nIn the app: https://lioravrahami.github.io/spontaneous-t
  lv/?e=observatory-israeli-space-week-at-the-givatayim-observatory
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rishonim-until-we-manage-to-say-goodbye-an-evening-with-a-po-202701282
+ 000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270128T180000Z
+DTEND:20270128T193000Z
+SUMMARY:Until We Manage to Say Goodbye: an evening with a poet
+LOCATION:Beit Rishonim\, Studio 24\, Gordon 24\, Givatayim
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-until-we-ma
+ nage-to-say-goodbye-an-evening-with-a-po
+DESCRIPTION:Gili Haimovich reads and talks.\n\nFree\n\nSign-up form: https
+ ://events.kehilatayim.org.il/Kehilatayim_events/297822\nIn the app: https
+ ://lioravrahami.github.io/spontaneous-tlv/?e=rishonim-until-we-manage-to-
+ say-goodbye-an-evening-with-a-po
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10880,6 +10991,21 @@ DESCRIPTION:A cop trained by samurai\, then a taekwondo rock band against
  space/program\nIn the app: https://lioravrahami.github.io/spontaneous-tlv
  /?e=matmon-trash-double-samurai-cop-and-miami-connection\n\nLikely M:F 30
  :70 ±10\nPage M:F 32:68 ±4 (@matmon.space\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:schneiderman-make-a-box-202701311900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270131T170000Z
+DTEND:20270131T190000Z
+SUMMARY:Make a box
+LOCATION:Beit Schneiderman\, Ahdut HaAvoda 10\, Givatayim
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=schneiderman-make-a-
+ box
+DESCRIPTION:An evening workshop: you come with nothing and go home with a 
+ box.\n\n120 to 150 NIS. 120 for residents\n\nSign-up form: https://events
+ .kehilatayim.org.il/Kehilatayim_events/298175\nIn the app: https://liorav
+ rahami.github.io/spontaneous-tlv/?e=schneiderman-make-a-box
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -11308,6 +11434,23 @@ DESCRIPTION:The singer of a band that fills big halls sings its songs almo
  ravrahami.github.io/spontaneous-tlv/?e=amama-amir-atias-of-beit-habubot-a
  coustic\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 2
  4.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yadlabanim-beethoven-s-sonatas-for-piano-and-cello-202702201100@sponta
+ neous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270220T090000Z
+DTEND:20270220T100000Z
+SUMMARY:Beethoven's sonatas for piano and cello
+LOCATION:Beit Yad LaBanim\, Gordon 26\, Givatayim
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=yadlabanim-beethoven
+ -s-sonatas-for-piano-and-cello
+DESCRIPTION:Another Saturday morning of chamber music in a small house.\n\
+ n50 to 70 NIS. 50 for residents\n\nSign-up form: https://events.kehilatay
+ im.org.il/Kehilatayim_events/289156\nIn the app: https://lioravrahami.git
+ hub.io/spontaneous-tlv/?e=yadlabanim-beethoven-s-sonatas-for-piano-and-ce
+ llo
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
