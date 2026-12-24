@@ -31,7 +31,7 @@ Lior asked on 24 December 2026 for a round of gathering every 30 minutes, with 5
 6. **Check** that the event is for him: open to men, not for children, seniors, soldiers or newcomers only. Say nothing that the source does not say. If a date, place or price is not sure, use `status: check` and a note.
 7. `python3 tools/merge.py new.jsonl` skips twins. Then test, commit, push, and look at the live site.
 8. **Report in two or three lines**: how many are new, the best few for him, which sources run dry. Numbers go down after the first rounds; never fill up with weak or invented events. When a round finds fewer than about 20, tell him that a daily round would be enough.
-9. **Spare time**: count the crowd of pages without numbers (`docs/scanning.md`), clear up `status: check`, look at the answers to "Was it true?" (Google Form "Spontaneous St.: was it true?" in his account; rows that start with "test" or are empty are mine).
+9. **Spare time**: count the crowd of pages without numbers (`docs/scanning.md`), clear up `status: check`, look at the answers to "Was it true?" (Google Form "Spontaneous St.: was it true?" in his account; rows that start with "test" or are empty are mine). More open work is listed in `/home/claude/gather/todo.md`, outside the repo; `/home/claude/gather` also holds the text files of earlier rounds.
 
 ## An event
 
