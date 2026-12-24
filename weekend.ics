@@ -300,6 +300,23 @@ DESCRIPTION:A wine bar full on a Friday noon: hot eggnog with rum\, a Scan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ozen-genderika-album-launch-on-a-friday-noon-202612251200@spontaneous-
+ tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T100000Z
+DTEND:20261225T123000Z
+SUMMARY:Genderika: album launch on a Friday noon
+LOCATION:Ozen Bar\, Ben Zion Boulevard 1\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-genderika-album
+ -launch-on-a-friday-noon
+DESCRIPTION:A drag artist who left the drag scene sings her first album\, 
+ half herself and half Arik. Dress code: slutty Santa.\n\nPrice not listed
+ \nDoors 12:00\n\nTickets: https://go-out.co/event/1795688098814\nIn the a
+ pp: https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-genderika-albu
+ m-launch-on-a-friday-noon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:parderriere-jazz-oysters-and-bubbles-in-jaffa-202612251200@spontaneous
  -tlv
 DTSTAMP:20261224T100000Z
@@ -313,23 +330,6 @@ DESCRIPTION:The Eyal Hai Trio plays at a wine bar on a Friday noon. Free e
  ntry.\n\nFree. Buy a drink\n\nInstagram: https://www.instagram.com/p/Dg9h
  agxM7O3/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=p
  arderriere-jazz-oysters-and-bubbles-in-jaffa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ozen-genderika-album-launch-on-a-friday-noon-202612251300@spontaneous-
- tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261225T110000Z
-DTEND:20261225T130000Z
-SUMMARY:Genderika: album launch on a Friday noon
-LOCATION:Ozen Bar\, Ben Zion Boulevard 1\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-genderika-album
- -launch-on-a-friday-noon
-DESCRIPTION:A drag artist who left the drag scene sings her first album\, 
- half herself and half Arik. Dress code: slutty Santa.\n\nPrice not listed
- \n\nTickets: https://go-out.co/event/1795688098814\nIn the app: https://l
- ioravrahami.github.io/spontaneous-tlv/?e=ozen-genderika-album-launch-on-a
- -friday-noon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -505,6 +505,21 @@ DESCRIPTION:One room for the nineties\, one for the 2000s\, with glitter a
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bargiyora-standup-time-on-a-friday-night-202612252300@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261225T210000Z
+DTEND:20261225T230000Z
+SUMMARY:Standup Time on a Friday night
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-standup-ti
+ me-on-a-friday-night
+DESCRIPTION:Several comedians in one late show under a bar.\n\nPrice not l
+ isted\nDoors 22:30\n\nTickets: https://bar-giyora.co.il/product/standup-t
+ ime-25-12-2026/\nIn the app: https://lioravrahami.github.io/spontaneous-t
+ lv/?e=bargiyora-standup-time-on-a-friday-night
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hatachana-kollektiv-70-stalls-of-vintage-and-local-design-202612261000
  @spontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -574,6 +589,41 @@ RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sporteque-free-folk-dancing-at-sporteque-on-saturday-202612261100@spon
+ taneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T090000Z
+DTEND:20261226T120000Z
+SUMMARY:Free folk dancing at Sporteque on Saturday
+LOCATION:Sporteque\, Rokach Boulevard 40\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=sporteque-free-folk-
+ dancing-at-sporteque-on-saturday
+DESCRIPTION:Six teachers take turns leading circles and couples by the Yar
+ kon.\n\nFree\n\nLook at the page before you go: sometimes a Saturday is s
+ kipped\n\nSource: https://www.rokdim.co.il/session/6307d8014b20e08456b61b
+ f5\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=sporteq
+ ue-free-folk-dancing-at-sporteque-on-saturday
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tausport-saturday-folk-dancing-at-the-university-202612261100@spontane
+ ous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T090000Z
+DTEND:20261226T120000Z
+SUMMARY:Saturday folk dancing at the university
+LOCATION:Tel Aviv University sports centre\, Chaim Levanon\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tausport-saturday-fo
+ lk-dancing-at-the-university
+DESCRIPTION:Circles and couples in a big hall on a Saturday morning with M
+ aik Varon.\n\n25 NIS\n\nSource: https://www.rokdim.co.il/session/5acc8394
+ db5332153aa42632\nIn the app: https://lioravrahami.github.io/spontaneous-
+ tlv/?e=tausport-saturday-folk-dancing-at-the-university
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hatachana-bahnhof-ten-days-in-a-living-room-full-of-art-202612261700@s
  pontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -589,6 +639,25 @@ DESCRIPTION:A group show with live sets\, performances\, tattoos and wine
  am.com/p/DgpaVfau22b/\nWebsite: https://bahnhof.space\nIn the app: https:
  //lioravrahami.github.io/spontaneous-tlv/?e=hatachana-bahnhof-ten-days-in
  -a-living-room-full-of-art
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bargiyora-the-completely-wrong-history-of-the-world-202612261700@spont
+ aneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:The completely wrong history of the world
+LOCATION:Bar Giyora\, Bar Giyora 4\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=bargiyora-the-comple
+ tely-wrong-history-of-the-world
+DESCRIPTION:Doron Fishler proves that films\, songs and comics lied to you
+  about everything. A very funny talk.\n\nPrice not listed\nDoors 16:30\n\
+ nTickets: https://bar-giyora.co.il/product/%D7%93%D7%95%D7%A8%D7%95%D7%9F
+ -%D7%A4%D7%99%D7%A9%D7%9C%D7%A8-%D7%94%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A
+ 8%D7%99%D7%94-%D7%94%D7%A9%D7%92%D7%95%D7%99%D7%94-%D7%9C%D7%97%D7%9C%D7%
+ 95%D7%98%D7%99%D7%9F/\nIn the app: https://lioravrahami.github.io/spontan
+ eous-tlv/?e=bargiyora-the-completely-wrong-history-of-the-world
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -622,6 +691,23 @@ DESCRIPTION:Tiny original plays on four stages at once\, even in the offic
  24 to 29 December\n\nTickets: https://www.tzavta.co.il/event/5257\nIn the
   app: https://lioravrahami.github.io/spontaneous-tlv/?e=tzavta-short-thea
  tre-marathon-28
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dekel-couple-dances-by-level-on-saturday-evening-202612261930@spontane
+ ous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T173000Z
+DTEND:20261226T203000Z
+SUMMARY:Couple dances by level on Saturday evening
+LOCATION:Country Dekel\, Rabbi Kosovsky 69\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=dekel-couple-dances-
+ by-level-on-saturday-evening
+DESCRIPTION:Workshops for beginners\, middle and advanced at Miri Akuni's 
+ centre for couple dances.\n\n35 NIS\n\nSource: https://www.rokdim.co.il/s
+ ession/5acc839edb53320d3da4258c\nIn the app: https://lioravrahami.github.
+ io/spontaneous-tlv/?e=dekel-couple-dances-by-level-on-saturday-evening
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -751,6 +837,41 @@ DESCRIPTION:A British heist comedy\, then a film critic on how the cheeky
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ramatefal-nostalgia-folk-dancing-in-ramat-efal-202612262000@spontaneou
+ s-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T180000Z
+DTEND:20261226T213000Z
+SUMMARY:Nostalgia folk dancing in Ramat Efal
+LOCATION:Ramat Efal sports hall\, HaOranim 1\, Ramat Gan
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ramatefal-nostalgia-
+ folk-dancing-in-ramat-efal
+DESCRIPTION:Saturday evening with Eyal Ozeri\, free parking and hot drinks
+ .\n\n35 NIS\n\nSource: https://www.rokdim.co.il/session/63db63bc4b20e0e50
+ 9fc12f2\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ra
+ matefal-nostalgia-folk-dancing-in-ramat-efal
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amama-sneaky-and-live-cinema-202612262030@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T183000Z
+DTEND:20261226T201500Z
+SUMMARY:Sneaky and live cinema
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-sneaky-and-liv
+ e-cinema
+DESCRIPTION:Psychedelic surf music with synths\, while Iris Domany makes a
+  film on the wall in front of you.\n\nPrice not listed\nDoors 20:00\n\nTi
+ ckets: https://www.goshow.co.il/pages/place/1780\nInstagram: https://www.
+ instagram.com/amama_jazzroom/\nWebsite: https://amamajazzroom.com\nIn the
+  app: https://lioravrahami.github.io/spontaneous-tlv/?e=amama-sneaky-and-
+ live-cinema\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom
+ \, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fluent-birthday-202612262030@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261226T183000Z
@@ -855,6 +976,24 @@ DESCRIPTION:Noisy\, inventive rock with new songs before an album. Max Ole
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amama-klipatrio-the-yearly-show-202612262230@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261226T203000Z
+DTEND:20261226T221500Z
+SUMMARY:KlipaTrio: the yearly show
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-klipatrio-the-
+ yearly-show
+DESCRIPTION:Modern jazz with world music\, played once a year because the 
+ bass player lives on tour.\n\nPrice not listed\nDoors 22:00\n\nTickets: h
+ ttps://www.goshow.co.il/pages/place/1780\nInstagram: https://www.instagra
+ m.com/amama_jazzroom/\nWebsite: https://amamajazzroom.com\nIn the app: ht
+ tps://lioravrahami.github.io/spontaneous-tlv/?e=amama-klipatrio-the-yearl
+ y-show\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24
+ .12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:masibassa-fair-202701011000@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270101T080000Z
@@ -906,6 +1045,24 @@ DESCRIPTION:Friday noon on New Year's Day: breathing\, writing and reflect
  house/\nWebsite: https://radical.org.il/calendar/\nIn the app: https://li
  oravrahami.github.io/spontaneous-tlv/?e=radical-new-year-meditation\n\nLi
  kely M:F 36:64 ±11\nPage M:F 40:60 ±4 (@radical_idea_house\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amama-djamchid-sisters-on-a-friday-afternoon-202701011400@spontaneous-
+ tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270101T120000Z
+DTEND:20270101T134500Z
+SUMMARY:Djamchid Sisters on a Friday afternoon
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-djamchid-siste
+ rs-on-a-friday-afternoon
+DESCRIPTION:Two sisters sing in harmony with guitar\, cello and a band.\n\
+ nPrice not listed\nDoors 13:30\n\nTickets: https://www.goshow.co.il/pages
+ /place/1780\nInstagram: https://www.instagram.com/amama_jazzroom/\nWebsit
+ e: https://amamajazzroom.com\nIn the app: https://lioravrahami.github.io/
+ spontaneous-tlv/?e=amama-djamchid-sisters-on-a-friday-afternoon\n\nLikely
+  M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1066,6 +1223,23 @@ DESCRIPTION:The 1931 film enters the public domain this week\, so they sho
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amama-sarel-hacohen-trio-202701022030@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T183000Z
+DTEND:20270102T201500Z
+SUMMARY:Sarel Hacohen Trio
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-sarel-hacohen-
+ trio
+DESCRIPTION:The qanun\, a Middle Eastern zither\, in a trio between old ro
+ ots and new music.\n\nPrice not listed\nDoors 20:00\n\nTickets: https://w
+ ww.goshow.co.il/pages/place/1780\nInstagram: https://www.instagram.com/am
+ ama_jazzroom/\nWebsite: https://amamajazzroom.com\nIn the app: https://li
+ oravrahami.github.io/spontaneous-tlv/?e=amama-sarel-hacohen-trio\n\nLikel
+ y M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:shevet-ecstatic-dance-and-workshop-with-dj-chief-202701022100@spontane
  ous-tlv
 DTSTAMP:20261224T100000Z
@@ -1102,6 +1276,24 @@ DESCRIPTION:Alternative pop from a songwriter\, guitarist and producer\, b
  .org/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=mere
  tz-nitzan-alon\n\nLikely M:F 41:59 ±11\nPage M:F 45:55 ±4 (@hameretz2\,
   24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amama-dan-glickman-and-idan-borovsky-202701022230@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270102T203000Z
+DTEND:20270102T221500Z
+SUMMARY:Dan Glickman and Idan Borovsky
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-dan-glickman-a
+ nd-idan-borovsky
+DESCRIPTION:Two childhood friends\, one in New York and one here\, talk wi
+ th a guitar and a saxophone.\n\nPrice not listed\nDoors 22:00\n\nTickets:
+  https://www.goshow.co.il/pages/place/1780\nInstagram: https://www.instag
+ ram.com/amama_jazzroom/\nWebsite: https://amamajazzroom.com\nIn the app: 
+ https://lioravrahami.github.io/spontaneous-tlv/?e=amama-dan-glickman-and-
+ idan-borovsky\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzro
+ om\, 24.12.26)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1177,6 +1369,23 @@ DESCRIPTION:Pop Tuno brings a full salsa band to a bar in Florentin in the
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amama-gali-messika-acoustic-202701081330@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T113000Z
+DTEND:20270108T131500Z
+SUMMARY:Gali Messika\, acoustic
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-gali-messika-a
+ coustic
+DESCRIPTION:A pianist sings raw songs about growing up and love on a Frida
+ y noon.\n\nPrice not listed\nDoors 13:00\n\nTickets: https://www.goshow.c
+ o.il/pages/place/1780\nInstagram: https://www.instagram.com/amama_jazzroo
+ m/\nWebsite: https://amamajazzroom.com\nIn the app: https://lioravrahami.
+ github.io/spontaneous-tlv/?e=amama-gali-messika-acoustic\n\nLikely M:F 50
+ :50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:levontin7-plastic-karma-play-radiohead-202701082000@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270108T180000Z
@@ -1228,6 +1437,21 @@ DESCRIPTION:A Friday-night screening that opens Radical's Lynch weekend. E
  radical.org.il/calendar/\nIn the app: https://lioravrahami.github.io/spon
  taneous-tlv/?e=radical-twin-peaks\n\nLikely M:F 36:64 ±11\nPage M:F 40:6
  0 ±4 (@radical_idea_house\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ozen-forever-young-the-big-eighties-party-202701082200@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270108T200000Z
+DTEND:20270109T020000Z
+SUMMARY:Forever Young: the big eighties party
+LOCATION:Ozen Bar\, Ben Zion Boulevard 1\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-forever-young-t
+ he-big-eighties-party
+DESCRIPTION:A community of people who grew up in the 80s and 90s opens the
+  year.\n\nPrice not listed\n\nTickets: https://iwant.co.il/FOREVERYOUNG20
+ 27\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-fo
+ rever-young-the-big-eighties-party
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1338,6 +1562,24 @@ DESCRIPTION:She plays her first album\, "If I Fall in Love"\, from start t
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amama-divine-a-night-for-the-women-of-soul-202701092030@spontaneous-tl
+ v
+DTSTAMP:20261224T100000Z
+DTSTART:20270109T183000Z
+DTEND:20270109T201500Z
+SUMMARY:DIVINE: a night for the women of soul
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-divine-a-night
+ -for-the-women-of-soul
+DESCRIPTION:The hits of the great soul singers\, with a band and a lot of 
+ groove.\n\nPrice not listed\nDoors 20:00\n\nTickets: https://www.goshow.c
+ o.il/pages/place/1780\nInstagram: https://www.instagram.com/amama_jazzroo
+ m/\nWebsite: https://amamajazzroom.com\nIn the app: https://lioravrahami.
+ github.io/spontaneous-tlv/?e=amama-divine-a-night-for-the-women-of-soul\n
+ \nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:martef-samba-202701092100@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270109T190000Z
@@ -1440,6 +1682,23 @@ DESCRIPTION:They open up the making of her last album: ideas\, AI\, and wo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amama-haringman-collective-da-da-da-202701151400@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270115T120000Z
+DTEND:20270115T134500Z
+SUMMARY:Haringman Collective: DA DA DA
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-haringman-coll
+ ective-da-da-da
+DESCRIPTION:Acid jazz and instrumental hip-hop by five players on a Friday
+  afternoon.\n\nPrice not listed\nDoors 13:30\n\nTickets: https://www.gosh
+ ow.co.il/pages/place/1780\nInstagram: https://www.instagram.com/amama_jaz
+ zroom/\nWebsite: https://amamajazzroom.com\nIn the app: https://lioravrah
+ ami.github.io/spontaneous-tlv/?e=amama-haringman-collective-da-da-da\n\nL
+ ikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:levontin7-zeregereg-brutal-death-metal-from-petah-tikva-202701152000@s
  pontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -1522,6 +1781,39 @@ DESCRIPTION:The band Stellar Lane plays the famous acoustic concert again\
  E2%98%85-graytlv-%E2%98%85%E2%98%85-1601/200031134239333\nIn the app: htt
  ps://lioravrahami.github.io/spontaneous-tlv/?e=gray-alice-in-chains-unplu
  gged
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ozen-miss-cherry-s-birthday-gala-202701162000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T180000Z
+DTEND:20270116T213000Z
+SUMMARY:Miss Cherry's birthday gala
+LOCATION:Ozen Bar\, Ben Zion Boulevard 1\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-miss-cherry-s-b
+ irthday-gala
+DESCRIPTION:Glitter\, sequins and guests for a drag queen's birthday.\n\nP
+ rice not listed\n\nTickets: https://www.ozentelaviv.com/event/duduyeladud
+ u/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-mi
+ ss-cherry-s-birthday-gala
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amama-albert-beger-quartet-202701162030@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T183000Z
+DTEND:20270116T201500Z
+SUMMARY:Albert Beger Quartet
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-albert-beger-q
+ uartet
+DESCRIPTION:One of the fathers of free jazz in Israel\, with 18 albums\, i
+ n a room for sixty people.\n\nPrice not listed\nDoors 20:00\n\nTickets: h
+ ttps://www.goshow.co.il/pages/place/1780\nInstagram: https://www.instagra
+ m.com/amama_jazzroom/\nWebsite: https://amamajazzroom.com\nIn the app: ht
+ tps://lioravrahami.github.io/spontaneous-tlv/?e=amama-albert-beger-quarte
+ t\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.2
+ 6)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1609,6 +1901,23 @@ DESCRIPTION:First live show of the new album\, with guests. Few tickets.\n
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amama-nitsan-kolko-trio-202701162230@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270116T203000Z
+DTEND:20270116T221500Z
+SUMMARY:Nitsan Kolko Trio
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-nitsan-kolko-t
+ rio
+DESCRIPTION:A pianist visiting from New York.\n\nPrice not listed\nDoors 2
+ 2:00\n\nTickets: https://www.goshow.co.il/pages/place/1780\nInstagram: ht
+ tps://www.instagram.com/amama_jazzroom/\nWebsite: https://amamajazzroom.c
+ om\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=amama-n
+ itsan-kolko-trio\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jaz
+ zroom\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hamama-noon-202701221200@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270122T100000Z
@@ -1625,6 +1934,23 @@ DESCRIPTION:A new community for meeting people throws a daytime party with
  tlv/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=hamam
  a-noon\n\nLikely M:F 31:69 ±5\nLikes: 64\nPost M:F 29:71 ±6\nPage M:F 3
  9:61 ±3 (@hamama.tlv\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amama-tahel-zweig-with-a-band-202701221400@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270122T120000Z
+DTEND:20270122T134500Z
+SUMMARY:Tahel Zweig with a band
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-tahel-zweig-wi
+ th-a-band
+DESCRIPTION:Songs that move between dancing and whispering\, on a Friday a
+ fternoon.\n\nPrice not listed\nDoors 13:30\n\nTickets: https://www.goshow
+ .co.il/pages/place/1780\nInstagram: https://www.instagram.com/amama_jazzr
+ oom/\nWebsite: https://amamajazzroom.com\nIn the app: https://lioravraham
+ i.github.io/spontaneous-tlv/?e=amama-tahel-zweig-with-a-band\n\nLikely M:
+ F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1826,6 +2152,23 @@ DESCRIPTION:Avraham Legesse\, Slimpim\, Neria Megal and Mori share one sta
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amama-a-tribute-to-joni-mitchell-202701302230@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270130T203000Z
+DTEND:20270130T221500Z
+SUMMARY:A tribute to Joni Mitchell
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-a-tribute-to-j
+ oni-mitchell
+DESCRIPTION:Toki Stern and Amalia Small sing her songs with her strange gu
+ itar tunings.\n\nPrice not listed\nDoors 22:00\n\nTickets: https://www.go
+ show.co.il/pages/place/1780\nInstagram: https://www.instagram.com/amama_j
+ azzroom/\nWebsite: https://amamajazzroom.com\nIn the app: https://lioravr
+ ahami.github.io/spontaneous-tlv/?e=amama-a-tribute-to-joni-mitchell\n\nLi
+ kely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:lauter-sausage-workshop-with-unlimited-beer-202702051230@spontaneous-t
  lv
 DTSTAMP:20261224T100000Z
@@ -1847,6 +2190,23 @@ DESCRIPTION:A butcher makes sausages in front of you\, then everybody eats
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amama-plaster-unplugged-for-the-cold-202702051400@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270205T120000Z
+DTEND:20270205T134500Z
+SUMMARY:Plaster\, unplugged for the cold
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-plaster-unplug
+ ged-for-the-cold
+DESCRIPTION:An indie band plays quiet versions on a Friday afternoon\, wit
+ h Lior Sagi.\n\nPrice not listed\nDoors 13:30\n\nTickets: https://www.gos
+ how.co.il/pages/place/1780\nInstagram: https://www.instagram.com/amama_ja
+ zzroom/\nWebsite: https://amamajazzroom.com\nIn the app: https://lioravra
+ hami.github.io/spontaneous-tlv/?e=amama-plaster-unplugged-for-the-cold\n\
+ nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hakvutza-contact-202702061900@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270206T170000Z
@@ -1865,6 +2225,21 @@ DESCRIPTION:Half an hour of guided warm-up\, then three and a half hours o
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ozen-acillatem-metallica-backwards-202702062000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270206T180000Z
+DTEND:20270206T214500Z
+SUMMARY:AcillateM: Metallica backwards
+LOCATION:Ozen Bar\, Ben Zion Boulevard 1\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-acillatem-metal
+ lica-backwards
+DESCRIPTION:A young tribute band comes back with everything heavy.\n\nPric
+ e not listed\n\nTickets: https://go-out.co/event/1796113069114\nIn the ap
+ p: https://lioravrahami.github.io/spontaneous-tlv/?e=ozen-acillatem-metal
+ lica-backwards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hameretz2-shlomi-lakau-colours-202702132145@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20270213T194500Z
@@ -1880,6 +2255,24 @@ DESCRIPTION:Soulful songs from a new album\, with a DJ and several guests.
  z2.org/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ha
  meretz2-shlomi-lakau-colours\n\nLikely M:F 41:59 ±11\nPage M:F 45:55 ±4
   (@hameretz2\, 24.12.26)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amama-amir-atias-of-beit-habubot-acoustic-202702132200@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270213T200000Z
+DTEND:20270213T214500Z
+SUMMARY:Amir Atias of Beit HaBubot\, acoustic
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-amir-atias-of-
+ beit-habubot-acoustic
+DESCRIPTION:The singer of a band that fills big halls sings its songs almo
+ st at your table.\n\nPrice not listed\nDoors 21:30\n\nTickets: https://ww
+ w.goshow.co.il/pages/place/1780\nInstagram: https://www.instagram.com/ama
+ ma_jazzroom/\nWebsite: https://amamajazzroom.com\nIn the app: https://lio
+ ravrahami.github.io/spontaneous-tlv/?e=amama-amir-atias-of-beit-habubot-a
+ coustic\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 2
+ 4.12.26)
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
