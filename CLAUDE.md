@@ -19,19 +19,18 @@ Clubs, jams, board games, parties, markets, craft and weird things are all good.
 Never commit photos, usernames, names or per-person rows. Only totals. Never guess religion, education, origin, politics or sexual orientation of people, not even as a total.
 The error of the men and women share should be under 4 points for every page that lists enough people. With fewer than 156 recognisable people, read more photos: `IG.page({cap: 300})`.
 
-## The loop
+## A round of gathering
 
-Lior asked on 24 December 2026 for a round of gathering every 30 minutes, with 500 new events as the goal of each round, until he says stop. A round starts with a scheduled message in the chat.
+There are no automatic rounds. Lior stopped them on 24 December 2026, because a turn that starts by itself cannot use his Chrome. **Do not schedule any.** A round happens when he asks for one in the side panel.
 
-1. **If he wrote "stop"** or anything like it, do nothing and do not schedule another round.
-2. **Schedule the next round first** (`send_later`, 30 minutes, the same text), so that a round that breaks does not end the loop.
-   **What a round can use.** A round that starts by itself cannot use his Chrome: the side panel's tools work only in a turn that he started with a message from the panel. Then try the shell first (`curl https://www.ogo.co.il/robots.txt`): it reaches the event sites if he allowed them under Settings > Capabilities. If not, use WebSearch limited to one site and WebFetch on the pages it returns. Venue pages such as `www.ogo.co.il/en/organizer/bar-giora` list 20 to 30 events in one call. Stop after about 25 web calls: such a round finds about 30 events, not 500. Do offline work from the open list instead. When he writes from the panel, do a big round with Chrome.
-3. **Pick sources** in `tools/sources.tsv`: those whose "read again" day has come, then one or two from "not read yet". Update their row afterwards.
-4. **Read cheaply.** Print one sample before a whole page, take JSON-LD where there is one, filter by title before opening details, cut texts to about 200 characters. Work in one extra tab in his Chrome and close it at the end. Do not touch his own tab.
-5. **Write** the finds in a text file outside the repo and run `python3 tools/lines.py file.txt > new.jsonl` (the format is explained in the script). New places need coordinates: OpenStreetMap's search page, one request a second.
-6. **Check** that the event is for him: open to men, not for children, seniors, soldiers or newcomers only. Say nothing that the source does not say. If a date, place or price is not sure, use `status: check` and a note.
+1. **Fit comes before number.** The first 123 events were half things you take part in. Whole concert programmes of venues brought that down to a quarter, and he noticed. Look for circles, jams, games, dancing, workshops, walks, volunteering and odd evenings first. From a concert venue take only what stands out.
+2. **Pick sources** in `tools/sources.tsv`: those whose "read again" day has come, then one or two from "not read yet". Update their row afterwards.
+3. **Read cheaply.** Print one sample before a whole page, take JSON-LD where there is one, filter by title before opening details, cut texts to about 200 characters. Work in one extra tab in his Chrome and close it at the end. Do not touch his own tab. Without Chrome only WebSearch and WebFetch work, unless he allowed the event sites under Settings > Capabilities; that finds about 30 events, mostly weak ones.
+4. **Enter only events you read beyond the title**, on the organiser's page where possible. Say nothing that the source does not say. If a date, place or price is not sure, use `status: check` and a note.
+5. **Check that the event is for him:** open to men, not for children, seniors, soldiers or newcomers only.
+6. **Write** the finds in a text file outside the repo and run `python3 tools/lines.py file.txt > new.jsonl` (the format is explained in the script). New places need coordinates: OpenStreetMap's search page, one request a second. Tag honestly: `com: 1` and `cozy` lift an event in "For you".
 7. `python3 tools/merge.py new.jsonl` skips twins. Then test, commit, push, and look at the live site.
-8. **Report in two or three lines**: how many are new, the best few for him, which sources run dry. Numbers go down after the first rounds; never fill up with weak or invented events. When a round finds fewer than about 20, tell him that a daily round would be enough.
+8. **Report in two or three lines**: how many are new, the best few for him, what runs dry.
 9. **Spare time**: count the crowd of pages without numbers (`docs/scanning.md`), clear up `status: check`, look at the answers to "Was it true?" (Google Form "Spontaneous St.: was it true?" in his account; rows that start with "test" or are empty are mine). More open work is listed in `/home/claude/gather/todo.md`, outside the repo; `/home/claude/gather` also holds the text files of earlier rounds.
 
 ## An event
