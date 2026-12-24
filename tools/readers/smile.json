@@ -1,0 +1,23 @@
+{
+ "what": "Smiling, from the seven expression numbers of face-api.js. Learned from 24.12.2026 photo codes; share of smiles per page agrees with the eye (r = 0.91).",
+ "order": [
+  "neutral",
+  "happy",
+  "sad",
+  "angry",
+  "fearful",
+  "disgusted",
+  "surprised"
+ ],
+ "weight": [
+  -0.1044,
+  0.2162,
+  0.0056,
+  -0.1021,
+  0.0272,
+  0.0254,
+  -0.0064
+ ],
+ "bias": -0.8673,
+ "cut": -0.7212
+}

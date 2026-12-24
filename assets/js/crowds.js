@@ -1,5 +1,108 @@
-import { mfBar } from './card.js';
-export function draw(main, { C }) {
-  const L = Object.entries(C.pages).filter(([, s]) => s.m + s.f >= 40).sort((a, b) => b[1].f / (b[1].m + b[1].f) - a[1].f / (a[1].m + a[1].f));
-  main.innerHTML = `<div class="bar"><h1>Who likes each page</h1></div><div style="display:grid;gap:14px;max-width:720px">${L.map(([k, s]) => mfBar(s, '@' + k, `±${Math.round(s.se)}`)).join('')}</div>`;
+/* The "Who comes" page: every crowd on one map, then one crowd up close. */
+import { icon } from './icons.js';
+import { esc, mfBar } from './card.js';
+import { METRICS, METRIC, show, pm, standsOut, hundred, link, pairAt } from './crowd.js';
+import { shortDate, timeOf, weekday, DAY } from './time.js';
+
+const KINDS = { alone: ['user-round', 'alone in the photo'], couple: ['heart', 'with a partner'], group: ['users-round', 'with friends'], child: ['baby', 'with a child'], withpet: ['dog', 'with an animal'], pet: ['paw-print', 'an animal alone'], art: ['palette', 'a drawing or artwork'], thing: ['mountain', 'a place or an object'], logo: ['store', 'a business'], none: ['circle-user-round', 'no photo'] };
+const AGES = ['Under 25', '25 to 34', '35 to 49', '50 and up'];
+/* id: [name, icon, who has it, who does not, "… of them" sentence] */
+const YES = {
+  women: ['Women', 'venus', 'Women', 'Men', 'are women'], young: ['Looks under 30', 'cake', 'People who look under 30', 'People who look 30 or older', 'look under 30'],
+  smile: ['Smiling', 'smile', 'People who smile', 'People who don\'t smile', 'smile'], out: ['Outdoors', 'trees', 'Photographed outdoors', 'Not outdoors', 'are photographed outdoors'],
+  perform: ['Performing', 'guitar', 'People who play or perform', 'Everyone else', 'play or perform'], company: ['With others', 'users-round', 'Photographed with others', 'Alone in the photo', 'are photographed with others'],
+  animal: ['With an animal', 'dog', 'People with an animal', 'No animal', 'have an animal in the photo'], bw: ['Black and white', 'contrast', 'Black and white photo', 'Colour photo', 'chose black and white'] };
+const PAIR = ['women', 'young', 'smile', 'out', 'perform', 'company', 'bw'];
+const NS = 'http://www.w3.org/2000/svg', svg = (t, a = {}, kids = []) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); e.append(...kids); return e; };
+const ticks = (a, b, n = 6) => { const r = (b - a) / n, p = 10 ** Math.floor(Math.log10(r)), s = [1, 2, 5, 10].map(k => k * p).find(k => k >= r), o = []; for (let v = Math.ceil(a / s) * s; v <= b + 1e-9; v += s) o.push(+v.toFixed(6)); return o; };
+
+export function draw(main, { C, E, S, go }) {
+  const id = C.pages[S.page] ? S.page : '', s = id ? C.pages[id] : C.all, x = METRIC[S.x] || METRIC.women, y = METRIC[S.y] && S.y !== x.id ? METRIC[S.y] : x.id === 'age' ? METRIC.women : METRIC.age;
+  const opt = (v, not) => METRICS.map(m => `<option value="${m.id}" ${m === v ? 'selected' : ''} ${m === not ? 'disabled' : ''}>${m.name}</option>`).join('');
+  main.innerHTML = `<div class="bar"><h1>Who comes</h1></div>
+  <p class="intro">Read from the profile photos of people who liked each page's posts: ${C.all.n.toLocaleString('en')} photos from ${Object.keys(C.pages).length} pages. It describes a crowd, never a person. <a href="https://github.com/LiorAvrahami/spontaneous-tlv/blob/main/docs/reading-a-crowd.md">How it is done and how accurate it is</a>.</p>
+  <div class="who"><section class="panel cmap" aria-label="All crowds">
+    <div class="axes"><label>Across <select data-axis="x">${opt(x, y)}</select></label><button class="btn icon" data-swap aria-label="Swap the two axes" title="Swap the two axes">${icon('arrow-left-right')}</button><label>Up <select data-axis="y">${opt(y, x)}</select></label><button class="btn" data-table aria-pressed="false">${icon('table-2')}Table</button></div>
+    <div class="plot"></div><p class="rel"></p></section>
+    <section class="panel one" aria-live="polite">${profile(id, s, C, E)}</section></div>`;
+  const box = main.querySelector('.plot'), pts = Object.entries(C.pages).map(([k, p]) => ({ k, p, a: x.get(p), b: y.get(p) })).filter(q => q.a && q.b);
+  main.querySelector('.rel').innerHTML = relation(pts, x, y);
+  let table = false; const paint = () => table ? drawTable(box, C, x, id) : scatter(box, pts, x, y, id, k => go({ page: k === id ? '' : k }));
+  paint(); let w = box.clientWidth; draw.obs?.disconnect(); (draw.obs = new ResizeObserver(() => { if (box.clientWidth !== w) { w = box.clientWidth; paint(); } })).observe(box);
+  const pair = main.querySelector('.pairs'); if (pair) pairs(pair, s, C);
+  main.onchange = e => { const a = e.target.dataset.axis; if (a) go({ [a]: e.target.value }); };
+  main.onclick = e => {
+    const t = e.target.closest('button'); if (!t) return;
+    if ('table' in t.dataset) { table = !table; t.setAttribute('aria-pressed', table); paint(); }
+    else if ('swap' in t.dataset) go({ x: y.id, y: x.id });
+    else if ('page' in t.dataset) go({ page: t.dataset.page }, true);
+    else if (t.dataset.event) go({ event: t.dataset.event });
+  };
+}
+
+/* ---------- the map of crowds ---------- */
+function relation(P, x, y) {
+  const n = P.length, m = f => P.reduce((s, p) => s + f(p), 0) / n, ax = m(p => p.a.v), ay = m(p => p.b.v), c = m(p => (p.a.v - ax) * (p.b.v - ay)), r = c / Math.sqrt(m(p => (p.a.v - ax) ** 2) * m(p => (p.b.v - ay) ** 2)), e = (1 - r * r) / Math.sqrt(n - 1);
+  const words = Math.abs(r) < 2 * e ? 'No clear link between the two' : `Pages with ${x.id === 'age' ? 'an older crowd' : `more “${esc(x.name.toLowerCase())}”`} tend to have ${y.id === 'age' ? (r > 0 ? 'an older' : 'a younger') + ' crowd' : `${r > 0 ? 'more' : 'less'} “${esc(y.name.toLowerCase())}”`}`;
+  return `${words} (r = ${r < 0 ? '−' : ''}${Math.abs(r).toFixed(2)} ± ${e.toFixed(2)}, ${n} pages). Press a dot to look at one crowd.`;
+}
+function scatter(box, P, X, Y, sel, pick) {
+  const W = Math.max(300, box.clientWidth), H = Math.round(Math.min(560, Math.max(340, W * .8))), L = 46, R = 14, T = 12, B = 44; box.replaceChildren();
+  const range = f => { const v = P.map(f); let a = Math.min(...v), b = Math.max(...v); const d = (b - a) * .07 || 1; return [a - d, b + d]; }, [x0, x1] = range(p => p.a.v), [y0, y1] = range(p => p.b.v);
+  const px = v => L + (v - x0) / (x1 - x0) * (W - L - R), py = v => H - B - (v - y0) / (y1 - y0) * (H - T - B);
+  const el = svg('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'group', 'aria-label': `${X.name} across, ${Y.name} up, one dot per page` });
+  for (const v of ticks(x0, x1)) el.append(svg('line', { x1: px(v), x2: px(v), y1: T, y2: H - B, class: 'grid' }), svg('text', { x: px(v), y: H - B + 18, 'text-anchor': 'middle' }, [v + X.unit]));
+  for (const v of ticks(y0, y1)) el.append(svg('line', { x1: L, x2: W - R, y1: py(v), y2: py(v), class: 'grid' }), svg('text', { x: L - 8, y: py(v) + 5, 'text-anchor': 'end' }, [v + Y.unit]));
+  el.append(svg('text', { x: (L + W - R) / 2, y: H - 5, 'text-anchor': 'middle', class: 'ax' }, [X.name]), svg('text', { x: 0, y: 0, transform: `translate(12 ${(T + H - B) / 2}) rotate(-90)`, 'text-anchor': 'middle', class: 'ax' }, [Y.name]));
+  const Q = P.map(p => ({ ...p, cx: px(p.a.v), cy: py(p.b.v), on: p.k === sel })), err = svg('g', { class: 'err' }), dots = svg('g'), names = svg('g', { class: 'names' }); el.append(err, dots, names);
+  const cross = q => [svg('line', { x1: px(Math.max(x0, q.a.v - q.a.e)), x2: px(Math.min(x1, q.a.v + q.a.e)), y1: q.cy, y2: q.cy }), svg('line', { x1: q.cx, x2: q.cx, y1: py(Math.max(y0, q.b.v - q.b.e)), y2: py(Math.min(y1, q.b.v + q.b.e)) })];
+  Q.sort((a, b) => a.on - b.on);
+  for (const q of Q) { const c = svg('circle', { cx: q.cx, cy: q.cy, r: q.on ? 8 : 5.5, class: q.on ? 'dot on' : 'dot', tabindex: 0, role: 'button', 'aria-label': `${q.p.name}: ${X.name} ${show(X, q.a)} ${pm(q.a)}, ${Y.name} ${show(Y, q.b)} ${pm(q.b)}` }); c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(q.k); } }); c.addEventListener('focus', () => tip(q)); c.addEventListener('blur', () => tip(null)); dots.append(c); q.c = c; }
+  box.append(el);
+  /* names: the outermost dots first, and only where there is room */
+  const mx = Q.reduce((s, q) => s + q.cx, 0) / Q.length, my = Q.reduce((s, q) => s + q.cy, 0) / Q.length, taken = Q.map(q => [q.cx - 7, q.cy - 7, q.cx + 7, q.cy + 7]), hit = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
+  const far = q => (q.on ? 1e9 : 0) + Math.hypot((q.cx - mx) / W, (q.cy - my) / H);
+  for (const q of [...Q].sort((a, b) => far(b) - far(a))) { const t = svg('text', { class: q.on ? 'on' : '' }, [q.p.name]); names.append(t); const w = t.getComputedTextLength(), h = 13; let ok = false;
+    for (const [dx, dy, an] of [[11, 4, 0], [-11, 4, 1], [0, -11, .5], [0, 20, .5]]) { const X0 = q.cx + dx - an * w, b = [X0 - 1, q.cy + dy - h + 2, X0 + w + 1, q.cy + dy + 3]; if (b[0] < L || b[2] > W - 2 || b[1] < 0 || b[3] > H - B) continue; if (taken.some(k => hit(k, b))) continue; t.setAttribute('x', X0); t.setAttribute('y', q.cy + dy); taken.push(b); ok = true; break; }
+    if (!ok) t.remove(); }
+  const tt = document.createElement('div'); tt.className = 'tip'; tt.hidden = true; box.append(tt); const on = Q.find(q => q.on); if (on) err.append(...cross(on));
+  function tip(q) { err.replaceChildren(...(on ? cross(on) : []), ...(q && q !== on ? cross(q) : [])); Q.forEach(z => z.c.classList.toggle('hot', z === q)); tt.hidden = !q; if (!q) return; tt.replaceChildren(); const b = document.createElement('b'); b.textContent = q.p.name; tt.append(b);
+    for (const [m, v] of [[X, q.a], [Y, q.b]]) { const d = document.createElement('div'), n = document.createElement('strong'); n.textContent = `${show(m, v)} ${pm(v)}`; d.append(n, ' ' + m.name); tt.append(d); }
+    const k = box.clientWidth / W, l = q.cx * k, right = l > box.clientWidth * .6; tt.style.left = right ? '' : l + 14 + 'px'; tt.style.right = right ? box.clientWidth - l + 14 + 'px' : ''; tt.style.top = Math.max(0, q.cy * k - 30) + 'px'; }
+  const near = e => { const r = el.getBoundingClientRect(), k = W / r.width, x = (e.clientX - r.left) * k, y = (e.clientY - r.top) * k; const q = Q.reduce((a, b) => Math.hypot(b.cx - x, b.cy - y) < Math.hypot(a.cx - x, a.cy - y) ? b : a); return Math.hypot(q.cx - x, q.cy - y) < 34 ? q : null; };
+  el.addEventListener('pointermove', e => { const q = near(e); tip(q); el.style.cursor = q ? 'pointer' : ''; }); el.addEventListener('pointerleave', () => tip(null)); el.addEventListener('click', e => { const q = near(e); if (q) pick(q.k); });
+}
+function drawTable(box, C, by, sel) {
+  const L = Object.entries(C.pages).sort((a, b) => (by.get(b[1])?.v ?? -1) - (by.get(a[1])?.v ?? -1));
+  box.innerHTML = `<div class="tscroll" tabindex="0"><table><thead><tr><th scope="col">Page</th>${METRICS.map(m => `<th scope="col" ${m === by ? 'aria-sort="descending"' : ''}>${esc(m.name)}</th>`).join('')}<th scope="col">Photos read</th></tr></thead><tbody>${L.map(([k, p]) => `<tr ${k === sel ? 'class="on"' : ''}><th scope="row"><button data-page="${esc(k)}">${esc(p.name)}</button></th>${METRICS.map(m => { const v = m.get(p); return `<td>${v ? `${show(m, v)} <small>${pm(v)}</small>` : ''}</td>`; }).join('')}<td>${p.n}</td></tr>`).join('')}</tbody></table></div>`;
+}
+
+/* ---------- one crowd ---------- */
+function profile(id, s, C, E) {
+  const cap = t => t[0].toUpperCase() + t.slice(1), out = id ? standsOut(s, 3).map(o => o.t) : [], K = C.kinds, H = hundred(s.kind), ev = id ? E.filter(e => e.account === id && e.next.length).sort((a, b) => a.next[0] < b.next[0] ? -1 : 1) : [];
+  const wall = K.flatMap((k, i) => Array(H[i]).fill(k)), age = s.age;
+  return `<header><h2>${esc(s.name)}</h2>${id ? `<a class="btn" href="https://www.instagram.com/${esc(id)}/" target="_blank" rel="noopener">${icon('camera')}@${esc(id)}</a><button class="btn icon" data-page="" aria-label="Back to all pages together" title="Back to all pages together">${icon('x')}</button>` : ''}</header>
+  <p class="sum">${age ? `They look about <b>${Math.round(age.mean)}</b> on average.` : ''} ${out.length ? `Compared with the other pages: ${out.join(', ')}.` : id ? 'Close to the average page in everything else.' : 'Press a dot to look at one page.'} <small>${s.n.toLocaleString('en')} photos read${s.date ? ` on ${shortDate(s.date + 'T00:00')}` : ''}.</small></p>
+  ${mfBar(s, 'Men and women', `±${Math.max(1, Math.round(s.se))}`)}
+  <h3>If 100 of them came</h3>
+  <div class="wall" role="img" aria-label="${K.map((k, i) => H[i] ? `${H[i]} ${KINDS[k][1]}` : '').filter(Boolean).join(', ')}">${wall.map(k => icon(KINDS[k][0], k === 'alone' ? '' : 'other')).join('')}</div>
+  <ul class="wkey">${K.map((k, i) => H[i] ? `<li>${icon(KINDS[k][0], k === 'alone' ? '' : 'other')}<b>${H[i]}</b> ${KINDS[k][1]}</li>` : '').join('')}</ul>
+  ${age ? `<h3>Ages</h3><div class="ages" role="img" aria-label="${AGES.map((a, i) => `${a}: ${age.g[i]}%`).join(', ')}">${AGES.map((a, i) => `<div><span class="col"><i style="height:${Math.max(1, age.g[i])}%"></i>${id ? `<u style="bottom:${C.all.age.g[i]}%"></u>` : ''}<b style="bottom:${Math.max(id ? C.all.age.g[i] : 0, age.g[i])}%">${age.g[i]}%</b></span><small>${a}</small></div>`).join('')}</div>${id ? '<p class="note"><u class="avg"></u> the average of all pages. This is how old they look in the photo; all pages together can be off by up to 5 years.</p>' : '<p class="note">This is how old they look in the photo. It can be off by up to 5 years.</p>'}` : ''}
+  ${id ? `<h3>Next to the other pages</h3><div class="strips">${METRICS.map(m => { const v = m.get(s); if (!v) return ''; const lo = m.min, w = m.max - m.min || 1, at = q => Math.max(0, Math.min(100, 4 + 92 * (q - lo) / w)); return `<div class="strip"><span class="nm">${icon(m.icon)}${esc(m.name)}</span><span class="track"><small>${Math.round(lo)}</small><span class="line">${Object.entries(C.pages).filter(([k]) => k !== id).map(([, p]) => m.get(p)).filter(Boolean).map(q => `<i style="left:${at(q.v).toFixed(1)}%"></i>`).join('')}<em style="left:${at(v.v - v.e).toFixed(1)}%;width:${(at(v.v + v.e) - at(v.v - v.e)).toFixed(1)}%"></em><b style="left:${at(v.v).toFixed(1)}%"></b></span><small>${Math.round(m.max)}</small></span><span class="val"><b>${show(m, v)}</b> ${pm(v)}</span></div>`; }).join('')}</div><p class="note">Each thin line is one of the other pages. The dot is ${esc(s.name)} with its margin of error.</p>` : ''}
+  <h3>What goes together in this crowd</h3><div class="pairs"></div>
+  ${s.near?.length ? `<h3>The same people also like</h3><div class="near">${s.near.map(([k, , , lift]) => `<button class="chip" data-page="${esc(k)}">${esc(C.pages[k].name)}<i>${lift < 10 ? lift.toFixed(1) : Math.round(lift)}×</i></button>`).join('')}</div><p class="note">How many times more shared people than two random pages have.</p>` : ''}
+  ${ev.length ? `<h3>Coming up here</h3><div class="evs">${ev.slice(0, 6).map(e => `<button data-event="${e.id}"><b>${DAY[weekday(e.next[0])].slice(0, 3)} ${shortDate(e.next[0])}, ${timeOf(e.next[0])}</b> ${esc(e.title)}</button>`).join('')}</div>` : ''}`;
+}
+
+/* ---------- links between properties inside one crowd ---------- */
+function pairs(box, s, C) {
+  const N = C.yes.length, at = (a, b) => { const i = C.yes.indexOf(a), j = C.yes.indexOf(b), q = s.pairs[pairAt(N, i, j)]; return i < j ? q : [q[0], q[2], q[1], q[3]]; };
+  const L = []; PAIR.forEach((r, i) => PAIR.forEach((c, j) => { if (j < i) { const q = at(c, r), k = link(q); L.push({ r, c, i, j, k, sure: !!k && Math.abs(k.z) > 2.58 && Math.min(q[0] + q[1], q[2] + q[3], q[0] + q[2], q[1] + q[3]) >= 5 }); } }));
+  const best = [...L].filter(l => l.sure).sort((a, b) => Math.abs(b.k.z) - Math.abs(a.k.z))[0] || L[0];
+  const fill = l => !l.sure ? '' : `background:color-mix(in srgb,var(--${l.k.r > 0 ? 'more' : 'less'}) ${Math.round(28 + 72 * Math.min(1, Math.abs(l.k.r) / .45))}%,var(--slab))`;
+  box.innerHTML = `<div class="grid7">${PAIR.slice(1).map((r, i) => `<span class="rn">${YES[r][0]}${icon(YES[r][1])}</span>${PAIR.slice(0, -1).map((c, j) => { const l = L.find(q => q.r === r && q.c === c); return l ? `<button class="cellb ${l.sure ? '' : 'un'}" data-k="${L.indexOf(l)}" style="${fill(l)}" aria-label="${YES[c][0]} and ${YES[r][0]}: ${l.sure ? (l.k.r > 0 ? 'go together' : 'avoid each other') : 'too close to call'}"></button>` : '<span></span>'; }).join('')}`).join('')}<span></span>${PAIR.slice(0, -1).map(c => `<span class="cn" title="${YES[c][0]}">${icon(YES[c][1])}</span>`).join('')}</div><div class="why" aria-live="polite"></div>
+  <p class="note"><i class="k kmore"></i> more often together than chance <i class="k kless"></i> less often <i class="k kun"></i> too close to call</p>`;
+  const why = box.querySelector('.why'), pick = l => { box.querySelectorAll('.cellb').forEach(b => b.classList.toggle('on', L[b.dataset.k] === l)); const A = YES[l.c], B = YES[l.r]; if (!l.k) { why.innerHTML = '<p>Not enough people to say.</p>'; return; }
+    why.innerHTML = `<p>How many ${B[4]}?</p>${[[A[2], l.k.first], [A[3], l.k.second]].map(([t, v]) => `<div class="two"><span>${esc(t)} <small>(${v.n})</small></span><span class="tr"><i style="width:${v.v.toFixed(1)}%"></i><em style="left:${Math.max(0, v.v - v.e).toFixed(1)}%;width:${(Math.min(100, v.v + v.e) - Math.max(0, v.v - v.e)).toFixed(1)}%"></em></span><b>${show({ unit: '%' }, v)}</b></div>`).join('')}<p class="note">${l.sure ? `Not a fluke: the odds are ${Math.abs(l.k.z) > 3.9 ? 'under 1 in 10,000' : Math.abs(l.k.z) > 3.3 ? 'under 1 in 1,000' : 'under 1 in 100'}.` : 'This difference could be chance.'}</p>`; };
+  box.addEventListener('click', e => { const b = e.target.closest('.cellb'); if (b) { e.stopPropagation(); pick(L[b.dataset.k]); } }); pick(best);
 }

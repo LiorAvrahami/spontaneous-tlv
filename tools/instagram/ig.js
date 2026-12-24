@@ -72,6 +72,11 @@
   IG.keep = us => { try { localStorage.__salt ||= Math.random().toString(36).slice(2); localStorage['__h_' + location.pathname.split('/')[1]] = us.map(hash).join(' '); } catch (e) {} };
   IG.overlap = () => { const K = Object.keys(localStorage).filter(k => k.startsWith('__h_')); const M = K.map(k => new Set(localStorage[k].split(' '))); const o = []; for (let i = 0; i < K.length; i++) for (let j = i + 1; j < K.length; j++) { const x = [...M[i]].filter(v => M[j].has(v)).length; if (x > 2) o.push([K[i].slice(4), K[j].slice(4), M[i].size, M[j].size, x]); } return o.sort((a, b) => b[4] / Math.min(b[2], b[3]) - a[4] / Math.min(a[2], a[3])); };
 
+  /* Followers of the page that is open. Instagram shows the newest first and often stops early. "also likers" = how many of them
+     are among the people IG.page() found on this page's 10 most-liked posts. */
+  IG.followers = async (n = 240) => { const a = [...document.querySelectorAll('a')].find(x => /\/followers\/?$/.test(x.getAttribute('href') || '')); if (!a) throw new Error('no followers link'); a.click(); const d = await U(() => dl().find(x => rows(x).length > 3), 9000); if (!d) throw new Error('Followers list did not open'); await S(800); const p = await collect(d, n, 5, 1300);
+    const b = btn(d.querySelector('svg[aria-label="Close"]')); if (b) b.click(); const h = new Set((localStorage['__h_' + location.pathname.split('/')[1]] || '').split(' ')); const both = p.filter(x => h.has(hash(x[0]))).length; window.__F = shuf(p); window.__SEC = [['followers', 0, p.length]]; return `followers listed ${p.length} (${a.textContent.trim()}), also likers ${both} of ${h.size}\nnames ${window.__F.map(x => x[2]).join('')}`; };
+
   /* Captions of the latest posts, as shown when a post is open. IG.show() puts them in an <article> to read as page text. */
   IG.caps = async (n = 12, max = 450) => { const C = window.__C = []; window.scrollTo(0, 0); await S(300); const a = items()[0]; if (!a) throw new Error('no posts'); a.scrollIntoView({ block: 'center' }); a.click();
     for (let k = 0; k < n; k++) { const d = await U(modal, 6000); if (!d) break; await U(() => d.querySelector('h1'), 1000); const h = d.querySelector('h1'), c = code(location.pathname);

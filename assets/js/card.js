@@ -2,6 +2,7 @@ import { icon } from './icons.js';
 import { TAG } from './tags.js';
 import { timeOf, dayOf, longDate, shortDate, DAY, weekday, endOf } from './time.js';
 import { saved } from './store.js';
+import { METRIC, standsOut } from './crowd.js';
 
 export const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -27,8 +28,10 @@ export function crowdHtml(e, C) {
   if (!post && !page) return `<p class="nocrowd">${e.account ? 'The crowd on this page has not been counted yet.' : 'No Instagram page, so no crowd numbers.'}</p>`;
   const pm = s => `<abbr title="One standard error from the sample size">±${s.se < 1 ? '<1' : Math.round(s.se)}</abbr>`;
   const likes = post ? (post.likes == null ? `${post.n}+ likes` : `${post.likes} ${post.likes === 1 ? 'like' : 'likes'}`) : '';
-  return (post ? mfBar(post, 'This post', `${likes} ${post.m + post.f ? pm(post) : ''}`) || `<p class="nocrowd">This post: ${likes}, nobody recognisable yet.</p>` : '') + (page ? mfBar(page, 'The page', pm(page)) : '');
+  return (post ? mfBar(post, 'This post', `${likes} ${post.m + post.f ? pm(post) : ''}`) || `<p class="nocrowd">This post: ${likes}, nobody recognisable yet.</p>` : '') + (page ? mfBar(page, 'The page', pm(page)) + facts(page) : '');
 }
+/** Age and the one thing that stands out most, in a line of words. */
+const facts = s => { const out = standsOut(s, 3).filter(o => o.m.id !== 'age').slice(0, 1); return `<p class="facts">${s.age ? `<span>${icon('cake')}about ${Math.round(s.age.mean)}</span>` : ''}${out.map(o => `<span>${icon(o.m.icon)}${o.t}</span>`).join('')}<button data-act="crowd">Meet this crowd</button></p>`; };
 
 const chip = (id, on) => TAG[id] ? `<button class="chip" data-tag="${id}" aria-pressed="${on.has(id)}">${icon(TAG[id].icon)}${esc(TAG[id].name)}</button>` : '';
 

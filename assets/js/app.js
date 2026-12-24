@@ -4,11 +4,12 @@ import { nowIL, dayOf, addDays, weekday, occurrences, splitDates, shortDate, tim
 import { googleLink, downloadIcs } from './calendar.js';
 import { card, details, esc } from './card.js';
 import { saved, hidden, toggle, clear, lastVisit } from './store.js';
+import { setup, crowdTags } from './crowd.js';
 
 const $ = s => document.querySelector(s);
 const NOW = nowIL(), TODAY = dayOf(NOW);
 let E = [], P = {}, C = { pages: {}, posts: {} }, here = null;
-const S = { short: false, view: 'list', day: '', tags: new Set(), q: '', sort: 'time', saved: false, past: false, open: '' };
+const S = { short: false, view: 'list', day: '', tags: new Set(), q: '', sort: 'time', saved: false, past: false, open: '', page: '', x: 'women', y: 'age' };
 
 /* ---------- data ---------- */
 const womenShare = e => { const s = (e.account && C.pages[e.account]) || (e.post && C.posts[e.post]); return s && s.m + s.f >= 20 ? s.f / (s.m + s.f) : null; };
@@ -16,8 +17,8 @@ function prepare(e) {
   const w = womenShare(e), mid = e.size ? (e.size[0] + e.size[1]) / 2 : null, p = P[e.place];
   splitDates(e); e.next = occurrences(e, NOW, 75); e.all = e.next.length ? e.next : (e.dates || [e.start]);
   e.facets = new Set([e.price.kind, { 1: 'community', 2: 'indie', 3: 'commercial' }[e.com], e.kind, ...e.tags, p.area,
-    mid == null ? '' : mid <= 25 ? 'small' : mid <= 80 ? 'medium' : 'big', w == null ? '' : w > .6 ? 'morewomen' : w < .4 ? 'moremen' : 'balanced', e.lang?.includes('en') ? 'english' : '']);
-  e.women = w; e.text = [e.title, e.what, p.name, p.address, e.account, e.notes, ...e.tags].join(' ').toLowerCase();
+    mid == null ? '' : mid <= 25 ? 'small' : mid <= 80 ? 'medium' : 'big', w == null ? '' : w > .6 ? 'morewomen' : w < .4 ? 'moremen' : 'balanced', e.lang?.includes('en') ? 'english' : '', ...crowdTags(e.account && C.pages[e.account])]);
+  e.women = w; e.age = C.pages[e.account]?.age?.mean ?? null; e.text = [e.title, e.what, p.name, p.address, e.account, e.notes, ...e.tags].join(' ').toLowerCase();
 }
 const timeTags = at => [[5, 6].includes(weekday(at)) ? 'weekend' : '', timeOf(at) < '20:00' && timeOf(at) >= '05:00' ? 'early' : '', timeOf(at) >= '22:00' ? 'late' : ''];
 
@@ -45,6 +46,7 @@ const km = p => { if (!here || !p.lat) return 999; const k = Math.PI / 180, x = 
 const SORTS = {
   time: ['By date', (a, b) => a[1] < b[1] ? -1 : a[1] > b[1] ? 1 : 0],
   women: ['Most women first', (a, b) => (b[0].women ?? -1) - (a[0].women ?? -1)],
+  young: ['Youngest crowd first', (a, b) => (a[0].age ?? 99) - (b[0].age ?? 99)],
   com: ['Least commercial first', (a, b) => a[0].com - b[0].com],
   price: ['Cheapest first', (a, b) => (a[0].price.min ?? 999) - (b[0].price.min ?? 999)],
   near: ['Nearest to me', (a, b) => km(P[a[0].place]) - km(P[b[0].place])],
@@ -54,11 +56,11 @@ const SORTS = {
 function readUrl() {
   const q = new URLSearchParams(location.search);
   S.view = ['list', 'map', 'crowds'].includes(q.get('view')) ? q.get('view') : 'list'; S.day = q.get('day') || ''; S.q = q.get('q') || ''; S.sort = SORTS[q.get('sort')] ? q.get('sort') : 'time';
-  S.tags = new Set((q.get('tags') || '').split(',').filter(t => TAG[t])); S.saved = q.has('saved'); S.past = q.has('past'); S.open = q.get('e') || '';
+  S.tags = new Set((q.get('tags') || '').split(',').filter(t => TAG[t])); S.saved = q.has('saved'); S.past = q.has('past'); S.open = q.get('e') || ''; S.page = q.get('p') || ''; S.x = q.get('x') || 'women'; S.y = q.get('y') || 'age';
   if (S.day && S.day !== 'weekend' && S.day < TODAY) S.day = '';
 }
 function writeUrl() {
-  const q = []; if (S.view !== 'list') q.push('view=' + S.view); if (S.day) q.push('day=' + S.day); if (S.tags.size) q.push('tags=' + [...S.tags].join(',')); if (S.q) q.push('q=' + encodeURIComponent(S.q));
+  const q = []; if (S.view !== 'list') q.push('view=' + S.view); if (S.view === 'crowds') { if (S.page) q.push('p=' + S.page); if (S.x !== 'women' || S.y !== 'age') q.push('x=' + S.x, 'y=' + S.y); location.search === '?' + q.join('&') || history.replaceState(null, '', location.pathname + '?' + q.join('&')); return; } if (S.day) q.push('day=' + S.day); if (S.tags.size) q.push('tags=' + [...S.tags].join(',')); if (S.q) q.push('q=' + encodeURIComponent(S.q));
   if (S.sort !== 'time') q.push('sort=' + S.sort); if (S.saved) q.push('saved'); if (S.past) q.push('past'); if (S.open) q.push('e=' + S.open);
   history.replaceState(null, '', location.pathname + (q.length ? '?' + q.join('&') : ''));
 }
@@ -117,7 +119,7 @@ function drawList() {
 function drawFoot() {
   const past = E.filter(e => !e.next.length).length, latest = E.map(e => e.added).sort().at(-1);
   $('#foot').innerHTML = `<p>${E.filter(e => e.next.length).length} events, last gathered on ${longDate(latest)}. ${past ? `<button class="btn" data-act="past" aria-pressed="${S.past}">${icon('history')}${past} that already happened</button>` : ''} ${hidden.size ? `<button class="btn" data-act="unhide">${icon('eye')}Bring back ${hidden.size} hidden</button>` : ''}</p>
-    <p>Men and women are estimated from the profile photos of people who liked the posts, so they describe a crowd, never a person. The line on each bar is one standard error. <a href="https://github.com/LiorAvrahami/spontaneous-tlv/blob/main/docs/scanning.md">How it is measured</a>.</p>
+    <p>Men and women are estimated from the profile photos of people who liked the posts, so they describe a crowd, never a person. The line on each bar is one standard error. <a href="https://github.com/LiorAvrahami/spontaneous-tlv/blob/main/docs/reading-a-crowd.md">How it is measured</a>.</p>
     <p>Times and prices change. Open the source before you leave home. <a href="https://github.com/LiorAvrahami/spontaneous-tlv">Code and data on GitHub</a>. Icons by <a href="https://lucide.dev">Lucide</a>.</p>`;
 }
 async function draw() {
@@ -126,7 +128,7 @@ async function draw() {
   if (!wide) drawFilters();
   if (S.view === 'list') drawList();
   else if (S.view === 'map') { const m = await import('./map.js'); m.draw($('#main'), drawBar(hits().length), hits(), { P, open: id => { S.view = 'list'; S.open = id; S.sort = 'time'; draw(); } }); }
-  else { const m = await import('./crowds.js'); m.draw($('#main'), { C, E, P }); }
+  else { const m = await import('./crowds.js'); m.draw($('#main'), { C, E, S, go: (o, toOne) => { if (o.event) { S.view = 'list'; S.day = ''; S.tags.clear(); S.q = ''; S.sort = 'time'; S.open = o.event; drawTools(); return draw(); } const y = scrollY; Object.assign(S, o); draw().then(() => { const one = $('.one'); if (o.page && (toOne || innerWidth < 1000)) one.scrollIntoView({ block: 'start', behavior: 'smooth' }); else scrollTo({ top: y }); }); } }); }
 }
 
 /* ---------- actions ---------- */
@@ -139,7 +141,7 @@ function openEvent(id, scroll) {
   if (was && !scroll) { was.remove(); b.setAttribute('aria-expanded', 'false'); if (S.open === id) { S.open = ''; writeUrl(); } return true; }
   if (!was) slab.insertAdjacentHTML('beforeend', details(byId(id), ctx()));
   b.setAttribute('aria-expanded', 'true'); S.open = id; writeUrl();
-  if (scroll) { row.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); slab.classList.add('flash'); setTimeout(() => slab.classList.remove('flash'), 1700); }
+  if (scroll) { row.scrollIntoView({ block: 'start', behavior: !draw.done || matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); slab.classList.add('flash'); setTimeout(() => slab.classList.remove('flash'), 1700); }
   return true;
 }
 const closeMenus = () => document.querySelectorAll('.menu').forEach(m => { m.previousElementSibling?.setAttribute('aria-expanded', 'false'); m.remove(); });
@@ -175,6 +177,7 @@ document.addEventListener('click', ev => {
   if (t.closest('#home')) { ev.preventDefault(); resetAll(); S.view = 'list'; draw(); scrollTo({ top: 0 }); return; }
   if (!act) return;
   if (act === 'open') openEvent(e.id);
+  else if (act === 'crowd') { S.view = 'crowds'; S.page = e.account; S.open = ''; draw(); scrollTo({ top: 0 }); }
   else if (act === 'cal') calMenu(t.closest('button'), e, at);
   else if (act === 'ics' || act === 'icscourse') { const m = t.closest('.menu'); downloadIcs(e, P[e.place], act === 'icscourse' ? occurrences(e, e.start, 400).slice(0, e.meetings) : [m.querySelector('select')?.value || at]); closeMenus(); toast('Calendar file downloaded'); }
   else if (act === 'save') { const on = toggle(saved, 'saved', e.id); t.closest('button').setAttribute('aria-pressed', on); toast(on ? 'Saved' : 'Removed from saved'); }
@@ -201,6 +204,6 @@ const get = f => fetch('data/' + f, { cache: 'no-cache' }).then(r => { if (!r.ok
 try {
   [E, P, C] = await Promise.all([get('events.json'), get('places.json'), get('crowd.json')]);
   try { S.short = !!localStorage.getItem('short'); } catch { /* fine */ }
-  readUrl(); E.forEach(prepare); drawTools(); await draw();
+  setup(C); readUrl(); E.forEach(prepare); drawTools(); await draw(); draw.done = true;
 } catch (err) { console.error(err); $('#main').innerHTML = '<p class="empty">The event list did not load. Check your connection and reload the page.</p>'; }
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

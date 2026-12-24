@@ -18,7 +18,7 @@ export const GROUPS = [
   { id: 'size', name: 'Group size', tags: [
     ['small', 'Up to 25', 'user-round'], ['medium', '25 to 80', 'users'], ['big', 'Over 80', 'users-round']] },
   { id: 'crowd', name: 'Crowd', tags: [
-    ['morewomen', 'More women', 'venus'], ['balanced', 'Balanced', 'venus-and-mars'], ['moremen', 'More men', 'mars']] },
+    ['morewomen', 'More women', 'venus'], ['balanced', 'Balanced', 'venus-and-mars'], ['moremen', 'More men', 'mars'], ['younger', 'Younger', 'cake'], ['older', 'Older', 'cake'], ['regulars', 'Many regulars', 'house'], ['smiley', 'Lots of smiling', 'smile']] },
   { id: 'when', name: 'Time', tags: [
     ['weekend', 'Friday and Saturday', 'calendar-days'], ['early', 'Starts before 20:00', 'sunrise'], ['late', 'Starts after 22:00', 'moon-star']] },
   { id: 'area', name: 'Where', tags: [
