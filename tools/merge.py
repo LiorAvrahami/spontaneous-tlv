@@ -21,7 +21,7 @@ for i, e in E.items():
     need(e['place'] in P, 'unknown place ' + e['place']); need(DT.match(e['start']), 'bad start'); need(not e.get('end') or DT.match(e['end']) and e['end'] > e['start'], 'bad end')
     need(all(SPAN.match(d) for d in e.get('dates', [])), 'bad dates'); need(set(e['tags']) <= TAGS, f"unknown tags {set(e['tags']) - TAGS}")
     need(e['kind'] in ('once', 'dropin', 'course'), 'kind'); need(e['price']['kind'] in ('free', 'donation', 'paid'), 'price'); need(e['com'] in (1, 2, 3), 'com')
-    need(e['kind'] != 'course' or e.get('meetings'), 'a course needs its number of meetings'); need(any(e['links'].values()), 'no link')
+    need(e['kind'] != 'course' or e.get('meetings'), 'a course needs its number of meetings'); need(any(e['links'].values()), 'no link'); need(all(re.match(r'https?://\S+$', u) for u in e['links'].values() if u), 'a link is not an address')
     need(len(e['title']) <= 70, f"title is {len(e['title'])} characters"); need(len(e['what']) <= 330, f"text is {len(e['what'])} characters")
 if bad: print('\n'.join(bad)); sys.exit(1)
 L = sorted(E.values(), key=lambda e: (e['start'], e['id']))

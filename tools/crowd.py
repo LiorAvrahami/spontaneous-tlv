@@ -88,7 +88,7 @@ def main(src):
             if key == 'page':
                 if r['set'] not in names: sys.exit(f"Add {r['set']} to data/pages.json")
                 g = r['page']; k = g['unique'] * g['regulars'] / 100; was = pages.get(r['set'], {}); new.append(r['set'])
-                pages[r['set']] = {'name': names[r['set']], **sexes(part), 'people': g['unique'], 'regulars': g['regulars'], 'regse': round(100 * math.sqrt(max(k, 1) * (1 - g['regulars'] / 100)) / g['unique'], 1), 'date': r['date'], **profile(part, {k: U[k][a:a + n] for k in FL}), **({'near': was['near']} if 'near' in was else {})}
+                pages[r['set']] = {'name': names[r['set']]['name'], **sexes(part), 'people': g['unique'], 'regulars': g['regulars'], 'regse': round(100 * math.sqrt(max(k, 1) * (1 - g['regulars'] / 100)) / g['unique'], 1), 'date': r['date'], **profile(part, {k: U[k][a:a + n] for k in FL}), **({'near': was['near']} if 'near' in was else {})}
             else:
                 likes = r.get('likes', {}).get(key); posts[key] = {**sexes(part), 'likes': likes, 'page': r['set'], 'date': r['date'], 'age': ages(age_counts(part))}
     if (src / 'overlap.json').exists():

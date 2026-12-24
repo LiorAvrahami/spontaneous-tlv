@@ -10,8 +10,8 @@
 <meta property="og:image" content="https://lioravrahami.github.io/spontaneous-tlv/assets/img/share.png">
 <meta name="theme-color" content="#3A3F45">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/karantina-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/assistant-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/app.css">
@@ -25,7 +25,6 @@
     <span class="sign-ar" lang="ar" dir="rtl">شارع عفوي</span>
     <span class="sign-en">Spontaneous St.</span>
   </a>
-  <p class="lede">Small live things in Tel Aviv, Ramat Gan and Givatayim: jams, circles, markets, odd films. Each one was read at its source, with what it costs and who comes.</p>
   <nav class="views" id="views" aria-label="Views"></nav>
   <div class="tools" id="tools"></div>
 </header>
@@ -35,6 +34,7 @@
   <main id="main" tabindex="-1"><p class="empty">Loading the street.</p></main>
 </div>
 <footer class="foot" id="foot"></footer>
+<dialog class="popup" id="popup" aria-labelledby="popup-title"></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript><p class="empty">This page needs JavaScript to list the events. The raw list is in <a href="data/events.json">data/events.json</a>.</p></noscript>
 <script type="module" src="assets/js/app.js"></script>

@@ -3,6 +3,7 @@ import { icon } from './icons.js';
 import { esc, mfBar } from './card.js';
 import { METRICS, METRIC, show, pm, standsOut, hundred, link, pairAt } from './crowd.js';
 import { shortDate, timeOf, weekday, DAY } from './time.js';
+import { priceText } from './facts.js';
 
 const KINDS = { alone: ['user-round', 'alone in the photo'], couple: ['heart', 'with a partner'], group: ['users-round', 'with friends'], child: ['baby', 'with a child'], withpet: ['dog', 'with an animal'], pet: ['paw-print', 'an animal alone'], art: ['palette', 'a drawing or artwork'], thing: ['mountain', 'a place or an object'], logo: ['store', 'a business'], none: ['circle-user-round', 'no photo'] };
 const AGES = ['Under 25', '25 to 34', '35 to 49', '50 and up'];
@@ -16,12 +17,11 @@ const PAIR = ['women', 'young', 'smile', 'out', 'perform', 'company', 'bw'];
 const NS = 'http://www.w3.org/2000/svg', svg = (t, a = {}, kids = []) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); e.append(...kids); return e; };
 const ticks = (a, b, n = 6) => { const r = (b - a) / n, p = 10 ** Math.floor(Math.log10(r)), s = [1, 2, 5, 10].map(k => k * p).find(k => k >= r), o = []; for (let v = Math.ceil(a / s) * s; v <= b + 1e-9; v += s) o.push(+v.toFixed(6)); return o; };
 
-export function draw(main, { C, E, S, go, changed }) {
+export function draw(main, { C, E, S, go, changed, popup }) {
   let mode = S.mode;
   const id = C.pages[S.page] ? S.page : '', s = id ? C.pages[id] : C.all, x = METRIC[S.x] || METRIC.women, y = METRIC[S.y] && S.y !== x.id ? METRIC[S.y] : x.id === 'age' ? METRIC.women : METRIC.age;
   const opt = (v, not) => METRICS.map(m => `<option value="${m.id}" ${m === v ? 'selected' : ''} ${m === not ? 'disabled' : ''}>${m.name}</option>`).join('');
   main.innerHTML = `<div class="bar"><h1>Who comes</h1></div>
-  <p class="intro">Read from the profile photos of people who liked each page's posts: ${C.all.n.toLocaleString('en')} photos from ${Object.keys(C.pages).length} pages. It describes a crowd, never a person. <a href="https://github.com/LiorAvrahami/spontaneous-tlv/blob/main/docs/reading-a-crowd.md">How it is done and how accurate it is</a>.</p>
   <div class="who"><section class="panel cmap" aria-label="All crowds">
     <div class="modes" role="group" aria-label="How to show the pages">${[['map', 'chart-scatter', 'Compare'], ['net', 'waypoints', 'Shared people'], ['table', 'table-2', 'Table']].map(([m, i, t]) => `<button data-mode="${m}" aria-pressed="${mode === m}">${icon(i)}${t}</button>`).join('')}</div>
     <div class="axes" ${mode === 'net' ? 'hidden' : ''}><label>Across <select data-axis="x">${opt(x, y)}</select></label><button class="btn icon" data-swap aria-label="Swap the two axes" title="Swap the two axes">${icon('arrow-left-right')}</button><label>Up <select data-axis="y">${opt(y, x)}</select></label></div>
@@ -29,7 +29,7 @@ export function draw(main, { C, E, S, go, changed }) {
     <section class="panel one" aria-live="polite">${profile(id, s, C, E)}</section></div>`;
   const box = main.querySelector('.plot'), pts = Object.entries(C.pages).map(([k, p]) => ({ k, p, a: x.get(p), b: y.get(p) })).filter(q => q.a && q.b);
   const pick = k => go({ page: k === id ? '' : k }), rel = main.querySelector('.rel');
-  const paint = () => { if (mode === 'table') { drawTable(box, C, x, id); rel.textContent = `Sorted by ${x.name.toLowerCase()}. Press a name to look at one crowd.`; } else if (mode === 'net') rel.innerHTML = network(box, C, id, pick); else { scatter(box, pts, x, y, id, pick); rel.innerHTML = relation(pts, x, y); } };
+  const paint = () => { if (mode === 'table') { drawTable(box, C, x, id); rel.textContent = `Sorted by ${x.name.toLowerCase()}`; } else if (mode === 'net') rel.innerHTML = network(box, C, id, pick); else { scatter(box, pts, x, y, id, pick); rel.innerHTML = relation(pts, x, y); } };
   paint(); let w = box.clientWidth; draw.obs?.disconnect(); (draw.obs = new ResizeObserver(() => { if (box.clientWidth !== w) { w = box.clientWidth; paint(); } })).observe(box);
   const pair = main.querySelector('.pairs'); if (pair) pairs(pair, s, C);
   main.onchange = e => { const a = e.target.dataset.axis; if (a) go({ [a]: e.target.value }); };
@@ -38,7 +38,7 @@ export function draw(main, { C, E, S, go, changed }) {
     if (t.dataset.mode) { mode = S.mode = t.dataset.mode; changed(); main.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b === t)); main.querySelector('.axes').hidden = mode === 'net'; paint(); }
     else if ('swap' in t.dataset) go({ x: y.id, y: x.id });
     else if ('page' in t.dataset) go({ page: t.dataset.page }, true);
-    else if (t.dataset.event) go({ event: t.dataset.event });
+    else if ('up' in t.dataset) popup(`${esc(s.name)}: coming up`, upcoming(coming(id, E)));
   };
 }
 
@@ -46,7 +46,7 @@ export function draw(main, { C, E, S, go, changed }) {
 function relation(P, x, y) {
   const n = P.length, m = f => P.reduce((s, p) => s + f(p), 0) / n, ax = m(p => p.a.v), ay = m(p => p.b.v), c = m(p => (p.a.v - ax) * (p.b.v - ay)), r = c / Math.sqrt(m(p => (p.a.v - ax) ** 2) * m(p => (p.b.v - ay) ** 2)), e = (1 - r * r) / Math.sqrt(n - 1);
   const words = Math.abs(r) < 2 * e ? 'No clear link between the two' : `Pages with ${x.id === 'age' ? 'an older crowd' : `more “${esc(x.name.toLowerCase())}”`} tend to have ${y.id === 'age' ? (r > 0 ? 'an older' : 'a younger') + ' crowd' : `${r > 0 ? 'more' : 'less'} “${esc(y.name.toLowerCase())}”`}`;
-  return `${words} (r = ${r < 0 ? '−' : ''}${Math.abs(r).toFixed(2)} ± ${e.toFixed(2)}, ${n} pages). Press a dot to look at one crowd.`;
+  return `${words} (r = ${r < 0 ? '−' : ''}${Math.abs(r).toFixed(2)} ± ${e.toFixed(2)})`;
 }
 function scatter(box, P, X, Y, sel, pick) {
   const W = Math.max(300, box.clientWidth), H = Math.round(Math.min(560, Math.max(340, W * .8))), L = 46, R = 14, T = 12, B = 44; box.replaceChildren();
@@ -98,7 +98,7 @@ function network(box, C, sel, pick) {
   ids.forEach((k, i) => { const c = svg('circle', { cx: P[i][0], cy: P[i][1], r: k === sel ? 8 : 5.5, class: k === sel ? 'dot on' : 'dot', tabindex: 0, role: 'button', 'aria-label': `${C.pages[k].name}, tied to ${L.filter(l => l[0] === k || l[1] === k).map(l => C.pages[l[0] === k ? l[1] : l[0]].name).join(', ')}` }); c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(k); } }); d.append(c); T[i].setAttribute('x', P[i][0]); T[i].setAttribute('y', P[i][1] - 10); T[i].setAttribute('text-anchor', 'middle'); });
   el.addEventListener('click', e => { const r = el.getBoundingClientRect(), k = W / r.width, x = (e.clientX - r.left) * k, y = (e.clientY - r.top) * k, i = P.reduce((a, p, q) => Math.hypot(p[0] - x, p[1] - 5 - y) < Math.hypot(P[a][0] - x, P[a][1] - 5 - y) ? q : a, 0); if (Math.hypot(P[i][0] - x, P[i][1] - 5 - y) < 34) pick(ids[i]); });
   const alone = Object.entries(C.pages).filter(([k]) => !ids.includes(k)).sort((a, b) => a[1].name < b[1].name ? -1 : 1);
-  return `A line joins pages that the same people like. The thicker it is, the more they share compared with chance. <span class="alone">No strong tie: ${alone.map(([k, p]) => `<button data-page="${esc(k)}">${esc(p.name)}</button>`).join(', ')}.</span>`;
+  return `Thicker line: more people in common than chance. <span class="alone">No strong tie: ${alone.map(([k, p]) => `<button data-page="${esc(k)}">${esc(p.name)}</button>`).join(', ')}.</span>`;
 }
 function drawTable(box, C, by, sel) {
   const L = Object.entries(C.pages).sort((a, b) => (by.get(b[1])?.v ?? -1) - (by.get(a[1])?.v ?? -1));
@@ -106,20 +106,23 @@ function drawTable(box, C, by, sel) {
 }
 
 /* ---------- one crowd ---------- */
+const coming = (id, E) => id ? E.filter(e => e.account === id && e.next.length).sort((a, b) => a.next[0] < b.next[0] ? -1 : 1) : [];
+/** The popup behind "Coming up": one row per event, pressing it opens the event in the list. */
+const upcoming = L => `<div class="evs">${L.map(e => { const at = e.next[0]; return `<button data-event="${e.id}"><span class="plate ${[5, 6].includes(weekday(at)) ? 'wk' : ''}"><small>${DAY[weekday(at)].slice(0, 3)}</small><b>${shortDate(at)}</b></span><span><b>${esc(e.title)}</b><small>${timeOf(at)}, ${esc(priceText(e.price))}${e.next.length > 1 ? `, ${esc(e.kind === 'dropin' && e.schedule ? e.schedule : 'more dates')}` : ''}</small></span></button>`; }).join('')}</div>`;
 function profile(id, s, C, E) {
-  const cap = t => t[0].toUpperCase() + t.slice(1), out = id ? standsOut(s, 3).map(o => o.t) : [], K = C.kinds, H = hundred(s.kind), ev = id ? E.filter(e => e.account === id && e.next.length).sort((a, b) => a.next[0] < b.next[0] ? -1 : 1) : [];
+  const cap = t => t[0].toUpperCase() + t.slice(1), out = id ? standsOut(s, 3).map(o => o.t) : [], K = C.kinds, H = hundred(s.kind), ev = coming(id, E);
   const wall = K.flatMap((k, i) => Array(H[i]).fill(k)), age = s.age;
   return `<header><h2>${esc(s.name)}</h2>${id ? `<a class="btn" href="https://www.instagram.com/${esc(id)}/" target="_blank" rel="noopener">${icon('camera')}@${esc(id)}</a><button class="btn icon" data-page="" aria-label="Back to all pages together" title="Back to all pages together">${icon('x')}</button>` : ''}</header>
-  <p class="sum">${age ? `They look about <b>${Math.round(age.mean)}</b> on average.` : ''} ${out.length ? `Compared with the other pages: ${out.join(', ')}.` : id ? 'Close to the average page in everything else.' : 'Press a dot to look at one page.'} <small>${s.n.toLocaleString('en')} photos read${s.date ? ` on ${shortDate(s.date + 'T00:00')}` : ''}.</small></p>
-  ${mfBar(s, 'Men and women', `±${Math.max(1, Math.round(s.se))}`)}
+  <p class="sum">${cap([age && `about <b>${Math.round(age.mean)}</b> on average`, ...out].filter(Boolean).join(', '))}. <small>${s.n.toLocaleString('en')} photos${s.date ? `, ${shortDate(s.date + 'T00:00')}` : ''}</small></p>
+  ${mfBar(s, 'Men and women', `from likes, ±${Math.max(1, Math.round(s.se))}`)}
+  ${ev.length ? `<button class="btn up" data-up>${icon('calendar-days')}Coming up: ${ev.length} ${ev.length === 1 ? 'event' : 'events'}</button>` : ''}${id ? '' : '<p class="note">Press a dot to meet one crowd</p>'}
   <h3>If 100 of them came</h3>
   <div class="wall" role="img" aria-label="${K.map((k, i) => H[i] ? `${H[i]} ${KINDS[k][1]}` : '').filter(Boolean).join(', ')}">${wall.map(k => icon(KINDS[k][0], k === 'alone' ? '' : 'other')).join('')}</div>
   <ul class="wkey">${K.map((k, i) => H[i] ? `<li>${icon(KINDS[k][0], k === 'alone' ? '' : 'other')}<b>${H[i]}</b> ${KINDS[k][1]}</li>` : '').join('')}</ul>
-  ${age ? `<h3>Ages</h3><div class="ages" role="img" aria-label="${AGES.map((a, i) => `${a}: ${age.g[i]}%`).join(', ')}">${AGES.map((a, i) => `<div><span class="col"><i style="height:${Math.max(1, age.g[i])}%"></i>${id ? `<u style="bottom:${C.all.age.g[i]}%"></u>` : ''}<b style="bottom:${Math.max(id ? C.all.age.g[i] : 0, age.g[i])}%">${age.g[i]}%</b></span><small>${a}</small></div>`).join('')}</div>${id ? '<p class="note"><u class="avg"></u> the average of all pages. This is how old they look in the photo; all pages together can be off by up to 5 years.</p>' : '<p class="note">This is how old they look in the photo. It can be off by up to 5 years.</p>'}` : ''}
-  ${id ? `<h3>Compared with the other pages</h3><div class="strips">${METRICS.map(m => { const v = m.get(s); if (!v) return ''; const lo = m.min, w = m.max - m.min || 1, at = q => Math.max(0, Math.min(100, 4 + 92 * (q - lo) / w)); return `<div class="strip"><span class="nm">${icon(m.icon)}${esc(m.name)}</span><span class="track"><small>${Math.round(lo)}</small><span class="line">${Object.entries(C.pages).filter(([k]) => k !== id).map(([, p]) => m.get(p)).filter(Boolean).map(q => `<i style="left:${at(q.v).toFixed(1)}%"></i>`).join('')}<em style="left:${at(v.v - v.e).toFixed(1)}%;width:${(at(v.v + v.e) - at(v.v - v.e)).toFixed(1)}%"></em><b style="left:${at(v.v).toFixed(1)}%"></b></span><small>${Math.round(m.max)}</small></span><span class="val"><b>${show(m, v)}</b> ${pm(v)}</span></div>`; }).join('')}</div><p class="note">Each thin line is one of the other pages. The dot is ${esc(s.name)} with its margin of error.</p>` : ''}
+  ${age ? `<h3>Ages</h3><div class="ages" role="img" aria-label="${AGES.map((a, i) => `${a}: ${age.g[i]}%`).join(', ')}">${AGES.map((a, i) => `<div><span class="col"><i style="height:${Math.max(1, age.g[i])}%"></i>${id ? `<u style="bottom:${C.all.age.g[i]}%"></u>` : ''}<b style="bottom:${Math.max(id ? C.all.age.g[i] : 0, age.g[i])}%">${age.g[i]}%</b></span><small>${a}</small></div>`).join('')}</div><p class="note">${id ? '<u class="avg"></u> all pages. ' : ''}Can be off by up to 5 years</p>` : ''}
+  ${id ? `<h3>Compared with the other pages</h3><div class="strips">${METRICS.map(m => { const v = m.get(s); if (!v) return ''; const lo = m.min, w = m.max - m.min || 1, at = q => Math.max(0, Math.min(100, 4 + 92 * (q - lo) / w)); return `<div class="strip"><span class="nm">${icon(m.icon)}${esc(m.name)}</span><span class="track"><small>${Math.round(lo)}</small><span class="line">${Object.entries(C.pages).filter(([k]) => k !== id).map(([, p]) => m.get(p)).filter(Boolean).map(q => `<i style="left:${at(q.v).toFixed(1)}%"></i>`).join('')}<em style="left:${at(v.v - v.e).toFixed(1)}%;width:${(at(v.v + v.e) - at(v.v - v.e)).toFixed(1)}%"></em><b style="left:${at(v.v).toFixed(1)}%"></b></span><small>${Math.round(m.max)}</small></span><span class="val"><b>${show(m, v)}</b> ${pm(v)}</span></div>`; }).join('')}</div><p class="note"><i class="kd"></i> this page and its error <i class="kl"></i> the other pages</p>` : ''}
   <h3>What goes together in this crowd</h3><div class="pairs"></div>
-  ${s.near?.length ? `<h3>The same people also like</h3><div class="near">${s.near.slice(0, 8).map(([k, , , lift]) => `<button class="chip" data-page="${esc(k)}">${esc(C.pages[k].name)}<i>${lift < 10 ? lift.toFixed(1) : Math.round(lift)}×</i></button>`).join('')}</div><p class="note">How many times more shared people than two random pages have.</p>` : ''}
-  ${ev.length ? `<h3>Coming up here</h3><div class="evs">${ev.slice(0, 6).map(e => `<button data-event="${e.id}"><b>${DAY[weekday(e.next[0])].slice(0, 3)} ${shortDate(e.next[0])}, ${timeOf(e.next[0])}</b> ${esc(e.title)}</button>`).join('')}</div>` : ''}`;
+  ${s.near?.length ? `<h3>The same people also like</h3><div class="near">${s.near.slice(0, 8).map(([k, , , lift]) => `<button class="chip" data-page="${esc(k)}">${esc(C.pages[k].name)}<i>${lift < 10 ? lift.toFixed(1) : Math.round(lift)}×</i></button>`).join('')}</div><p class="note">${s.near[0][3] < 10 ? s.near[0][3].toFixed(1) : Math.round(s.near[0][3])}× means ${s.near[0][3] < 10 ? s.near[0][3].toFixed(1) : Math.round(s.near[0][3])} times more people in common than chance</p>` : ''}`;
 }
 
 /* ---------- links between properties inside one crowd ---------- */
