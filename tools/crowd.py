@@ -19,17 +19,16 @@ YES = [                                              # yes/no properties of peop
     ('company', lambda t: any(c in t[2:] for c in 'cgk')), ('animal', lambda t: 'a' in t[2:]), ('bw', None)]           # None = read by tools/photos.py
 KIND = ['alone', 'couple', 'group', 'child', 'withpet', 'pet', 'art', 'thing', 'logo', 'none']
 
-def sigma(m, f, total=None):
-    """One standard error of the share of men. `total` = everyone who liked the post, when the sample is a large part of them."""
+def sigma(m, f):
+    """One standard error of the share of men. The people who liked are a draw from everyone it could interest,
+    so 3 likes say little about who will come, also when all 3 were counted."""
     n = m + f
     if not n: return None
     p = (m + 1) / (n + 2) if n < 20 or not m or not f else m / n
-    v = p * (1 - p) / n
-    if total: v *= max(0, total - n) / max(1, total - 1)
-    return math.sqrt(v)
+    return math.sqrt(p * (1 - p) / n)
 
-def sexes(T, total=None):
-    m = sum(t[0] == 'M' for t in T); f = sum(t[0] == 'F' for t in T); s = sigma(m, f, total)
+def sexes(T):
+    m = sum(t[0] == 'M' for t in T); f = sum(t[0] == 'F' for t in T); s = sigma(m, f)
     return dict(n=len(T), m=m, f=f, se=None if s is None else round(100 * s, 1))
 
 def age_counts(T): return [sum(t[0] in 'MFU' and t[1] == g for t in T) for g in '123456']
@@ -91,7 +90,7 @@ def main(src):
                 g = r['page']; k = g['unique'] * g['regulars'] / 100; was = pages.get(r['set'], {}); new.append(r['set'])
                 pages[r['set']] = {'name': names[r['set']], **sexes(part), 'people': g['unique'], 'regulars': g['regulars'], 'regse': round(100 * math.sqrt(max(k, 1) * (1 - g['regulars'] / 100)) / g['unique'], 1), 'date': r['date'], **profile(part, {k: U[k][a:a + n] for k in FL}), **({'near': was['near']} if 'near' in was else {})}
             else:
-                likes = r.get('likes', {}).get(key); posts[key] = {**sexes(part, likes), 'likes': likes, 'page': r['set'], 'date': r['date'], 'age': ages(age_counts(part))}
+                likes = r.get('likes', {}).get(key); posts[key] = {**sexes(part), 'likes': likes, 'page': r['set'], 'date': r['date'], 'age': ages(age_counts(part))}
     if (src / 'overlap.json').exists():
         o = json.loads((src / 'overlap.json').read_text()); N = o['pages']; rate = sum(x for *_, x in o['pairs']) / sum(a[1] * b[1] for a, b in itertools.combinations(N, 2)); near = {k: {} for k, _ in N}
         for i, j, x in o['pairs']:
