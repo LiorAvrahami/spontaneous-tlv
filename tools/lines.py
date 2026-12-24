@@ -14,7 +14,7 @@ TAGS   +jazz,solo adds to the block's tags; jazz,solo replaces them
 LINKS  one address, or name=address name=address. A bare address becomes "tickets" for a paid event with a ticket shop, else "source"
 more   key=value; key=value   for place com size why kind meetings schedule until skip doors notes status lang account post faith repeat hours(default length) id tickets source instagram website whatsapp
 """
-import json, re, sys, pathlib, datetime, unicodedata
+import json, re, sys, pathlib, datetime, unicodedata, urllib.parse
 P = pathlib.Path('data/places.json'); places = json.loads(P.read_text()); used = {e['id'] for e in json.loads(pathlib.Path('data/events.json').read_text())}
 SHOP = re.compile(r'ticket|eventer|goshow|go-out|smarticket|leaan|eventbrite|tickchak|zygo|eventim|presentor|barby|kupat|billeto|eventbuzz|pres\.', re.I)
 LINKS = 'tickets form whatsapp telegram instagram website facebook playlist music source'.split()
@@ -55,9 +55,9 @@ for i, line in enumerate(open(sys.argv[1]), 1):
         if line[0] == '=': block = fields(line[1:]); continue
         f = [x.strip() for x in line.split(' | ')] + [''] * 7; b = {**block, **fields(f[6])}; e = {'title': f[1], 'what': f[2]}; e.update(when(f[0], float(b.pop('hours', 2.5))))
         e['price'] = price(f[3] or b.pop('price', '?')); b.pop('price', None); T = f[4].lstrip('+'); e['tags'] = list(dict.fromkeys(([] if f[4] and f[4][0] != '+' else b.get('tags', '').split(',')) + T.split(','))); e['tags'] = [t for t in e['tags'] if t]; b.pop('tags', None)
-        L = {k: b.pop(k) for k in LINKS if k in b}
+        L = {k: b.pop(k) for k in LINKS if k in b}; web = lambda u: urllib.parse.quote(u, safe="%/:?&=#@+,;~!$'()*")   # Hebrew addresses may be written as they look
         for x in f[5].split():
-            k, _, u = x.partition('='); L.update({k: u} if k in LINKS else {('tickets' if e['price']['kind'] == 'paid' and SHOP.search(x) else 'source'): x})
+            k, _, u = x.partition('='); L.update({k: web(u)} if k in LINKS else {('tickets' if e['price']['kind'] == 'paid' and SHOP.search(x) else 'source'): web(x)})
         e['links'] = L; e['com'] = int(b.pop('com', 2)); lo, _, hi = b.pop('size', '20-60').partition('-'); e['size'] = [int(lo), int(hi or lo)]
         if 'why' in b: e['sizeWhy'] = b.pop('why')
         if 'lang' in b: e['lang'] = b.pop('lang').split(',')
