@@ -2,7 +2,7 @@
 import { icon } from './icons.js';
 import { esc } from './card.js';
 import { mine, keep } from './store.js';
-const FORM = { url: 'https://docs.google.com/forms/d/e/1FAIpQLSdREsjQv7EQSiQLofBCyfbsreegXpx95Et9tqXqwjRN_Mwp_A/formResponse', entry: 'entry.239070455' };
+const FORM = { url: 'https://docs.google.com/forms/d/e/1FAIpQLSdREsjQv7EQSiQLofBCyfbsreegXpx95Et9tqXqwjRN_Mwp_A/formResponse', entry: 'entry.1130463708' };
 const PEOPLE = ['Under 10', '10 to 25', '25 to 50', '50 to 100', 'Over 100'], AGE = ['Under 25', '25 to 30', '30 to 35', '35 to 45', 'Over 45'], AGAIN = ['Yes', 'No'];
 const pick = (name, title, L) => `<fieldset><legend>${title}</legend><div class="picks">${L.map((t, i) => `<label><input type="radio" name="${name}" value="${i}"><span>${t}</span></label>`).join('')}</div></fieldset>`;
 

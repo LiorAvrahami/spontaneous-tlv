@@ -9,10 +9,17 @@ TAGS = set(re.findall(r"\['([a-z]+)',", pathlib.Path('assets/js/tags.js').read_t
 DT = re.compile(r'^\d{4}-\d\d-\d\dT\d\d:\d\d$'); SPAN = re.compile(r'^\d{4}-\d\d-\d\dT\d\d:\d\d(/\d{4}-\d\d-\d\dT\d\d:\d\d)?$')
 f = D / 'events.json'; E = {e['id']: e for e in json.loads(f.read_text())} if f.exists() else {}
 today = datetime.date.today().isoformat(); added = changed = 0
+def dates(e): return {d.split('/')[0] for d in e.get('dates', [e['start']])}
+def words(e): return set(re.findall(r'[a-z]{4,}', e['title'].lower()))
+def twin(e):   # the same thing under another id: same place and start time, or the same page and start time
+    for o in E.values():
+        if o['id'] != e['id'] and dates(o) & dates(e) and (o['place'] == e['place'] and (words(o) & words(e) or not words(e)) or set(filter(None, o['links'].values())) & {u for k, u in e['links'].items() if u and k in ('tickets', 'source')} and words(o) & words(e)): return o['id']
 for path in sys.argv[1:]:
     for line in open(path):
         if not line.strip(): continue
-        e = json.loads(line); old = E.get(e['id']); e['added'] = old['added'] if old else e.get('added', today)
+        e = json.loads(line); old = E.get(e['id']); same = None if old else twin(e)
+        if same: print(f"skipped {e['id']}: already there as {same}"); continue
+        e['added'] = old['added'] if old else e.get('added', today)
         e.pop('new', None); e.pop('cal', None); added += old is None; changed += old is not None and old != e; E[e['id']] = e
 bad = []
 for i, e in E.items():

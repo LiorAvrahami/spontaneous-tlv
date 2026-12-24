@@ -196,8 +196,9 @@ function evening(day) {
   for (const e of E) for (const at of e.next) if ((at >= a || day === TODAY && at < NOW) && at < b && matches(e, at)) out.push([e, at]);
   return out.sort(SORTS.time[1]);
 }
-let duo = null;
+let duo = null, asked = false;
 function drawTonight() {
+  if (S.from === 'me' && !here && !asked) { asked = true; locate(); }
   const day = S.day && S.day !== 'weekend' ? S.day : TODAY, now = day === TODAY ? NOW : null, main = $('#main'), from = S.from === 'me' && here ? here : (FROM[S.from] || FROM.center).slice(1), at = e => P[e.place].lat ? [P[e.place].lat, P[e.place].lon] : null;
   const far = e => at(e) ? quick(trip(from, at(e))) : 30, all = evening(day), H = now ? all.filter(([e, t]) => t > addMinutes(NOW, 180) || catchable(e, t, NOW, far(e))) : all.filter(([, t]) => t >= day + (weekday(day) > 4 ? 'T10:00' : 'T16:00'));
   const c = { ...ctx(), trip: (e, t) => tripHtml(from, P[e.place], t, now) }, group = (name, L) => L.length ? `<h2 class="part">${name}</h2>` + L.map(([e, t]) => card(e, t, c)).join('') : '';
@@ -296,7 +297,7 @@ document.addEventListener('click', ev => {
   if (!t.closest('.pop')) closeMenus();
   const tag = t.closest('[data-tag]'); if (tag) { const id = tag.dataset.tag; S.tags.has(id) ? S.tags.delete(id) : S.tags.add(id); if (S.tags.has(id) && TAG[id].group === 'wd') S.day = ''; S.open = ''; if (S.view === 'crowds') S.view = 'list'; draw(); if (!layer) toTop(); return; }
   const day = t.closest('[data-day]'); if (day) { S.day = S.day === day.dataset.day ? '' : day.dataset.day; S.past = false; S.open = ''; draw(); if (scrollY > 220) scrollTo({ top: $('#dates').offsetTop }); return; }
-  const v = t.closest('[data-view]'); if (v) { S.view = v.dataset.view; S.open = ''; if (S.view === 'tonight') { S.day = ''; S.past = false; } draw(); if (S.view === 'tonight') { scrollTo({ top: 0 }); if (S.from === 'me' && !here && !denied) locate(); } return; }
+  const v = t.closest('[data-view]'); if (v) { S.view = v.dataset.view; S.open = ''; if (S.view === 'tonight') { S.day = ''; S.past = false; } draw(); if (S.view === 'tonight') scrollTo({ top: 0 }); return; }
   const act = t.closest('[data-act]')?.dataset.act;
   if (t.closest('#home')) { ev.preventDefault(); resetAll(); S.view = 'list'; draw(); scrollTo({ top: 0 }); return; }
   const go = t.closest('[data-event]'); if (go) { goTo(go.dataset.event); return; }
