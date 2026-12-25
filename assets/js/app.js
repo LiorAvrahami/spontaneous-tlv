@@ -149,7 +149,7 @@ function drawTools() {
   $('#tools').innerHTML = `<label class="search" title="Search">${icon('search')}<input id="q" type="search" placeholder="Search" aria-label="Search events" value="${esc(S.q)}"></label>${b('saved', 'bookmark', 'Saved events', `aria-pressed="${S.saved}"`)}${b('theme', isDark() ? 'sun' : 'moon', themeText())}${b('about', 'info', 'About')}`;
 }
 function drawDates() {
-  const near = S.view === 'tonight', days = Array.from({ length: near ? 14 : 24 }, (_, i) => addDays(TODAY, i)), n = d => near ? evening(d).length : hits(d).length, plate = (v, small, big, count, cls = '') => `<button class="plate ${cls} ${count ? '' : 'none'}" data-day="${v}" aria-pressed="${S.day === v || near && !S.day && v === TODAY}" aria-label="${v && v !== 'weekend' ? longDate(v) : big}, ${count} events"><small>${small}</small><b>${big}</b><i>${count}</i></button>`;
+  const near = S.view === 'tonight', days = Array.from({ length: near ? 14 : 24 }, (_, i) => addDays(TODAY, i)), n = d => near ? evening(d).length : hits(d).length, plate = (v, small, big, count, cls = '') => `<button class="plate ${cls} ${count ? '' : 'none'}" data-day="${v}" aria-pressed="${S.day === v || near && !S.day && v === TODAY}" aria-label="${v && v !== 'weekend' ? longDate(v) : big}, ${many(count)}"><small>${small}</small><b>${big}</b><i>${count}</i></button>`;
   const keep = $('#dates').scrollLeft; const past = S.past; S.past = false;
   $('#dates').innerHTML = `<button class="plate fplate" data-act="fopen" aria-label="Filters${S.tags.size ? `, ${S.tags.size} on` : ''}">${icon('sliders-horizontal')}<small>${S.tags.size ? `${S.tags.size} on` : 'Filters'}</small></button>` + (near ? '' : plate('', 'Any', 'All days', hits('').length, 'word') + plate('weekend', 'Fri, Sat', 'Weekend', hits('weekend').length, 'word wk'))
     + days.map((d, i) => plate(d, i === 0 ? 'Today' : DAY[weekday(d)].slice(0, 3), shortDate(d), n(d), [5, 6].includes(weekday(d)) ? 'wk' : '')).join('');
@@ -166,7 +166,7 @@ function countTags(g) {
   return cnt;
 }
 /** The group of your own pages: there once you bookmarked one, or while one is used as a filter. */
-function pageGroup() { const ids = [...new Set([...myPages, ...[...S.tags.keys()].filter(t => TAG[t].group === 'page' && t !== 'mypages')])].filter(k => TAG[k]); return ids.length ? [{ ...PAGE_GROUP, tags: [...(myPages.size ? ['mypages'] : []), ...ids].map(k => [k]) }] : []; }
+function pageGroup() { const ids = [...new Set([...myPages, ...[...S.tags.keys()].filter(t => TAG[t].group === 'page' && t !== 'mypages')])].filter(k => TAG[k]); return ids.length ? [{ ...PAGE_GROUP, name: myPages.size ? PAGE_GROUP.name : 'Page', tags: [...(myPages.size ? ['mypages'] : []), ...ids].map(k => [k]) }] : []; }
 /** How many events the filters leave in this view, and in words; "Who comes" counts pages. */
 const total = () => S.view === 'crowds' ? Object.keys(byPage()).filter(k => C.pages[k]).length : S.view === 'tonight' ? evening(S.day && S.day !== 'weekend' ? S.day : TODAY).length : hits().length;
 function drawFilters() {
@@ -174,7 +174,7 @@ function drawFilters() {
   el.innerHTML = `<div class="fhead"><b>Filters</b>${S.tags.size ? `<button class="btn" data-act="clear">${icon('undo-2')}Clear ${S.tags.size}</button>` : ''}<button class="btn icon x" data-act="fdone" aria-label="Close the filters">${icon('x')}</button></div><div class="fbody">${recall('how', 0) ? '' : `<p class="note">${matchMedia('(hover:none)').matches ? 'Hold' : 'Right-click'} a filter for “and” or “not”</p>`}` + [...pageGroup(), ...GROUPS].map(g => {
     const cnt = countTags(g), n = id => `<i>${cnt[id] || 0}</i>`, zero = id => cnt[id] ? '' : 'zero', plate = (id, name, i) => { const how = S.tags.get(id), word = how && how !== 'any' ? WORD[how] : ''; return `<button class="wd ${i > 4 ? 'wk' : ''} ${zero(id)}" data-tag="${id}" aria-pressed="${!!how}" ${word ? `data-how="${how}"` : ''} aria-label="${word} ${name}, ${many(cnt[id] || 0)}"><b>${DAY[i].slice(0, 3)}</b>${word ? `<i>${word}</i>` : n(id)}</button>`; };
     return `<section class="fgroup"><h3>${g.name}</h3>${g.id === 'wd' ? `<div class="wds">${g.tags.map(([id, name], i) => plate(id, name, i)).join('')}</div>`
-      : `<div class="chips">${g.tags.map(([id]) => chip(id, S.tags.get(id), n(id), zero(id))).join('')}${g.id === 'page' ? `<button class="chip" data-act="yours">${icon('pen-line')}Edit</button>` : ''}</div>`}</section>`;
+      : `<div class="chips">${g.tags.map(([id]) => chip(id, S.tags.get(id), n(id), zero(id))).join('')}${g.id === 'page' && myPages.size ? `<button class="chip" data-act="yours">${icon('pen-line')}Edit</button>` : ''}</div>`}</section>`;
   }).join('') + `</div><button class="btn primary fdone" data-act="fdone">Show ${many(total(), S.view === 'crowds' ? 'page' : 'event')}</button>`;
   el.scrollTop = keep[0]; if (keep[1]) el.querySelector('.fbody').scrollTop = keep[1]; if (focus) el.querySelector(`[data-tag="${CSS.escape(focus)}"]`)?.focus({ preventScroll: true });
 }
