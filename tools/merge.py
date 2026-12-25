@@ -5,7 +5,7 @@ Usage: python3 tools/merge.py [new.jsonl ...]      without files it only checks 
 """
 import json, sys, re, pathlib, datetime, shutil, subprocess
 D = pathlib.Path('data'); P = json.loads((D / 'places.json').read_text())
-TAGS = set(re.findall(r"\['([a-z]+)',", pathlib.Path('assets/js/tags.js').read_text()))
+TAGS = set(re.findall(r"\['([a-z]+)',", pathlib.Path('assets/js/tags.js').read_text().split('PAGE_GROUP')[0]))
 DT = re.compile(r'^\d{4}-\d\d-\d\dT\d\d:\d\d$'); SPAN = re.compile(r'^\d{4}-\d\d-\d\dT\d\d:\d\d(/\d{4}-\d\d-\d\dT\d\d:\d\d)?$')
 f = D / 'events.json'; E = {e['id']: e for e in json.loads(f.read_text())} if f.exists() else {}
 today = datetime.date.today().isoformat(); added = changed = 0

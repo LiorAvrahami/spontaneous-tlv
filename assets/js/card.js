@@ -1,5 +1,5 @@
 import { icon } from './icons.js';
-import { TAG } from './tags.js';
+import { TAG, HOW } from './tags.js';
 import { timeOf, dayOf, longDate, shortDate, DAY, weekday, endOf } from './time.js';
 import { saved } from './store.js';
 import { METRIC, standsOut, estimate } from './crowd.js';
@@ -36,7 +36,10 @@ function countedHtml(e, C) {
 /** Age and the one thing that stands out most, in a line of words. */
 const facts = s => { const out = standsOut(s, 3).filter(o => o.m.id !== 'age').slice(0, 1); return `<p class="facts">${s.age ? `<span>${icon('cake')}about ${Math.round(s.age.mean)}</span>` : ''}${out.map(o => `<span>${icon(o.m.icon)}${o.t}</span>`).join('')}<button data-act="crowd">Meet this crowd</button></p>`; };
 
-const chip = (id, on) => TAG[id] ? `<button class="chip" data-tag="${id}" aria-pressed="${on.has(id)}">${icon(TAG[id].icon)}${esc(TAG[id].name)}</button>` : '';
+export const WORD = Object.fromEntries(HOW.map(h => [h[0], h[1]]));
+/** A filter as a button. `how`: any, all, not, or nothing when it is off. `more` comes after the name: a count or a cross. */
+export const chip = (id, how, more = '', cls = '') => { const T = TAG[id], word = how && how !== 'any'; return T ? `<button class="chip ${cls}" data-tag="${esc(id)}" aria-pressed="${!!how}" ${word ? `data-how="${how}"` : ''} ${T.note ? `title="${esc(T.note)}"` : ''}>${word ? `<em>${WORD[how]}</em> ` : icon(T.icon)}${esc(T.name)}${more}</button>` : ''; };
+export const PAGE_MARK = `<span class="mark pg" role="img" aria-label="From a page you bookmarked" title="From a page you bookmarked">${icon('bookmark')}</span>`;
 
 /** One event. `at` = the start time shown on the road. */
 export function card(e, at, ctx) {
@@ -49,7 +52,7 @@ export function card(e, at, ctx) {
   <div class="curb ${curb(e)}" title="${CURB[curb(e)]}"></div>
   <div class="cell"><article class="slab" id="e-${e.id}">
     <div class="body">
-      <h3><button data-act="open" aria-expanded="false">${titled(e.title)}</button>${isNew(e) ? '<span class="mark">New</span>' : ''}</h3>
+      <h3><button data-act="open" aria-expanded="false">${titled(e.title)}</button>${isNew(e) ? '<span class="mark">New</span>' : ''}${ctx.mine(e) ? PAGE_MARK : ''}</h3>
       <p class="meta"><span>${icon('map-pin')}${esc(p.name)}</span><span>${icon(TAG[e.price.kind].icon)}${esc(priceText(e.price))}${e.price.note && e.price.note.length < 62 ? ` <small>${esc(e.price.note)}</small>` : ''}</span>${e.size ? `<span>${icon('users')}${sizeText(e.size)}</span>` : ''}${e.kind === 'dropin' && when ? `<span>${icon('repeat')}${esc(when)}</span>` : ''}${e.kind === 'course' ? `<span class="mini">${icon('calendar-range')}${e.meetings} meetings</span>` : ''}${e.status ? `<span class="mini warn">${icon('triangle-alert')}Check first</span>` : ''}</p>
       ${ctx.trip ? ctx.trip(e, at) : ''}
       <p class="what">${esc(e.what)}</p>
@@ -57,7 +60,7 @@ export function card(e, at, ctx) {
       ${e.kind === 'once' && when ? `<p class="course">${icon('calendar-days')}<span>${esc(when)}</span></p>` : ''}
       ${e.status ? `<p class="check">${icon('triangle-alert')}<span><b>Check first.</b> ${esc(e.notes || '')}</span></p>` : ''}
       ${ctx.fit ? ctx.fit(e, at) : ''}
-      <div class="tagline">${shown.map(t => chip(t, tags)).join('')}</div>
+      <div class="tagline">${shown.map(t => chip(t, tags.get(t))).join('')}</div>
     </div>
     <div class="side"><div class="crowd">${crowdHtml(e, crowd)}</div>
       <div class="acts">
@@ -71,6 +74,9 @@ export function card(e, at, ctx) {
   </article></div></div>`;
 }
 
+/** Bookmark or hide a whole page. `pg`: {word: page or place, mine: is it bookmarked}; they act on the nearest data-key. */
+export const pageButtons = (pg, small) => [['pgsave', 'bookmark', 'Bookmark', `aria-pressed="${pg.mine}"`], ['pghide', 'ban', 'Hide', '']].map(([act, ic, w, more]) => `<button class="btn ${small ? 'icon' : ''}" data-act="${act}" ${more} ${small ? `aria-label="${w} ${pg.word}" title="${w} ${pg.word}"` : ''}>${icon(ic)}${small ? '' : `${w} ${pg.word}`}</button>`).join('');
+
 /** The part that opens when you press the title. */
 export function details(e, ctx) {
   const p = ctx.places[e.place], next = ctx.dates(e).slice(0, 8), q = encodeURIComponent([p.name, p.address, p.city].filter(Boolean).join(', '));
@@ -83,11 +89,12 @@ export function details(e, ctx) {
     e.lang?.length && ['Language', e.lang.map(l => ({ he: 'Hebrew', en: 'English', ar: 'Arabic', ru: 'Russian', es: 'Spanish', fr: 'French', uk: 'Ukrainian' }[l] || l)).join(', ')],
     next.length > 1 && ['Next dates', next.map(d => `${DAY[weekday(d)].slice(0, 3)} ${shortDate(d)}`).join(', ')],
   ].filter(Boolean);
+  const pg = ctx.page(e), one = `<button class="btn" data-act="hide">${icon('eye-off')}Hide event</button>`;
   return `<div class="more"><div><dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl></div>
     <div><h4>Links</h4><div class="links">
       ${p.lat ? `<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q}">${icon('navigation')}Directions</a>` : ''}
       ${linksOf(e, ctx.pages).filter(l => !['instagram', 'tickets'].includes(l.k)).map(l => `<a class="btn" target="_blank" rel="noopener" href="${esc(l.url)}">${icon(l.icon)}${esc(l.name)}</a>`).join('')}
-      ${ctx.was?.(e) ? `<button class="btn" data-act="was">${icon('thumbs-up')}I was there</button>` : ''}
-      <button class="btn" data-act="hide">${icon('eye-off')}Hide this event</button></div></div>${countedHtml(e, ctx.crowd)}</div>`;
+      ${ctx.was?.(e) ? `<button class="btn" data-act="was">${icon('thumbs-up')}I was there</button>` : ''}${pg ? '' : one}</div></div>
+    ${pg ? `<div data-key="${esc(pg.key)}"><h4>${esc(pg.name)}</h4><div class="links">${pageButtons(pg)}${pg.n > 1 ? `<button class="btn" data-only="${esc(pg.key)}">${icon('calendar-days')}All ${pg.n} events</button>` : ''}${one}</div></div>` : ''}${countedHtml(e, ctx.crowd)}</div>`;
 }
 export const dayHead = d => ({ en: `${DAY[weekday(d)]}`, date: shortDate(d), long: longDate(d) });

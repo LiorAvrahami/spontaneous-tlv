@@ -54,4 +54,5 @@ There are no automatic rounds. Lior stopped them on 24 December 2026, because a 
 - `links`: every useful address, once. Known keys: `tickets`, `form`, `whatsapp`, `telegram`, `instagram`, `website`, `facebook`, `playlist`, `music`, `source`. Any other key is shown as its own name, like `"Guided tours"`. Copy WhatsApp codes exactly and check them against the page.
 - `faith` describes the event itself in the organisers' own words. Never guess it about people.
 - Tags live in `assets/js/tags.js`. Weekday, start time, price, commercial level, commitment, size, crowd, area and language are worked out by the app, so don't add them by hand.
+- Every page and place is a filter too: `?tags=@amama_jazzroom` or `?tags=at:tami`. `not-` and `and-` before a tag mean "must not have" and "must have", as in `?tags=not-watch,solo`. Useful for a link to exactly what he asks for.
 - Titles are at most 70 characters and texts at most 330. Write plainly and say what happens, not how great it is. Lior finds long texts in the app itself tiring: explanations belong in About.

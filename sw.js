@@ -1,5 +1,5 @@
 // Newest version first; the last one you saw when there is no connection.
-const CACHE = 'spontaneous-7';
+const CACHE = 'spontaneous-8';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

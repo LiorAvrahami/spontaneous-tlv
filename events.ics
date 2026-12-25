@@ -7,24 +7,6 @@ X-WR-TIMEZONE:Asia/Jerusalem
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:schocken-27-202612231900@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261223T170000Z
-DTEND:20261223T210000Z
-SUMMARY:Schocken 27 open-building night
-LOCATION:Schocken 27\, Schocken 27\, Kiryat HaMelacha\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=schocken-27
-DESCRIPTION:A whole workshop building opened for one night: artists' studi
- os\, a performance space\, bachata\, boxing and vintage shops.\n\nPrice n
- ot listed\n\nWhatsApp group: https://chat.whatsapp.com/LFLjgiakGnN4ZyqlzO
- AUw7\nInstagram: https://www.instagram.com/p/DgaUZPBoDYj/\nWebsite: https
- ://linktr.ee/tatarbutkm\n@tatarbutkm: https://www.instagram.com/tatarbutk
- m/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=schocke
- n-27\n\nLikely M:F 28:72 ±10\nPage M:F 30:70 ±3 (@tatarbutkm\, 24.12.26
- )
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hatachana-bahnhof-ten-days-in-a-living-room-full-of-art-202612241700@s
  pontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -2605,7 +2587,7 @@ DESCRIPTION:Room for daydreams on the second floor: draw\, glue\, try\, ge
  MainItemPage.aspx?ItemID=42988&ListID=d7edbd99-5ed2-48be-b4cd-990641ad5f1
  e&WebID=3af57d92-807c-43c5-8d5f-6fd455eb2776\nIn the app: https://lioravr
  ahami.github.io/spontaneous-tlv/?e=melacha16-open-art-workshop-with-hadas
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2654,7 +2636,7 @@ DESCRIPTION:Colourful and a little challenging\, with Sima Shaul.\n\nFree\
  n\nSource: https://www.rokdim.co.il/session/6307cf384b20e0dd6bb61bf5\nIn 
  the app: https://lioravrahami.github.io/spontaneous-tlv/?e=atidim-free-fo
  lk-dancing-in-atidim-park
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2738,7 +2720,7 @@ DESCRIPTION:A couple-dance workshop and then circles\, with Pnina Klain.\n
  \n35 NIS\n\nSource: https://www.rokdim.co.il/session/5d483c934b20e03362e1
  9f7e\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ortgi
  v-monday-folk-dancing-in-givatayim
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2759,7 +2741,7 @@ DESCRIPTION:A Monday street hangout by the Carmel Market: reggae\, danceha
  ondays/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ou
  tside-mondays\n\nLikely M:F 31:69 ±7\nLikes: 26\nPost M:F 27:73 ±12\nPa
  ge M:F 37:63 ±4 (@outside.mondays\, 24.12.26)
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2812,7 +2794,7 @@ DESCRIPTION:Folk dances for pairs in which one sits and one stands. Specia
   watch\n\nSource: https://www.rokdim.co.il/session/611a32694b20e08972f40f
  4f\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=spivak-
  wheelchair-couple-dancing
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2981,7 +2963,7 @@ DESCRIPTION:A weekly class with drummers in the room\, taught by Adi Zalin
  bio-site\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=a
  fromonday\n\nLikely M:F 39:61 ±11\nPage M:F 43:57 ±4 (@adika.dance\, 24
  .12.26)
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3013,7 +2995,7 @@ DESCRIPTION:A regular evening with Erez Tubul.\n\n35 NIS\n\nSource: https:
  //www.rokdim.co.il/session/68e50a618a5c28be4d767f42\nIn the app: https://
  lioravrahami.github.io/spontaneous-tlv/?e=countrygiv-monday-folk-dancing-
  at-country-givatayim
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3116,7 +3098,7 @@ DESCRIPTION:A regular evening with Eli Segal.\n\n35 NIS\n\nSource: https:/
  /www.rokdim.co.il/session/5c0a41fc4b20e0797e61b2b8\nIn the app: https://l
  ioravrahami.github.io/spontaneous-tlv/?e=dekel-monday-folk-dancing-at-cou
  ntry-dekel
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3132,7 +3114,7 @@ DESCRIPTION:A regular evening with Yoel Mangadi.\n\n30 NIS\n\nSource: http
  s://www.rokdim.co.il/session/5acc83acdb5332773ca42625\nIn the app: https:
  //lioravrahami.github.io/spontaneous-tlv/?e=ahdut-monday-folk-dancing-at-
  ahdut
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3307,7 +3289,7 @@ DESCRIPTION:Circles and couples from every decade with Viktor Gabay.\n\n35
   NIS\n\nSource: https://www.rokdim.co.il/session/6184f11b4b20e0145a1894fb
  \nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=sportan-f
  olk-dancing-of-all-times-at-sportan
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3341,7 +3323,7 @@ DESCRIPTION:Jazz musicians turn up and play with whoever is there. Listen\
  ps://amamajazzroom.com\nIn the app: https://lioravrahami.github.io/sponta
  neous-tlv/?e=amama-jamama\n\nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@
  amama_jazzroom\, 24.12.26)
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -12002,6 +11984,23 @@ DESCRIPTION:Another Saturday morning of chamber music in a small house.\n\
  im.org.il/Kehilatayim_events/289156\nIn the app: https://lioravrahami.git
  hub.io/spontaneous-tlv/?e=yadlabanim-beethoven-s-sonatas-for-piano-and-ce
  llo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acropolis-nei-kung-inner-strength-in-movement-202702221745@spontaneous
+ -tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270222T154500Z
+DTEND:20270222T174500Z
+SUMMARY:Nei Kung: inner strength in movement
+LOCATION:New Acropolis House\, Salomon 7\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=acropolis-nei-kung-i
+ nner-strength-in-movement
+DESCRIPTION:A martial art that sees life as a work of art: body\, breath a
+ nd attention. At the volunteer school New Acropolis.\n\nPrice not listed\
+ n\nSource: https://www.newacropolis.org.il/event-details/nyy-qwng-kwh-pny
+ my-btnwh-2027-01-11-17-45\nIn the app: https://lioravrahami.github.io/spo
+ ntaneous-tlv/?e=acropolis-nei-kung-inner-strength-in-movement
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

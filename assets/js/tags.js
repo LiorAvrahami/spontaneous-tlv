@@ -1,4 +1,4 @@
-// The tag vocabulary. Tags of one group are "either/or"; different groups are combined with "and".
+// The tag vocabulary. Tags of one group are "either/or" and different groups are combined with "and", unless you choose otherwise for a tag (HOW).
 export const GROUPS = [
   { id: 'wd', name: 'Day of the week', tags: [
     ['sun', 'Sundays', 'calendar-days'], ['mon', 'Mondays', 'calendar-days'], ['tue', 'Tuesdays', 'calendar-days'], ['wed', 'Wednesdays', 'calendar-days'], ['thu', 'Thursdays', 'calendar-days'], ['fri', 'Fridays', 'calendar-days'], ['sat', 'Saturdays', 'calendar-days']] },
@@ -27,7 +27,11 @@ export const GROUPS = [
     ['center', 'Tel Aviv centre', 'map-pin'], ['south', 'Tel Aviv south', 'map-pin'], ['north', 'Tel Aviv north', 'map-pin'], ['jaffa', 'Jaffa', 'map-pin'], ['givatayim', 'Givatayim', 'map-pin'], ['ramatgan', 'Ramat Gan', 'map-pin'], ['gushdan', 'Rest of Gush Dan', 'map-pin']] },
   { id: 'lang', name: 'Language', tags: [['english', 'Works in English', 'globe']] },
 ];
+/** Whatever belongs to a page or a place, added while the app runs: every page is a tag too (app.js). */
+export const PAGE_GROUP = { id: 'page', name: 'Your pages', tags: [['mypages', 'All bookmarked', 'bookmark']] };
+/** The three ways to use a tag: [id, the word on it, in full, how it is written in the address]. */
+export const HOW = [['any', 'or', 'One of these', ''], ['all', 'and', 'Must have', 'and-'], ['not', 'not', 'Must not have', 'not-']];
 /** The tag of each weekday, Sunday first. */
 export const WEEKDAYS = GROUPS[0].tags.map(t => t[0]);
 export const TAG = {};
-for (const g of GROUPS) for (const [id, name, icon, note] of g.tags) TAG[id] = { id, name, icon, note, group: g.id };
+for (const g of [...GROUPS, PAGE_GROUP]) for (const [id, name, icon, note] of g.tags) TAG[id] = { id, name, icon, note, group: g.id };

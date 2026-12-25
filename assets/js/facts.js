@@ -2,6 +2,8 @@
 import { estimate } from './crowd.js';
 export const APP = 'https://lioravrahami.github.io/spontaneous-tlv/';
 
+/** "1 event", "12 events". */
+export const many = (n, w = 'event') => `${n} ${n === 1 ? w : w + 's'}`;
 export function priceText(p) {
   if (p.kind === 'free') return 'Free';
   const range = p.min == null ? '' : p.max && p.max !== p.min ? `${p.min} to ${p.max} NIS` : `${p.min} NIS`;
