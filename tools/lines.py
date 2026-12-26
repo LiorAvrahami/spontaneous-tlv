@@ -13,7 +13,8 @@ WHEN   2026-12-28 20:30-23:00     2026-12-28 20:30 (end is guessed)     2026-12-
 PRICE  free   donation   donation 50-100   70   70-90   ?         and a note after a colon: 70: cheaper in advance
 TAGS   +jazz,solo adds to the block's tags; jazz,solo replaces them
 LINKS  one address, or name=address name=address. A bare address becomes "tickets" for a paid event with a ticket shop, else "source"
-more   key=value; key=value   for place com size why kind meetings schedule until skip doors notes status lang account post faith repeat hours(default length) id tickets source instagram website whatsapp
+more   key=value; key=value   for place com size why kind meetings schedule until skip doors notes status lang account post faith repeat when where proof hours(default length) id tickets source instagram website whatsapp
+       when= and where= are required: the date, time and place exactly as the linked page gives them. proof= is that page, if it is not the first link
 """
 import json, re, sys, pathlib, datetime, unicodedata, urllib.parse
 P = pathlib.Path('data/places.json'); places = json.loads(P.read_text()); used = {e['id'] for e in json.loads(pathlib.Path('data/events.json').read_text())}
@@ -63,6 +64,7 @@ for i, line in enumerate(open(sys.argv[1]), 1):
         for x in f[5].split():
             k, _, u = x.partition('='); k, u = (k, full(u)) if k in LINKS else ('', full(x)); L[k or ('tickets' if e['price']['kind'] == 'paid' and SHOP.search(u) else 'source')] = web(u)
         e['links'] = L; e['com'] = int(b.pop('com', 2)); lo, _, hi = b.pop('size', '20-60').partition('-'); e['size'] = [int(lo), int(hi or lo)]
+        if 'when' in b or 'where' in b: e['proof'] = {'url': web(full(b.pop('proof', ''))) or next(iter(L.values())), 'when': b.pop('when', ''), 'where': b.pop('where', ''), 'seen': datetime.date.today().isoformat()}
         if 'why' in b: e['sizeWhy'] = b.pop('why')
         if 'lang' in b: e['lang'] = b.pop('lang').split(',')
         if 'skip' in b: e['skip'] = b.pop('skip').split(',')

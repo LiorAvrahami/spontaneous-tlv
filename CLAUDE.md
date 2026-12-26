@@ -19,6 +19,15 @@ Clubs, jams, board games, parties, markets, craft and weird things are all good.
 Never commit photos, usernames, names or per-person rows. Only totals. Never guess religion, education, origin, politics or sexual orientation of people, not even as a total.
 The error of the men and women share should be under 4 points for every page that lists enough people. With fewer than 156 recognisable people, read more photos: `IG.page({cap: 300})`.
 
+## The review rule (Lior, 26 December 2026)
+
+Before an event goes in, open every link you give it and ask: **is this enough for Lior to verify the time and the place?**
+1. The page must show the day or date, the hour and the place, and it must be clear that this is about now: a date with a year, a ticket date, a dated post. "Every Saturday" on an undated page is not enough.
+2. Compare it with your entry: how often (weekly or once a month?), the level, the hours, the address.
+3. If it is not enough, find and link a page that is. **If there is none, do not add the event.** `status: check` is not a way around this.
+
+`tools/merge.py` refuses a new event without `proof`: `{"url":"one of its links","when":"as the page says it","where":"as the page says it","seen":"2026-12-26"}`. Copy it from the page, never from memory or from a list. Look at repeating events again when `seen` is older than three months. Events without `proof` are from before this rule and still have to be reviewed.
+
 ## A round of gathering
 
 There are no automatic rounds. Lior stopped them on 24 December 2026, because a turn that starts by itself cannot use his Chrome. **Do not schedule any.** A round happens when he asks for one in the side panel.
