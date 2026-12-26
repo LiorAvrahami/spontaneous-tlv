@@ -1000,15 +1000,16 @@ UID:sporteque-free-folk-dancing-at-sporteque-on-saturday-202612261100@spon
 DTSTAMP:20261224T100000Z
 DTSTART:20261226T090000Z
 DTEND:20261226T120000Z
-SUMMARY:Free folk dancing at Sporteque on Saturday
+SUMMARY:Check first: Free folk dancing at Sporteque on Saturday
 LOCATION:Sporteque\, Rokach Boulevard 40\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=sporteque-free-folk-
  dancing-at-sporteque-on-saturday
 DESCRIPTION:Six teachers take turns leading circles and couples by the Yar
- kon.\n\nFree\n\nLook at the page before you go: sometimes a Saturday is s
- kipped\n\nSource: https://www.rokdim.co.il/session/6307d8014b20e08456b61b
- f5\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=sporteq
- ue-free-folk-dancing-at-sporteque-on-saturday
+ kon.\n\nFree\n\nCheck first: Look at the page before you go: sometimes a 
+ Saturday is skipped. Listed since 2022 on a page without dates\, so it ma
+ y have stopped. Call first.\n\nSource: https://www.rokdim.co.il/session/6
+ 307d8014b20e08456b61bf5\nIn the app: https://lioravrahami.github.io/spont
+ aneous-tlv/?e=sporteque-free-folk-dancing-at-sporteque-on-saturday
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1052,14 +1053,16 @@ UID:tausport-saturday-folk-dancing-at-the-university-202612261100@spontane
 DTSTAMP:20261224T100000Z
 DTSTART:20261226T090000Z
 DTEND:20261226T120000Z
-SUMMARY:Saturday folk dancing at the university
+SUMMARY:Check first: Saturday folk dancing at the university
 LOCATION:Tel Aviv University sports centre\, Chaim Levanon\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tausport-saturday-fo
  lk-dancing-at-the-university
 DESCRIPTION:Circles and couples in a big hall on a Saturday morning with M
- aik Varon.\n\n25 NIS\n\nSource: https://www.rokdim.co.il/session/5acc8394
- db5332153aa42632\nIn the app: https://lioravrahami.github.io/spontaneous-
- tlv/?e=tausport-saturday-folk-dancing-at-the-university
+ aik Varon.\n\n25 NIS\n\nCheck first: Listed since 2018 on a page without 
+ dates\, so it may have stopped. Call first.\n\nSource: https://www.rokdim
+ .co.il/session/5acc8394db5332153aa42632\nIn the app: https://lioravrahami
+ .github.io/spontaneous-tlv/?e=tausport-saturday-folk-dancing-at-the-unive
+ rsity
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1183,23 +1186,6 @@ DESCRIPTION:Tiny original plays on four stages at once\, even in the offic
  24 to 29 December\n\nTickets: https://www.tzavta.co.il/event/5257\nIn the
   app: https://lioravrahami.github.io/spontaneous-tlv/?e=tzavta-short-thea
  tre-marathon-28
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dekel-couple-dances-by-level-on-saturday-evening-202612261930@spontane
- ous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261226T173000Z
-DTEND:20261226T203000Z
-SUMMARY:Couple dances by level on Saturday evening
-LOCATION:Country Dekel\, Rabbi Kosovsky 69\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=dekel-couple-dances-
- by-level-on-saturday-evening
-DESCRIPTION:Workshops for beginners\, middle and advanced at Miri Akuni's 
- centre for couple dances.\n\n35 NIS\n\nSource: https://www.rokdim.co.il/s
- ession/5acc839edb53320d3da4258c\nIn the app: https://lioravrahami.github.
- io/spontaneous-tlv/?e=dekel-couple-dances-by-level-on-saturday-evening
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1368,14 +1354,15 @@ UID:ramatefal-nostalgia-folk-dancing-in-ramat-efal-202612262000@spontaneou
 DTSTAMP:20261224T100000Z
 DTSTART:20261226T180000Z
 DTEND:20261226T213000Z
-SUMMARY:Nostalgia folk dancing in Ramat Efal
+SUMMARY:Check first: Nostalgia folk dancing in Ramat Efal
 LOCATION:Ramat Efal sports hall\, HaOranim 1\, Ramat Gan
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ramatefal-nostalgia-
  folk-dancing-in-ramat-efal
 DESCRIPTION:Saturday evening with Eyal Ozeri\, free parking and hot drinks
- .\n\n35 NIS\n\nSource: https://www.rokdim.co.il/session/63db63bc4b20e0e50
- 9fc12f2\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ra
- matefal-nostalgia-folk-dancing-in-ramat-efal
+ .\n\n35 NIS\n\nCheck first: Listed since 2023 on a page without dates\, s
+ o it may have stopped. Call first.\n\nSource: https://www.rokdim.co.il/se
+ ssion/63db63bc4b20e0e509fc12f2\nIn the app: https://lioravrahami.github.i
+ o/spontaneous-tlv/?e=ramatefal-nostalgia-folk-dancing-in-ramat-efal
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT

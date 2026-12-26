@@ -7,266 +7,6 @@ X-WR-TIMEZONE:Asia/Jerusalem
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:hatachana-bahnhof-ten-days-in-a-living-room-full-of-art-202612241700@s
- pontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T150000Z
-DTEND:20261224T190000Z
-SUMMARY:Bahnhof: ten days in a living room full of art
-LOCATION:Park HaTachana\, Bahnhof exhibition\, the old Jaffa railway stati
- on\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hatachana-bahnhof-te
- n-days-in-a-living-room-full-of-art
-DESCRIPTION:A group show with live sets\, performances\, tattoos and wine 
- in Space 14 of the old station.\n\nFree\n\nInstagram: https://www.instagr
- am.com/p/DgpaVfau22b/\nWebsite: https://bahnhof.space\nIn the app: https:
- //lioravrahami.github.io/spontaneous-tlv/?e=hatachana-bahnhof-ten-days-in
- -a-living-room-full-of-art
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mitzpor-market-202612241700@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T150000Z
-DTEND:20261224T200000Z
-SUMMARY:Christmas market in the Mitzpor courtyard
-LOCATION:Mitzpor\, Heinrich Mendelssohn 15 (parking: Ofer Cohen 4)\, Tel A
- viv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=mitzpor-market
-DESCRIPTION:Small food makers\, art and design stalls\, a bar and someone 
- playing records\, in a courtyard in south Tel Aviv.\n\nFree\n\nWhatsApp g
- roup: https://chat.whatsapp.com/F6u6F8vnOhCDclkeaFRDgN\nInstagram: https:
- //www.instagram.com/p/DhLDURltwsO/\n@mitzportlv: https://www.instagram.co
- m/mitzportlv/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv
- /?e=mitzpor-market\n\nLikely M:F 18:82 ±3\nLikes: 860\nPost M:F 16:84 ±
- 4\nPage M:F 25:75 ±3 (@mitzportlv\, 24.12.26)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:enav-sparks-festival-13-shows-by-new-voices-202612241800@spontaneous-t
- lv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T160000Z
-DTEND:20261224T210000Z
-SUMMARY:Sparks Festival: 13 shows by new voices
-LOCATION:Enav Cultural Center\, Ibn Gabirol 71\, roof of Gan HaIr\, Tel Av
- iv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=enav-sparks-festival
- -13-shows-by-new-voices
-DESCRIPTION:Young musicians on two stages\, on a roof in the middle of the
-  city.\n\n45 to 65 NIS. 45 with a Digitel card\n\nInstagram: https://www.
- instagram.com/p/Dgc_7m9iLa0/\nIn the app: https://lioravrahami.github.io/
- spontaneous-tlv/?e=enav-sparks-festival-13-shows-by-new-voices
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:immanuel-christmas-eve-202612241800@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T160000Z
-DTEND:20261224T173000Z
-SUMMARY:Christmas Eve at Immanuel Church
-LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=immanuel-christmas-e
- ve
-DESCRIPTION:A Christmas Eve service in a wooden-ceilinged 1904 Lutheran ch
- urch\, then hot wine and gingerbread next door. There are two identical s
- ervices\, so come early.\n\nFree\n\nWebsite: https://www.immanuelchurch-j
- affa.com/\nSource: https://christmasil.com/en/\nIn the app: https://liora
- vrahami.github.io/spontaneous-tlv/?e=immanuel-christmas-eve
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hillsong-christmas-202612241900@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T170000Z
-DTEND:20261224T200000Z
-SUMMARY:Hillsong Christmas Eve dinner
-LOCATION:Hillsong Israel\, Yehuda HaLevi 43\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hillsong-christmas
-DESCRIPTION:A community dinner and then a worship service with a full band
- . They ask you to say whether you will bring a dish.\n\nFree. Register fi
- rst\n\nSign up: https://hillsongisrael.churchcenter.com/people/forms/1378
- 091\nWhatsApp channel: https://whatsapp.com/channel/0029Vb7Yp4b6mYPDt6OQH
- 22b\nTelegram: https://t.me/hillsongisrael\nInstagram: https://www.instag
- ram.com/p/DhAQM8poEag/\nWebsite: https://hillsong.com/israel\n@hillsongis
- rael: https://www.instagram.com/hillsongisrael/\nIn the app: https://lior
- avrahami.github.io/spontaneous-tlv/?e=hillsong-christmas\n\nLikely M:F 28
- :72 ±6\nLikes: 45\nPost M:F 21:79 ±8\nPage M:F 39:61 ±4 (@hillsongisra
- el\, 24.12.26)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tami-sonic-202612241900@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T170000Z
-DTEND:20261224T210000Z
-SUMMARY:TAMI Sonic: play with noise
-LOCATION:TAMI hackerspace\, Schocken 19\, Kiryat HaMelacha\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tami-sonic
-DESCRIPTION:People in a hackerspace bring synths\, circuits and instrument
- s and make sound together. Come to listen or to try things.\n\nFree. A do
- nation to the space is welcome\n\nWebsite: https://telavivmakers.org\nMee
- tup: https://www.meetup.com/tel-aviv-makers-tami/events/317703954/\nIn th
- e app: https://lioravrahami.github.io/spontaneous-tlv/?e=tami-sonic
-RRULE:FREQ=WEEKLY;INTERVAL=2;COUNT=5
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tzavta-short-theatre-marathon-28-202612241900@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T170000Z
-DTEND:20261224T210000Z
-SUMMARY:Check first: Short theatre marathon #28
-LOCATION:Tzavta Theatre\, Ibn Gabirol 30\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tzavta-short-theatre
- -marathon-28
-DESCRIPTION:Tiny original plays on four stages at once\, even in the offic
- e and at the bar.\n\nPrice not listed\n\nCheck first: The dates run from 
- 24 to 29 December\n\nTickets: https://www.tzavta.co.il/event/5257\nIn the
-  app: https://lioravrahami.github.io/spontaneous-tlv/?e=tzavta-short-thea
- tre-marathon-28
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:givgallery-exhibition-opening-givatayim-street-art-202612241930@sponta
- neous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T173000Z
-DTEND:20261224T193000Z
-SUMMARY:Exhibition opening: Givatayim\, street art
-LOCATION:Givatayim Municipal Gallery\, HaShomer 7\, Givatayim
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=givgallery-exhibitio
- n-opening-givatayim-street-art
-DESCRIPTION:Elad Greenberg has been painting the walls of the city's schoo
- ls for years. Now the walls come inside.\n\nFree\n\nSource: https://event
- s.kehilatayim.org.il/Kehilatayim_events/284759\nIn the app: https://liora
- vrahami.github.io/spontaneous-tlv/?e=givgallery-exhibition-opening-givata
- yim-street-art
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:immanuel-christmas-eve-202612242000@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T180000Z
-DTEND:20261224T193000Z
-SUMMARY:Christmas Eve at Immanuel Church
-LOCATION:Immanuel Church\, Beer Hoffman 15\, German Colony\, Jaffa
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=immanuel-christmas-e
- ve
-DESCRIPTION:A Christmas Eve service in a wooden-ceilinged 1904 Lutheran ch
- urch\, then hot wine and gingerbread next door. There are two identical s
- ervices\, so come early.\n\nFree\n\nWebsite: https://www.immanuelchurch-j
- affa.com/\nSource: https://christmasil.com/en/\nIn the app: https://liora
- vrahami.github.io/spontaneous-tlv/?e=immanuel-christmas-eve
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cca-fun-guy-202612242000@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T180000Z
-DTEND:20261224T203000Z
-SUMMARY:Christmas in Fun-Guy
-LOCATION:Center for Contemporary Art\, Tsadok HaCohen 2a\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=cca-fun-guy
-DESCRIPTION:An art centre stays open late inside its exhibition: performan
- ces by Shay-Lee Uziel and Avigayil Rose\, live video\, a DJ and mulled wi
- ne.\n\n20 NIS. The museum ticket covers everything\n\nTickets: https://ww
- w.secrettelaviv.com/tickets/christmas-in-fun-guy-center-for-contemporary-
- art\nWebsite: https://cca.org.il\nIn the app: https://lioravrahami.github
- .io/spontaneous-tlv/?e=cca-fun-guy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:matmon-tim-robinson-202612242000@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T180000Z
-DTEND:20261224T200000Z
-SUMMARY:"I think you should come to this event": Tim Robinson worship nigh
- t
-LOCATION:Matmon\, Beit Romano\, 1st floor\, Derech Yafo 9\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=matmon-tim-robinson
-DESCRIPTION:Two hours of cringe sketches from I Think You Should Leave\, w
- atched together in a small room with a bar. An odd alternative for Christ
- mas Eve.\n\n40 NIS\n\nTickets: https://matmon.space/events/i-think-you-sh
- ould-come-to-this-event\nInstagram: https://www.instagram.com/matmon.spac
- e/\nWebsite: https://matmon.space/program\nIn the app: https://lioravraha
- mi.github.io/spontaneous-tlv/?e=matmon-tim-robinson\n\nLikely M:F 30:70 
- ±10\nPage M:F 32:68 ±4 (@matmon.space\, 24.12.26)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:migdalor-the-holiday-202612242000@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T180000Z
-DTEND:20261224T203000Z
-SUMMARY:The Holiday\, outdoors under blankets
-LOCATION:Migdalor Cafe\, Reading Park\, Rehavam Ze'evi 1\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=migdalor-the-holiday
-DESCRIPTION:A Christmas romance on a screen by the lighthouse\, with heate
- rs\, blankets and warm sangria.\n\nFree. Bring a folding chair or a mat\n
- \nWhatsApp group: https://chat.whatsapp.com/Cqqz8s7o9KU7e2kKHgO2z2\nInsta
- gram: https://www.instagram.com/p/DhDc708vJSB/\n@migdalortlv: https://www
- .instagram.com/migdalortlv/\nIn the app: https://lioravrahami.github.io/s
- pontaneous-tlv/?e=migdalor-the-holiday\n\nLikely M:F 12:88 ±2\nLikes: 60
- 7\nPost M:F 10:90 ±2\nPage M:F 21:79 ±3 (@migdalortlv\, 24.12.26)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:rising-muse-202612242000@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T180000Z
-DTEND:20261224T200000Z
-SUMMARY:Figure sketching: Russian avant-garde
-LOCATION:Rising Muse\, Montefiore 37\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=rising-muse
-DESCRIPTION:Draw a model dressed in the shapes of the Russian avant-garde.
-  Paper and colours are there\, and nobody expects you to know how to draw
- .\n\nPrice not listed. Message them to book\; the first ten tickets are c
- heaper\n\nInstagram: https://www.instagram.com/p/Dg7FlMzINmA/\nWebsite: h
- ttps://rising-muse.com/figure-sketching-night/\n@rising_muse: https://www
- .instagram.com/rising_muse/\nIn the app: https://lioravrahami.github.io/s
- pontaneous-tlv/?e=rising-muse\n\nLikely M:F 24:76 ±6\nLikes: 28\nPost M:
- F 32:68 ±11\nPage M:F 21:79 ±3 (@rising_muse\, 24.12.26)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tarab-live-202612242000@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T180000Z
-DTEND:20261224T220000Z
-SUMMARY:Tarab: free live world music
-LOCATION:Tarab\, Rabbi Akiva 3\, Kerem HaTeimanim\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tarab-live
-DESCRIPTION:The bar of a Middle-Eastern music school. A different band eve
- ry night\, free\, walk in whenever you like.\n\nFree\n\n30.12 is the Amir
-  Trio\, 31.12 an end-of-year songwriters' night.\n\nWhatsApp group: https
- ://chat.whatsapp.com/Dil3x9HggR66Kvrd1IioSH\nInstagram: https://www.insta
- gram.com/p/DhGFJL_I09R/\nWebsite: https://tarabtlv.com/\n@tarabtlv: https
- ://www.instagram.com/tarabtlv/\nIn the app: https://lioravrahami.github.i
- o/spontaneous-tlv/?e=tarab-live\n\nLikely M:F 43:57 ±7\nLikes: 29+\nPost
-  M:F 45:55 ±11\nPage M:F 47:53 ±4 (@tarabtlv\, 24.12.26)
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=6
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:amama-ido-haimovich-trio-202612242030@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T183000Z
-DTEND:20261224T201500Z
-SUMMARY:Ido Haimovich Trio
-LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-ido-haimovich-
- trio
-DESCRIPTION:Three close friends who usually accompany others play their ow
- n free and curious jazz.\n\nPrice not listed\nDoors 20:00\n\nTickets: htt
- ps://www.goshow.co.il/pages/place/1780\nInstagram: https://www.instagram.
- com/amama_jazzroom/\nWebsite: https://amamajazzroom.com\nIn the app: http
- s://lioravrahami.github.io/spontaneous-tlv/?e=amama-ido-haimovich-trio\n\
- nLikely M:F 50:50 ±11\nPage M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dekel-capital-latina-thursday-salsa-and-bachata-202612242100@spontaneo
  us-tlv
 DTSTAMP:20261224T100000Z
@@ -282,58 +22,6 @@ DESCRIPTION:Lessons for all levels\, beginners too\, then two halls of dan
  and-party/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e
  =dekel-capital-latina-thursday-salsa-and-bachata
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hoodna-the-fragile-stand-up-evening-78-202612242100@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T190000Z
-DTEND:20261224T210000Z
-SUMMARY:The Fragile Stand-Up Evening #78
-LOCATION:Hoodna Bar\, Abarbanel 13\, Florentin\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hoodna-the-fragile-s
- tand-up-evening-78
-DESCRIPTION:A sweet stand-up marathon that happens every second week\, wit
- h Maya Brandwein\, Sara Midzgorski and surprises.\n\nPrice not listed\n\n
- Source: https://chillz.com/en/shavriri78\nIn the app: https://lioravraham
- i.github.io/spontaneous-tlv/?e=hoodna-the-fragile-stand-up-evening-78
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:radical-nightmare-202612242100@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T190000Z
-DTEND:20261224T202000Z
-SUMMARY:The Nightmare Before Christmas at Radical
-LOCATION:Beit Radical\, HaTehiya 27\, corner of Herzl\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=radical-nightmare
-DESCRIPTION:Tim Burton's stop-motion Christmas film on the big screen\, on
-  Christmas Eve itself. In English with Hebrew subtitles.\n\n40 NIS. Free 
- for Radical members\nDoors 20:30\n\nTickets: https://radical.org.il/produ
- ct/the-nightmare-before-christmas/\nWhatsApp group: https://chat.whatsapp
- .com/JzclP8tQQta9JRGUkzguXA\nInstagram: https://www.instagram.com/radical
- _idea_house/\nWebsite: https://radical.org.il/calendar/\nIn the app: http
- s://lioravrahami.github.io/spontaneous-tlv/?e=radical-nightmare\n\nLikely
-  M:F 36:64 ±11\nPage M:F 40:60 ±4 (@radical_idea_house\, 24.12.26)
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hameretz2-kosta-kaplan-the-angriest-dog-in-the-world-202612242130@spon
- taneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T193000Z
-DTEND:20261224T220000Z
-SUMMARY:Kosta Kaplan: the angriest dog in the world
-LOCATION:HaMeretz 2\, Shvil HaMeretz 2\, Kiryat HaMelacha\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hameretz2-kosta-kapl
- an-the-angriest-dog-in-the-world
-DESCRIPTION:Sharp and funny songs with a band\, one year after the album a
- nd now on vinyl.\n\nPrice not listed\nDoors 20:30\n\nWhatsApp group: http
- s://chat.whatsapp.com/IZz9fuWQp1q4eK6uAfWoxa\nInstagram: https://www.inst
- agram.com/hameretz2/\nWebsite: https://hameretz2.org/\nSource: https://ha
- meretz2.org/e/kosta/\nIn the app: https://lioravrahami.github.io/spontane
- ous-tlv/?e=hameretz2-kosta-kaplan-the-angriest-dog-in-the-world\n\nLikely
-  M:F 41:59 ±11\nPage M:F 45:55 ±4 (@hameretz2\, 24.12.26)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -399,21 +87,6 @@ DESCRIPTION:Everything that was on your iPod: Britney\, Rihanna\, 50 Cent\
  , Lady Gaga. Two DJs until late.\n\nPrice not listed\n\nTickets: https://
  go-out.co/event/1795952490745\nIn the app: https://lioravrahami.github.io
  /spontaneous-tlv/?e=ozen-millennium-christmas-party-back-to-the-2000s
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:papaito-deathcore-charity-night-202612242200@spontaneous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261224T200000Z
-DTEND:20261224T215000Z
-SUMMARY:Deathcore charity night
-LOCATION:Papaito\, Tel Aviv\, address on their page\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=papaito-deathcore-ch
- arity-night
-DESCRIPTION:The local deathcore scene plays for a good cause. Heavy\, loud
-  and friendly.\n\nPrice not listed\n\nInstagram: https://www.instagram.co
- m/p/DfwfPE6CWwl/\nIn the app: https://lioravrahami.github.io/spontaneous-
- tlv/?e=papaito-deathcore-charity-night
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1472,15 +1145,16 @@ UID:sporteque-free-folk-dancing-at-sporteque-on-saturday-202612261100@spon
 DTSTAMP:20261224T100000Z
 DTSTART:20261226T090000Z
 DTEND:20261226T120000Z
-SUMMARY:Free folk dancing at Sporteque on Saturday
+SUMMARY:Check first: Free folk dancing at Sporteque on Saturday
 LOCATION:Sporteque\, Rokach Boulevard 40\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=sporteque-free-folk-
  dancing-at-sporteque-on-saturday
 DESCRIPTION:Six teachers take turns leading circles and couples by the Yar
- kon.\n\nFree\n\nLook at the page before you go: sometimes a Saturday is s
- kipped\n\nSource: https://www.rokdim.co.il/session/6307d8014b20e08456b61b
- f5\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=sporteq
- ue-free-folk-dancing-at-sporteque-on-saturday
+ kon.\n\nFree\n\nCheck first: Look at the page before you go: sometimes a 
+ Saturday is skipped. Listed since 2022 on a page without dates\, so it ma
+ y have stopped. Call first.\n\nSource: https://www.rokdim.co.il/session/6
+ 307d8014b20e08456b61bf5\nIn the app: https://lioravrahami.github.io/spont
+ aneous-tlv/?e=sporteque-free-folk-dancing-at-sporteque-on-saturday
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1524,14 +1198,16 @@ UID:tausport-saturday-folk-dancing-at-the-university-202612261100@spontane
 DTSTAMP:20261224T100000Z
 DTSTART:20261226T090000Z
 DTEND:20261226T120000Z
-SUMMARY:Saturday folk dancing at the university
+SUMMARY:Check first: Saturday folk dancing at the university
 LOCATION:Tel Aviv University sports centre\, Chaim Levanon\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tausport-saturday-fo
  lk-dancing-at-the-university
 DESCRIPTION:Circles and couples in a big hall on a Saturday morning with M
- aik Varon.\n\n25 NIS\n\nSource: https://www.rokdim.co.il/session/5acc8394
- db5332153aa42632\nIn the app: https://lioravrahami.github.io/spontaneous-
- tlv/?e=tausport-saturday-folk-dancing-at-the-university
+ aik Varon.\n\n25 NIS\n\nCheck first: Listed since 2018 on a page without 
+ dates\, so it may have stopped. Call first.\n\nSource: https://www.rokdim
+ .co.il/session/5acc8394db5332153aa42632\nIn the app: https://lioravrahami
+ .github.io/spontaneous-tlv/?e=tausport-saturday-folk-dancing-at-the-unive
+ rsity
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1655,23 +1331,6 @@ DESCRIPTION:Tiny original plays on four stages at once\, even in the offic
  24 to 29 December\n\nTickets: https://www.tzavta.co.il/event/5257\nIn the
   app: https://lioravrahami.github.io/spontaneous-tlv/?e=tzavta-short-thea
  tre-marathon-28
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dekel-couple-dances-by-level-on-saturday-evening-202612261930@spontane
- ous-tlv
-DTSTAMP:20261224T100000Z
-DTSTART:20261226T173000Z
-DTEND:20261226T203000Z
-SUMMARY:Couple dances by level on Saturday evening
-LOCATION:Country Dekel\, Rabbi Kosovsky 69\, Tel Aviv
-URL:https://lioravrahami.github.io/spontaneous-tlv/?e=dekel-couple-dances-
- by-level-on-saturday-evening
-DESCRIPTION:Workshops for beginners\, middle and advanced at Miri Akuni's 
- centre for couple dances.\n\n35 NIS\n\nSource: https://www.rokdim.co.il/s
- ession/5acc839edb53320d3da4258c\nIn the app: https://lioravrahami.github.
- io/spontaneous-tlv/?e=dekel-couple-dances-by-level-on-saturday-evening
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1840,14 +1499,15 @@ UID:ramatefal-nostalgia-folk-dancing-in-ramat-efal-202612262000@spontaneou
 DTSTAMP:20261224T100000Z
 DTSTART:20261226T180000Z
 DTEND:20261226T213000Z
-SUMMARY:Nostalgia folk dancing in Ramat Efal
+SUMMARY:Check first: Nostalgia folk dancing in Ramat Efal
 LOCATION:Ramat Efal sports hall\, HaOranim 1\, Ramat Gan
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ramatefal-nostalgia-
  folk-dancing-in-ramat-efal
 DESCRIPTION:Saturday evening with Eyal Ozeri\, free parking and hot drinks
- .\n\n35 NIS\n\nSource: https://www.rokdim.co.il/session/63db63bc4b20e0e50
- 9fc12f2\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ra
- matefal-nostalgia-folk-dancing-in-ramat-efal
+ .\n\n35 NIS\n\nCheck first: Listed since 2023 on a page without dates\, s
+ o it may have stopped. Call first.\n\nSource: https://www.rokdim.co.il/se
+ ssion/63db63bc4b20e0e509fc12f2\nIn the app: https://lioravrahami.github.i
+ o/spontaneous-tlv/?e=ramatefal-nostalgia-folk-dancing-in-ramat-efal
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2241,14 +1901,15 @@ UID:countryg-sunday-folk-dancing-at-country-gimel-202612271935@spontaneous
 DTSTAMP:20261224T100000Z
 DTSTART:20261227T173500Z
 DTEND:20261227T210000Z
-SUMMARY:Sunday folk dancing at Country Gimel
+SUMMARY:Check first: Sunday folk dancing at Country Gimel
 LOCATION:Country Gimel\, Meir Feinstein 18\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=countryg-sunday-folk
  -dancing-at-country-gimel
-DESCRIPTION:A regular evening with Yael Twito.\n\n35 NIS\n\nSource: https:
- //www.rokdim.co.il/session/5acc83bbdb5332263ca4256b\nIn the app: https://
- lioravrahami.github.io/spontaneous-tlv/?e=countryg-sunday-folk-dancing-at
- -country-gimel
+DESCRIPTION:A regular evening with Yael Twito.\n\n35 NIS\n\nCheck first: L
+ isted since 2018 on a page without dates\, so it may have stopped. Call f
+ irst.\n\nSource: https://www.rokdim.co.il/session/5acc83bbdb5332263ca4256
+ b\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=countryg
+ -sunday-folk-dancing-at-country-gimel
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2257,14 +1918,15 @@ UID:ahdut-sunday-folk-dancing-at-ahdut-202612272000@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261227T180000Z
 DTEND:20261227T213000Z
-SUMMARY:Sunday folk dancing at Ahdut
+SUMMARY:Check first: Sunday folk dancing at Ahdut
 LOCATION:Ahdut community centre\, Yosef Shprinzak 39\, Petah Tikva
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ahdut-sunday-folk-da
  ncing-at-ahdut
-DESCRIPTION:A regular evening with Oren Bachar.\n\n30 NIS\n\nSource: https
- ://www.rokdim.co.il/session/5acc83a8db53324936a425a7\nIn the app: https:/
- /lioravrahami.github.io/spontaneous-tlv/?e=ahdut-sunday-folk-dancing-at-a
- hdut
+DESCRIPTION:A regular evening with Oren Bachar.\n\n30 NIS\n\nCheck first: 
+ Listed since 2018 on a page without dates\, so it may have stopped. Call 
+ first.\n\nSource: https://www.rokdim.co.il/session/5acc83a8db53324936a425
+ a7\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ahdut-s
+ unday-folk-dancing-at-ahdut
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2378,14 +2040,15 @@ UID:shearim-folk-dancing-for-beginners-in-petah-tikva-202612272030@spontan
 DTSTAMP:20261224T100000Z
 DTSTART:20261227T183000Z
 DTEND:20261227T203000Z
-SUMMARY:Folk dancing for beginners in Petah Tikva
+SUMMARY:Check first: Folk dancing for beginners in Petah Tikva
 LOCATION:Shearim community centre\, Shulamit 1\, Petah Tikva
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=shearim-folk-dancing
  -for-beginners-in-petah-tikva
-DESCRIPTION:Simple dances\, taught slowly by Ronit Raz.\n\n25 NIS\n\nSourc
- e: https://www.rokdim.co.il/session/5d567eb84b20e05d396e32dd\nIn the app:
-  https://lioravrahami.github.io/spontaneous-tlv/?e=shearim-folk-dancing-f
- or-beginners-in-petah-tikva
+DESCRIPTION:Simple dances\, taught slowly by Ronit Raz.\n\n25 NIS\n\nCheck
+  first: Listed since 2019 on a page without dates\, so it may have stoppe
+ d. Call first.\n\nSource: https://www.rokdim.co.il/session/5d567eb84b20e0
+ 5d396e32dd\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e
+ =shearim-folk-dancing-for-beginners-in-petah-tikva
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2628,14 +2291,15 @@ UID:atidim-free-folk-dancing-in-atidim-park-202612281845@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261228T164500Z
 DTEND:20261228T193000Z
-SUMMARY:Free folk dancing in Atidim Park
+SUMMARY:Check first: Free folk dancing in Atidim Park
 LOCATION:Atidim Park\, Kiryat Atidim\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=atidim-free-folk-dan
  cing-in-atidim-park
 DESCRIPTION:Colourful and a little challenging\, with Sima Shaul.\n\nFree\
- n\nSource: https://www.rokdim.co.il/session/6307cf384b20e0dd6bb61bf5\nIn 
- the app: https://lioravrahami.github.io/spontaneous-tlv/?e=atidim-free-fo
- lk-dancing-in-atidim-park
+ n\nCheck first: Listed since 2022 on a page without dates\, so it may hav
+ e stopped. Call first.\n\nSource: https://www.rokdim.co.il/session/6307cf
+ 384b20e0dd6bb61bf5\nIn the app: https://lioravrahami.github.io/spontaneou
+ s-tlv/?e=atidim-free-folk-dancing-in-atidim-park
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2712,14 +2376,15 @@ UID:ortgiv-monday-folk-dancing-in-givatayim-202612281900@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261228T170000Z
 DTEND:20261228T203000Z
-SUMMARY:Monday folk dancing in Givatayim
+SUMMARY:Check first: Monday folk dancing in Givatayim
 LOCATION:ORT Technikum\, Golomb 15\, Givatayim
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ortgiv-monday-folk-d
  ancing-in-givatayim
 DESCRIPTION:A couple-dance workshop and then circles\, with Pnina Klain.\n
- \n35 NIS\n\nSource: https://www.rokdim.co.il/session/5d483c934b20e03362e1
- 9f7e\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ortgi
- v-monday-folk-dancing-in-givatayim
+ \n35 NIS\n\nCheck first: Listed since 2019 on a page without dates\, so i
+ t may have stopped. Call first.\n\nSource: https://www.rokdim.co.il/sessi
+ on/5d483c934b20e03362e19f7e\nIn the app: https://lioravrahami.github.io/s
+ pontaneous-tlv/?e=ortgiv-monday-folk-dancing-in-givatayim
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2785,15 +2450,16 @@ UID:spivak-wheelchair-couple-dancing-202612281900@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261228T170000Z
 DTEND:20261228T190000Z
-SUMMARY:Wheelchair couple dancing
+SUMMARY:Check first: Wheelchair couple dancing
 LOCATION:Spivak sports centre\, Rokach 123\, Ramat Gan
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=spivak-wheelchair-co
  uple-dancing
 DESCRIPTION:Folk dances for pairs in which one sits and one stands. Specia
- l to see\, and to join.\n\nFree\n\nCall first if you want to help or just
-  watch\n\nSource: https://www.rokdim.co.il/session/611a32694b20e08972f40f
- 4f\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=spivak-
- wheelchair-couple-dancing
+ l to see\, and to join.\n\nFree\n\nCheck first: Call first if you want to
+  help or just watch. Listed since 2021 on a page without dates\, so it ma
+ y have stopped. Call first.\n\nSource: https://www.rokdim.co.il/session/6
+ 11a32694b20e08972f40f4f\nIn the app: https://lioravrahami.github.io/spont
+ aneous-tlv/?e=spivak-wheelchair-couple-dancing
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3090,14 +2756,15 @@ UID:dekel-monday-folk-dancing-at-country-dekel-202612282015@spontaneous-tl
 DTSTAMP:20261224T100000Z
 DTSTART:20261228T181500Z
 DTEND:20261228T213000Z
-SUMMARY:Monday folk dancing at Country Dekel
+SUMMARY:Check first: Monday folk dancing at Country Dekel
 LOCATION:Country Dekel\, Rabbi Kosovsky 69\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=dekel-monday-folk-da
  ncing-at-country-dekel
-DESCRIPTION:A regular evening with Eli Segal.\n\n35 NIS\n\nSource: https:/
- /www.rokdim.co.il/session/5c0a41fc4b20e0797e61b2b8\nIn the app: https://l
- ioravrahami.github.io/spontaneous-tlv/?e=dekel-monday-folk-dancing-at-cou
- ntry-dekel
+DESCRIPTION:A regular evening with Eli Segal.\n\n35 NIS\n\nCheck first: Li
+ sted since 2018 on a page without dates\, so it may have stopped. Call fi
+ rst.\n\nSource: https://www.rokdim.co.il/session/5c0a41fc4b20e0797e61b2b8
+ \nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=dekel-mon
+ day-folk-dancing-at-country-dekel
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3106,14 +2773,15 @@ UID:ahdut-monday-folk-dancing-at-ahdut-202612282030@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261228T183000Z
 DTEND:20261228T213000Z
-SUMMARY:Monday folk dancing at Ahdut
+SUMMARY:Check first: Monday folk dancing at Ahdut
 LOCATION:Ahdut community centre\, Yosef Shprinzak 39\, Petah Tikva
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=ahdut-monday-folk-da
  ncing-at-ahdut
-DESCRIPTION:A regular evening with Yoel Mangadi.\n\n30 NIS\n\nSource: http
- s://www.rokdim.co.il/session/5acc83acdb5332773ca42625\nIn the app: https:
- //lioravrahami.github.io/spontaneous-tlv/?e=ahdut-monday-folk-dancing-at-
- ahdut
+DESCRIPTION:A regular evening with Yoel Mangadi.\n\n30 NIS\n\nCheck first:
+  Listed since 2018 on a page without dates\, so it may have stopped. Call
+  first.\n\nSource: https://www.rokdim.co.il/session/5acc83acdb5332773ca42
+ 625\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=ahdut-
+ monday-folk-dancing-at-ahdut
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3281,14 +2949,15 @@ UID:sportan-folk-dancing-of-all-times-at-sportan-202612282100@spontaneous-
 DTSTAMP:20261224T100000Z
 DTSTART:20261228T190000Z
 DTEND:20261228T220000Z
-SUMMARY:Folk dancing of all times at Sportan
+SUMMARY:Check first: Folk dancing of all times at Sportan
 LOCATION:Sportan\, Grynszpan 8\, Petah Tikva
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=sportan-folk-dancing
  -of-all-times-at-sportan
 DESCRIPTION:Circles and couples from every decade with Viktor Gabay.\n\n35
-  NIS\n\nSource: https://www.rokdim.co.il/session/6184f11b4b20e0145a1894fb
- \nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=sportan-f
- olk-dancing-of-all-times-at-sportan
+  NIS\n\nCheck first: Listed since 2021 on a page without dates\, so it ma
+ y have stopped. Call first.\n\nSource: https://www.rokdim.co.il/session/6
+ 184f11b4b20e0145a1894fb\nIn the app: https://lioravrahami.github.io/spont
+ aneous-tlv/?e=sportan-folk-dancing-of-all-times-at-sportan
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3379,7 +3048,7 @@ DESCRIPTION:Two hundred stalls where the artists sell their own things\, s
  2026/12/25/artists-craftspeoples-fair-on-nahalat-binyamin-rbtSxSHVybb746u
  F6mBR11\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=nb
  fair-nahalat-binyamin-street-fair-tuesday
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3469,7 +3138,7 @@ DESCRIPTION:Friendly rapid games over wine. Some Tuesdays are a five-round
  nMeetup: https://www.meetup.com/%EF%B8%8F-chess-tel-aviv-%EF%B8%8F/events
  /317763323/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?
  e=chessbar
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3520,7 +3189,7 @@ DESCRIPTION:First a class for people who already know a little\, with a gr
  nSource: https://www.rokdim.co.il/session/69455dc0996ea504ceb3576f\nIn th
  e app: https://lioravrahami.github.io/spontaneous-tlv/?e=beitdani-tuesday
  -folk-dancing-at-beit-dani
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3588,7 +3257,7 @@ DESCRIPTION:An hour of silent sitting\, then talk about practice with a sm
  eb-meditation-meeting\nMeetup: https://www.meetup.com/mind-muar/events/31
  7763727/\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=m
  indmuar
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3745,7 +3414,7 @@ DESCRIPTION:West African dance from zero with Shahar Alush. The first clas
  g.il/?p=10447\nIn the app: https://lioravrahami.github.io/spontaneous-tlv
  /?e=hakvutza-african\n\nLikely M:F 26:74 ±9\nPage M:F 27:73 ±3 (@hakvut
  za_danceschool\, 24.12.26)
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3842,7 +3511,7 @@ DESCRIPTION:A mixed evening with Lilach Dvilanski.\n\n30 NIS\n\nSource: ht
  tps://www.rokdim.co.il/session/69efc64cfc4cd15a4eb94ef9\nIn the app: http
  s://lioravrahami.github.io/spontaneous-tlv/?e=ramoncc-tuesday-folk-dancin
  g-at-ramon
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3866,15 +3535,16 @@ UID:shearim-lively-tuesday-folk-dancing-at-shearim-202612292000@spontaneou
 DTSTAMP:20261224T100000Z
 DTSTART:20261229T180000Z
 DTEND:20261229T210000Z
-SUMMARY:Lively Tuesday folk dancing at Shearim
+SUMMARY:Check first: Lively Tuesday folk dancing at Shearim
 LOCATION:Shearim community centre\, Shulamit 1\, Petah Tikva
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=shearim-lively-tuesd
  ay-folk-dancing-at-shearim
-DESCRIPTION:Circles and couples with Shuki Sharabi.\n\n25 NIS\n\nSource: h
- ttps://www.rokdim.co.il/session/5acc839bdb5332cf3ca425a8\nIn the app: htt
- ps://lioravrahami.github.io/spontaneous-tlv/?e=shearim-lively-tuesday-fol
- k-dancing-at-shearim
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+DESCRIPTION:Circles and couples with Shuki Sharabi.\n\n25 NIS\n\nCheck fir
+ st: Listed since 2018 on a page without dates\, so it may have stopped. C
+ all first.\n\nSource: https://www.rokdim.co.il/session/5acc839bdb5332cf3c
+ a425a8\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=she
+ arim-lively-tuesday-folk-dancing-at-shearim
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4013,7 +3683,7 @@ DESCRIPTION:Warm-up at nine\, classes for every level at half past nine\,
  ida.com/event/israel/tel-aviv/havana-club-weekly-salsa-bachata/\nIn the a
  pp: https://lioravrahami.github.io/spontaneous-tlv/?e=havana-havana-club-
  on-tuesday-salsa-and-bachata
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4078,7 +3748,7 @@ DESCRIPTION:A weekly open mic on Rothschild where anyone can play.\n\nFree
  pp: https://lioravrahami.github.io/spontaneous-tlv/?e=tune-in-tuesdays\n\
  nLikely M:F 39:61 ±11\nPage M:F 43:57 ±4 (@tuneintuesdaystlv\, 24.12.26
  )
-RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4494,14 +4164,15 @@ UID:maccabiah-nostalgia-folk-dancing-at-kfar-maccabiah-202612301930@sponta
 DTSTAMP:20261224T100000Z
 DTSTART:20261230T173000Z
 DTEND:20261230T210000Z
-SUMMARY:Nostalgia folk dancing at Kfar Maccabiah
+SUMMARY:Check first: Nostalgia folk dancing at Kfar Maccabiah
 LOCATION:Kfar Maccabiah\, Perets Bernstein 7\, Ramat Gan
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=maccabiah-nostalgia-
  folk-dancing-at-kfar-maccabiah
 DESCRIPTION:The dances your parents knew\, with Pnina Klain.\n\n35 NIS\n\n
- Source: https://www.rokdim.co.il/session/6247272d4b20e0014eb0c32a\nIn the
-  app: https://lioravrahami.github.io/spontaneous-tlv/?e=maccabiah-nostalg
- ia-folk-dancing-at-kfar-maccabiah
+ Check first: Listed since 2022 on a page without dates\, so it may have s
+ topped. Call first.\n\nSource: https://www.rokdim.co.il/session/6247272d4
+ b20e0014eb0c32a\nIn the app: https://lioravrahami.github.io/spontaneous-t
+ lv/?e=maccabiah-nostalgia-folk-dancing-at-kfar-maccabiah
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4511,16 +4182,18 @@ UID:telnordau-komuna-folk-dancing-for-ages-18-to-40-202612301930@spontaneo
 DTSTAMP:20261224T100000Z
 DTSTART:20261230T173000Z
 DTEND:20261230T203000Z
-SUMMARY:Komuna: folk dancing for ages 18 to 40
+SUMMARY:Check first: Komuna: folk dancing for ages 18 to 40
 LOCATION:Tel Nordau school gym\, Frishman 28\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=telnordau-komuna-fol
  k-dancing-for-ages-18-to-40
 DESCRIPTION:Israeli folk dances with a young community and Hila Mukdasi. I
  t starts with snacks and meeting people\, then a class for beginners\, th
- en everybody dances.\n\n50 NIS. The first time is free\n\nWebsite: https:
- //www.komuna.dance/\nSource: https://www.rokdim.co.il/session/618cf6594b2
- 0e078382b8627\nIn the app: https://lioravrahami.github.io/spontaneous-tlv
- /?e=telnordau-komuna-folk-dancing-for-ages-18-to-40
+ en everybody dances.\n\n50 NIS. The first time is free\n\nCheck first: Li
+ sted since 2021 on a page without dates\, so it may have stopped. Call fi
+ rst.\n\nWebsite: https://www.komuna.dance/\nSource: https://www.rokdim.co
+ .il/session/618cf6594b20e078382b8627\nIn the app: https://lioravrahami.gi
+ thub.io/spontaneous-tlv/?e=telnordau-komuna-folk-dancing-for-ages-18-to-4
+ 0
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4530,14 +4203,15 @@ UID:tkuma-wednesday-folk-dancing-in-petah-tikva-202612301930@spontaneous-t
 DTSTAMP:20261224T100000Z
 DTSTART:20261230T173000Z
 DTEND:20261230T213000Z
-SUMMARY:Wednesday folk dancing in Petah Tikva
+SUMMARY:Check first: Wednesday folk dancing in Petah Tikva
 LOCATION:Tkuma hall\, Ramat HaGolan\, Petah Tikva
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tkuma-wednesday-folk
  -dancing-in-petah-tikva
-DESCRIPTION:Oren Bachar's regular evening.\n\n30 NIS\n\nSource: https://ww
- w.rokdim.co.il/session/5acc83abdb5332773ca425d2\nIn the app: https://lior
- avrahami.github.io/spontaneous-tlv/?e=tkuma-wednesday-folk-dancing-in-pet
- ah-tikva
+DESCRIPTION:Oren Bachar's regular evening.\n\n30 NIS\n\nCheck first: Liste
+ d since 2018 on a page without dates\, so it may have stopped. Call first
+ .\n\nSource: https://www.rokdim.co.il/session/5acc83abdb5332773ca425d2\nI
+ n the app: https://lioravrahami.github.io/spontaneous-tlv/?e=tkuma-wednes
+ day-folk-dancing-in-petah-tikva
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4737,14 +4411,15 @@ UID:dekel-wednesday-folk-dancing-at-country-dekel-202612302015@spontaneous
 DTSTAMP:20261224T100000Z
 DTSTART:20261230T181500Z
 DTEND:20261230T213000Z
-SUMMARY:Wednesday folk dancing at Country Dekel
+SUMMARY:Check first: Wednesday folk dancing at Country Dekel
 LOCATION:Country Dekel\, Rabbi Kosovsky 69\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=dekel-wednesday-folk
  -dancing-at-country-dekel
 DESCRIPTION:Old and new\, circles and couples\, with Yankale Shaarabani.\n
- \n35 NIS\n\nSource: https://www.rokdim.co.il/session/6576db794b20e0b91c18
- 36ee\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=dekel
- -wednesday-folk-dancing-at-country-dekel
+ \n35 NIS\n\nCheck first: Listed since 2023 on a page without dates\, so i
+ t may have stopped. Call first.\n\nSource: https://www.rokdim.co.il/sessi
+ on/6576db794b20e0b91c1836ee\nIn the app: https://lioravrahami.github.io/s
+ pontaneous-tlv/?e=dekel-wednesday-folk-dancing-at-country-dekel
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -4788,14 +4463,15 @@ UID:nahalatada-wednesday-folk-dancing-in-herzliya-202612302030@spontaneous
 DTSTAMP:20261224T100000Z
 DTSTART:20261230T183000Z
 DTEND:20261230T213000Z
-SUMMARY:Wednesday folk dancing in Herzliya
+SUMMARY:Check first: Wednesday folk dancing in Herzliya
 LOCATION:Nahalat Ada\, Gan Rashal\, Alfasi 1\, Herzliya
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=nahalatada-wednesday
  -folk-dancing-in-herzliya
-DESCRIPTION:Old and new dances with Tuvia Tishler.\n\n40 NIS\n\nSource: ht
- tps://www.rokdim.co.il/session/5acc839bdb5332cf3ca42569\nIn the app: http
- s://lioravrahami.github.io/spontaneous-tlv/?e=nahalatada-wednesday-folk-d
- ancing-in-herzliya
+DESCRIPTION:Old and new dances with Tuvia Tishler.\n\n40 NIS\n\nCheck firs
+ t: Listed since 2018 on a page without dates\, so it may have stopped. Ca
+ ll first.\n\nSource: https://www.rokdim.co.il/session/5acc839bdb5332cf3ca
+ 42569\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=naha
+ latada-wednesday-folk-dancing-in-herzliya
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5016,6 +4692,24 @@ DESCRIPTION:A whole theatre building on New Year's: cabaret\, a fake retre
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hatachana-bahnhof-ten-days-in-a-living-room-full-of-art-202612311700@s
+ pontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261231T150000Z
+DTEND:20261231T190000Z
+SUMMARY:Bahnhof: ten days in a living room full of art
+LOCATION:Park HaTachana\, Bahnhof exhibition\, the old Jaffa railway stati
+ on\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=hatachana-bahnhof-te
+ n-days-in-a-living-room-full-of-art
+DESCRIPTION:A group show with live sets\, performances\, tattoos and wine 
+ in Space 14 of the old station.\n\nFree\n\nInstagram: https://www.instagr
+ am.com/p/DgpaVfau22b/\nWebsite: https://bahnhof.space\nIn the app: https:
+ //lioravrahami.github.io/spontaneous-tlv/?e=hatachana-bahnhof-ten-days-in
+ -a-living-room-full-of-art
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bialiksq-the-dream-and-the-work-a-walk-around-bialik-square-2026123117
  00@spontaneous-tlv
 DTSTAMP:20261224T100000Z
@@ -5174,14 +4868,16 @@ UID:tkuma-folk-dance-school-from-the-very-first-step-202612311930@spontane
 DTSTAMP:20261224T100000Z
 DTSTART:20261231T173000Z
 DTEND:20261231T203000Z
-SUMMARY:Folk-dance school: from the very first step
+SUMMARY:Check first: Folk-dance school: from the very first step
 LOCATION:Tkuma hall\, Ramat HaGolan\, Petah Tikva
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tkuma-folk-dance-sch
  ool-from-the-very-first-step
 DESCRIPTION:Learn how to walk\, stand and hold hands in circles and couple
- s\, with Oren Bachar.\n\n35 NIS\n\nSource: https://www.rokdim.co.il/sessi
- on/5acc83b9db5332e03ca4257a\nIn the app: https://lioravrahami.github.io/s
- pontaneous-tlv/?e=tkuma-folk-dance-school-from-the-very-first-step
+ s\, with Oren Bachar.\n\n35 NIS\n\nCheck first: Listed since 2018 on a pa
+ ge without dates\, so it may have stopped. Call first.\n\nSource: https:/
+ /www.rokdim.co.il/session/5acc83b9db5332e03ca4257a\nIn the app: https://l
+ ioravrahami.github.io/spontaneous-tlv/?e=tkuma-folk-dance-school-from-the
+ -very-first-step
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5200,6 +4896,25 @@ DESCRIPTION:The Shelter 209 collective opens its workshop: the set is aliv
  \nTickets: https://www.eventer.co.il/events/7dd2f\nIn the app: https://li
  oravrahami.github.io/spontaneous-tlv/?e=benzvi84-cursed-a-haunted-house-w
  akes-up
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tarab-live-202612312000@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T220000Z
+SUMMARY:Tarab: free live world music
+LOCATION:Tarab\, Rabbi Akiva 3\, Kerem HaTeimanim\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tarab-live
+DESCRIPTION:The bar of a Middle-Eastern music school. A different band eve
+ ry night\, free\, walk in whenever you like.\n\nFree\n\n30.12 is the Amir
+  Trio\, 31.12 an end-of-year songwriters' night.\n\nWhatsApp group: https
+ ://chat.whatsapp.com/Dil3x9HggR66Kvrd1IioSH\nInstagram: https://www.insta
+ gram.com/p/DhGFJL_I09R/\nWebsite: https://tarabtlv.com/\n@tarabtlv: https
+ ://www.instagram.com/tarabtlv/\nIn the app: https://lioravrahami.github.i
+ o/spontaneous-tlv/?e=tarab-live\n\nLikely M:F 43:57 ±7\nLikes: 29+\nPost
+  M:F 45:55 ±11\nPage M:F 47:53 ±4 (@tarabtlv\, 24.12.26)
+RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5240,14 +4955,15 @@ UID:dekel-thursday-folk-dancing-at-country-dekel-202612312000@spontaneous-
 DTSTAMP:20261224T100000Z
 DTSTART:20261231T180000Z
 DTEND:20261231T213000Z
-SUMMARY:Thursday folk dancing at Country Dekel
+SUMMARY:Check first: Thursday folk dancing at Country Dekel
 LOCATION:Country Dekel\, Rabbi Kosovsky 69\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=dekel-thursday-folk-
  dancing-at-country-dekel
-DESCRIPTION:A regular evening with Eli Segal.\n\n35 NIS\n\nSource: https:/
- /www.rokdim.co.il/session/605bad264b20e08854edde76\nIn the app: https://l
- ioravrahami.github.io/spontaneous-tlv/?e=dekel-thursday-folk-dancing-at-c
- ountry-dekel
+DESCRIPTION:A regular evening with Eli Segal.\n\n35 NIS\n\nCheck first: Li
+ sted since 2021 on a page without dates\, so it may have stopped. Call fi
+ rst.\n\nSource: https://www.rokdim.co.il/session/605bad264b20e08854edde76
+ \nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=dekel-thu
+ rsday-folk-dancing-at-country-dekel
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5257,14 +4973,15 @@ UID:migdaley-thursday-folk-dancing-in-nahalat-yitzhak-202612312000@spontan
 DTSTAMP:20261224T100000Z
 DTSTART:20261231T180000Z
 DTEND:20261231T210000Z
-SUMMARY:Thursday folk dancing in Nahalat Yitzhak
+SUMMARY:Check first: Thursday folk dancing in Nahalat Yitzhak
 LOCATION:Country Migdalei Tel Aviv\, Nahalat Yitzhak 35\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=migdaley-thursday-fo
  lk-dancing-in-nahalat-yitzhak
 DESCRIPTION:Yael Twito in the sports hall between the towers.\n\n30 NIS\n\
- nSource: https://www.rokdim.co.il/session/614d79b64b20e07f55d1c40c\nIn th
- e app: https://lioravrahami.github.io/spontaneous-tlv/?e=migdaley-thursda
- y-folk-dancing-in-nahalat-yitzhak
+ nCheck first: Listed since 2021 on a page without dates\, so it may have 
+ stopped. Call first.\n\nSource: https://www.rokdim.co.il/session/614d79b6
+ 4b20e07f55d1c40c\nIn the app: https://lioravrahami.github.io/spontaneous-
+ tlv/?e=migdaley-thursday-folk-dancing-in-nahalat-yitzhak
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5325,15 +5042,16 @@ UID:tausport-gadi-bitton-s-thursday-folk-dancing-202612312000@spontaneous-
 DTSTAMP:20261224T100000Z
 DTSTART:20261231T180000Z
 DTEND:20261231T230000Z
-SUMMARY:Gadi Bitton's Thursday folk dancing
+SUMMARY:Check first: Gadi Bitton's Thursday folk dancing
 LOCATION:Tel Aviv University sports centre\, Chaim Levanon\, Tel Aviv
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tausport-gadi-bitton
  -s-thursday-folk-dancing
 DESCRIPTION:One of the best-known sessions in the country: hundreds of peo
- ple\, circles\, couples and guest singers.\n\n35 NIS\n\nSource: https://w
- ww.rokdim.co.il/session/5acc838cdb5332b531a425e3\nIn the app: https://lio
- ravrahami.github.io/spontaneous-tlv/?e=tausport-gadi-bitton-s-thursday-fo
- lk-dancing
+ ple\, circles\, couples and guest singers.\n\n35 NIS\n\nCheck first: List
+ ed since 2018 on a page without dates\, so it may have stopped. Call firs
+ t.\n\nSource: https://www.rokdim.co.il/session/5acc838cdb5332b531a425e3\n
+ In the app: https://lioravrahami.github.io/spontaneous-tlv/?e=tausport-ga
+ di-bitton-s-thursday-folk-dancing
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -5378,14 +5096,15 @@ UID:nevegan-thursday-folk-dancing-in-neve-gan-202612312030@spontaneous-tlv
 DTSTAMP:20261224T100000Z
 DTSTART:20261231T183000Z
 DTEND:20261231T213000Z
-SUMMARY:Thursday folk dancing in Neve Gan
+SUMMARY:Check first: Thursday folk dancing in Neve Gan
 LOCATION:Neve Gan\, HaGanim 14\, Ramat HaSharon
 URL:https://lioravrahami.github.io/spontaneous-tlv/?e=nevegan-thursday-fol
  k-dancing-in-neve-gan
-DESCRIPTION:A regular evening with Orly Goldshtein.\n\n35 NIS\n\nSource: h
- ttps://www.rokdim.co.il/session/5acc83bcdb5332263ca425a1\nIn the app: htt
- ps://lioravrahami.github.io/spontaneous-tlv/?e=nevegan-thursday-folk-danc
- ing-in-neve-gan
+DESCRIPTION:A regular evening with Orly Goldshtein.\n\n35 NIS\n\nCheck fir
+ st: Listed since 2018 on a page without dates\, so it may have stopped. C
+ all first.\n\nSource: https://www.rokdim.co.il/session/5acc83bcdb5332263c
+ a425a1\nIn the app: https://lioravrahami.github.io/spontaneous-tlv/?e=nev
+ egan-thursday-folk-dancing-in-neve-gan
 RRULE:FREQ=WEEKLY;INTERVAL=1;COUNT=8
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -7484,6 +7203,22 @@ DESCRIPTION:Black-and-white magazines\, good paper and scissors in the old
  95%D7%A8-%D7%9E%D7%A9%D7%95%D7%9C%D7%9D\nIn the app: https://lioravrahami
  .github.io/spontaneous-tlv/?e=jaffaport-collage-from-old-magazines-inside
  -the-red-exhibiti
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tami-sonic-202701071900@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270107T170000Z
+DTEND:20270107T210000Z
+SUMMARY:TAMI Sonic: play with noise
+LOCATION:TAMI hackerspace\, Schocken 19\, Kiryat HaMelacha\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=tami-sonic
+DESCRIPTION:People in a hackerspace bring synths\, circuits and instrument
+ s and make sound together. Come to listen or to try things.\n\nFree. A do
+ nation to the space is welcome\n\nWebsite: https://telavivmakers.org\nMee
+ tup: https://www.meetup.com/tel-aviv-makers-tami/events/317703954/\nIn th
+ e app: https://lioravrahami.github.io/spontaneous-tlv/?e=tami-sonic
+RRULE:FREQ=WEEKLY;INTERVAL=2;COUNT=4
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -12001,6 +11736,23 @@ DESCRIPTION:A martial art that sees life as a work of art: body\, breath a
  n\nSource: https://www.newacropolis.org.il/event-details/nyy-qwng-kwh-pny
  my-btnwh-2027-01-11-17-45\nIn the app: https://lioravrahami.github.io/spo
  ntaneous-tlv/?e=acropolis-nei-kung-inner-strength-in-movement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amama-ori-coltov-before-the-album-202702232030@spontaneous-tlv
+DTSTAMP:20261224T100000Z
+DTSTART:20270223T183000Z
+DTEND:20270223T201500Z
+SUMMARY:Ori Coltov before the album
+LOCATION:AMAMA jazz room\, Khatserim 15\, Tel Aviv
+URL:https://lioravrahami.github.io/spontaneous-tlv/?e=amama-ori-coltov-bef
+ ore-the-album
+DESCRIPTION:A new voice from the radio in a very small room.\n\nPrice not 
+ listed\nDoors 20:00\n\nTickets: https://www.goshow.co.il/pages/place/1780
+ \nInstagram: https://www.instagram.com/amama_jazzroom/\nWebsite: https://
+ amamajazzroom.com\nIn the app: https://lioravrahami.github.io/spontaneous
+ -tlv/?e=amama-ori-coltov-before-the-album\n\nLikely M:F 50:50 ±11\nPage 
+ M:F 56:44 ±4 (@amama_jazzroom\, 24.12.26)
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
